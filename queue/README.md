@@ -107,7 +107,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 28 | open | The legal bill for buying the rental may be deductible | Property | posted |
 | 29 | open | GST registered for the Airbnb? The house is in the GST net too. | Property | bank |
 | 30 | open | The suit is not deductible. Neither is the haircut. | Agent | posted |
-| 31 | open | Your rent is what the tenant paid, not what landed in your account | Property | bank |
+| 31 | open | Your rent is what the tenant paid, not what landed in your account | Property | posted |
 | 32 | open | Secured on the rental does not mean deductible | Property | bank |
 | 33 | open | Your bank deposit is not your commission | Agent | bank |
 | 34 | open | Empty between tenants. Still deductible. | Property | bank |
