@@ -1,0 +1,92 @@
+{
+ "slug": "myanmar-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "myanmar-crazy",
+   "archetype": "islands",
+   "palette": "myanmar-crazy",
+   "element": "boat",
+   "kicker": "MYANMAR",
+   "region": "Mergui / Andaman Sea",
+   "hook": "Myanmar's clocks are half an hour out of step with everyone else.",
+   "stats": [
+    [
+     "+06:30 UTC",
+     "AND NO DAYLIGHT SAVING"
+    ],
+    [
+     "7,054 km²",
+     "NAYPYIDAW"
+    ],
+    [
+     "800",
+     "ISLANDS IN THE MERGUI"
+    ]
+   ],
+   "was_hook": {
+    "title": "Myanmar's clocks<br>are half an hour<br>out of step with<br>everyone else.",
+    "sub": "And the railway company decided it, in 1905.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "+06:30",
+   "numsize": "s3",
+   "bg": "",
+   "label": "UTC — and no daylight saving, ever",
+   "title": "Adopted on 1 July 1905, by the railway and telegraph administrations before the capital used it.",
+   "size": "h-sm",
+   "source": "Myanmar Standard Time. Rangoon kept its own mean time, UTC+06:24:40, until about 1930. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "7,054",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "km² — Naypyidaw, the capital since 2005",
+   "title": "Wikipedia's own words: an unusual combination of large size and very low population density.",
+   "size": "h-sm",
+   "source": "Naypyidaw. It has a 20-lane boulevard which the article describes as largely empty. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "800",
+   "numsize": "s3",
+   "bg": "",
+   "label": "islands in the Mergui Archipelago",
+   "title": "Off the Tanintharyi coast, and Kadan Kyun rises 767 m out of the sea.",
+   "size": "h-sm",
+   "source": "Mergui Archipelago, citing the UNESCO World Heritage Centre. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "Nobody is certain which mountain is the highest in the country.",
+   "sub": "Wikipedia says Hkakabo Razi, 5,881 m, is 'believed to be' Myanmar's highest. Gamlang Razi, measured by GPS in 2013 at 5,870 m, is close enough that the article calls it possibly higher. Eleven metres, and no survey has settled it.",
+   "source": "Hkakabo Razi. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Myanmar's clocks run half an hour out of step with almost every country on Earth.\n\nAnd the railway company decided it, in 1905. Myanmar Standard Time is UTC+06:30, worked out from the 97°30' East meridian, and it was the railway and telegraph administrations that adopted it on 1 July 1905 — Rangoon itself carried on with Rangoon Mean Time, UTC+06:24:40, for another twenty-odd years. The Japanese occupation moved the country to Tokyo time from 1942 to 1945. It went straight back afterwards and has not moved since, through independence and two changes of name.\n\nMYANMAR BY NUMBERS\nTime zone — UTC+06:30, no daylight saving\nAdopted — 1 July 1905, by the railways\nNaypyidaw — capital since 2005, 7,054 km²\nMergui Archipelago — around 800 islands\nKadan Kyun — 767 m, the archipelago's highest island\nHkakabo Razi — 5,881 m, \"believed to be\" the highest in the country\nLand neighbours — 5: Bangladesh, China, India, Laos, Thailand\n\nHalf-hour offsets are rare but not unique — India on +05:30, Iran on +03:30, Afghanistan on +04:30, Newfoundland on −03:30, and Nepal with a 45-minute offset of its own. We are not giving a total, because Wikipedia does not state one.\n\nNaypyidaw deserves its own post. The capital moved there in 2005, it covers 7,054 km², and Wikipedia's description is drier than anything we could write: notable for its unusual combination of large size and very low population density. There is a twenty-lane boulevard. The article says it is largely empty.\n\nAnd the country's highest mountain is genuinely unsettled. Hkakabo Razi is given as 5,881 m and hedged as \"believed to be\" the highest; Gamlang Razi was measured in 2013 at 5,870 m and the article allows it may be higher. Eleven metres apart, in country nobody surveys easily.\n\nFour figures we cut: Shwedagon's diamond and ruby counts, both uncited; the Irrawaddy's length and Inle Lake's average depth, each given two ways; and the date Naypyidaw became capital, which the page gives twice, four months apart.\n\nWould a half-hour time zone bother you, or is it just maths?",
+ "tags": [
+  "myanmar",
+  "burma",
+  "naypyidaw",
+  "merguiarchipelago",
+  "timezones",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

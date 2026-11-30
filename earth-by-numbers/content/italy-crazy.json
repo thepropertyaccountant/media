@@ -1,0 +1,92 @@
+{
+ "slug": "italy-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "italy-crazy",
+   "archetype": "mountains",
+   "palette": "italy-crazy",
+   "element": "tower",
+   "kicker": "ITALY",
+   "region": "Monte Titano / San Marino",
+   "hook": "Two of the only three countries surrounded by one other are in Italy.",
+   "stats": [
+    [
+     "61.19 km²",
+     "SAN MARINO"
+    ],
+    [
+     "1.05 km long",
+     "VATICAN CITY"
+    ],
+    [
+     "62",
+     "WORLD HERITAGE SITES"
+    ]
+   ],
+   "was_hook": {
+    "title": "Two of the only<br>three countries<br>surrounded by<br>one other<br>are in Italy.",
+    "sub": "The third is Lesotho. Italy has both of the others.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "61.19",
+   "numsize": "s3",
+   "bg": "",
+   "label": "km² — San Marino, enclaved and a UN member",
+   "title": "A sovereign state entirely inside Italy, in the United Nations since 1992.",
+   "size": "h-sm",
+   "source": "San Marino; Enclave and exclave, which names the three enclaved states. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "1.05",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "km long — Vatican City, and 0.85 km wide",
+   "title": "The smallest country by area, and not a member of the UN. The Holy See is an observer.",
+   "size": "h-sm",
+   "source": "Vatican City. Observer status at the General Assembly since 1968. The area is given three ways on one page, so the dimensions are used. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "62",
+   "numsize": "s2",
+   "bg": "",
+   "label": "World Heritage sites — more than any country",
+   "title": "56 cultural and 6 natural. China is on 61, France on 56.",
+   "size": "h-sm",
+   "source": "List of World Heritage Sites in Italy; Italy. Both give 62. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "Italy also owns a village inside Switzerland.",
+   "sub": "Campione d'Italia is under a kilometre from the rest of Italy and a 14 km drive, because the mountain is in the way. Switzerland had absorbed it into its own customs area for decades; it only joined the European Customs Union on 1 January 2020. Shops there still price in both euros and francs.",
+   "source": "Italy–Switzerland border; Special territories of members of the European Economic Area. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Two of the only three countries on Earth surrounded by a single other country are inside Italy.\n\nThe third is Lesotho. Italy has both of the others. San Marino is 61.19 km² of sovereign republic in the Apennines, a member of the United Nations since 1992. Vatican City is 1.05 km long and 0.85 km wide, the smallest country by area, and — the part people get wrong — not a UN member at all. The Holy See holds permanent observer status, granted in 1968, with every right of a full member except a vote.\n\nITALY BY NUMBERS\nEnclaved sovereign states inside Italy — 2 of the world's 3\nSan Marino — 61.19 km², UN member since 1992\nVatican City — 1.05 km by 0.85 km, not a UN member\nLand neighbours — 4 sovereign states, plus the 2 it encloses\nWorld Heritage sites — 62, more than any other country\nGran Paradiso — 4,061 m, the only 4,000 m peak entirely in Italy\n\nItaly runs the trick in reverse too. Campione d'Italia is a comune of the Province of Como that sits inside the Swiss canton of Ticino. At its closest it is less than a kilometre from Italian soil, but the terrain makes that a 14 km drive to the nearest Italian town and 28 km to Como. Switzerland had quietly included it in its own customs area for decades; it joined the European Customs Union on 1 January 2020.\n\nAnd the summit of Mont Blanc has no agreed owner. Italy says the border follows the watershed, which splits the summit between the two countries. France says the border avoids it and the summit is entirely French. We are not printing a height for it either: the mountain is a snow cap, remeasured every two years, and Wikipedia carries three different figures.\n\nWhich one surprises you more — the Vatican not being in the UN, or Italy having a village in Switzerland?",
+ "tags": [
+  "italy",
+  "sanmarino",
+  "vaticancity",
+  "campionedtalia",
+  "enclave",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

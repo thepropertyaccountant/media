@@ -77,7 +77,9 @@ TOP5_CATEGORY = {
     "cable-cars": "Cable cars", "national-parks": "National parks",
     "coffee-regions": "Coffee regions", "old-towns": "Old towns",
     "lighthouses": "Lighthouses", "cathedrals": "Cathedrals",
-    "rainforests": "Rainforests",
+    "rainforests": "Rainforests", "mosques": "Mosques",
+    "salt-flats": "Salt flats", "botanical-gardens": "Botanical gardens",
+    "hill-stations": "Hill stations", "whale-watching": "Whale watching",
 }
 
 # --------------------------------------------------------------------------
@@ -312,6 +314,73 @@ POSTERS = {
                      "#B09050", "#E8C070", "Chartres / Eure-et-Loir, France"),
  "top5-rainforests": ("forest_valley", "hut", "#1C3A40", "#86A888", "#9EBC94", "#0F1E16",
                       "#5E8244", "#96CC5E", "Daintree / Queensland, Australia"),
+
+ # ---- set J, 2026-12-01
+ # Basque coast: green hills over grey Atlantic. coast_cliff derives its water
+ # from the sky, so the warm green family tints the headlands, not the sea.
+ "spain-crazy": ("coast_cliff", "house", "#2C4858", "#A4BCBE", "#B8CAC2", "#15231A",
+                 "#5E8450", "#D8DCA8", "Bidasoa / Basque coast"),
+ # Monte Titano is a limestone crag with towers on it, which is the one place
+ # where `tower` is the literal scale element rather than a stand-in.
+ "italy-crazy": ("mountains", "tower", "#28486A", "#B6C8DA", "#C8D2D4", "#1E1F1B",
+                 "#AE8E5E", "#E8C878", "Monte Titano / San Marino"),
+ # Aleutian volcanic arc under permanent overcast. The accent is a pale cold
+ # grey, not an amber, because a sunlit Aleutian is the wrong picture.
+ "usa-crazy": ("islands", "rig", "#2C3E4C", "#93A5AA", "#86A0A4", "#131D1B",
+               "#5E6E52", "#C2CEC6", "Aleutians / Alaska"),
+ # Tassili is a flat-topped sandstone plateau, so steppe (plateau profile),
+ # not dunes. Laterite red warm family.
+ "algeria-crazy": ("steppe", "tent", "#2E4668", "#CBB394", "#D6C2A0", "#2A1810",
+                   "#B05A2E", "#F0A83E", "Tassili n'Ajjer / Sahara"),
+ # Karakoram granite and ice: the warm family is a grey-tan, because this range
+ # has no ochre in it, and the accent is cold white light off the snow.
+ "pakistan-crazy": ("mountains", "tent", "#1A3456", "#BACCDC", "#CEDAE2", "#141A20",
+                    "#8A8278", "#DEE8F0", "Concordia / Karakoram"),
+ # `islands` fills the sea from the FAR plane, so far is the water colour here,
+ # not an atmospheric grey. Andaman teal.
+ "myanmar-crazy": ("islands", "boat", "#1E4252", "#94BEB6", "#7CB8B2", "#101F1C",
+                   "#5E8A54", "#EFC059", "Mergui / Andaman Sea"),
+ # `lake` draws its water from planes[2], which carries the warm family at full
+ # strength — so the warm anchor is Turkana's jade, not the desert around it.
+ "kenya-crazy": ("lake", "boat", "#2A4254", "#AEBCAC", "#BCC4B2", "#1C1A14",
+                 "#3E8A72", "#E0B44E", "Lake Turkana / Rift Valley"),
+ "spot-mauritania": ("dunes", "train", "#2E4866", "#D2BC9A", "#DCC8A6", "#2A1A14",
+                     "#A8502C", "#EDA63E", "Zouérat line / Sahara"),
+ # swell takes its water from the middle planes, so the warm family is a
+ # teal-grey: the Caspian is not a blue sea. Accent is the Land of Fire orange.
+ "spot-azerbaijan": ("swell", "rig", "#27404E", "#A4BAB8", "#B6C6C2", "#101818",
+                     "#4E6E6A", "#F08A30", "Caspian shore / Azerbaijan"),
+ "spot-paraguay": ("wetland", "boat", "#2A4A58", "#B8BE96", "#C6C8A0", "#1C2016",
+                   "#8A7A3A", "#DCB850", "Paraguay river / Gran Chaco"),
+ # Half Moon Caye's light is the reason this atoll is called Lighthouse Reef,
+ # so the scale element is the literal one. far = turquoise lagoon water.
+ "spot-belize": ("islands", "lighthouse", "#15455A", "#7CC4C2", "#63BFC4", "#0E2426",
+                 "#4E8A6E", "#F2CE5A", "Lighthouse Reef / Caribbean"),
+ "spot-bulgaria": ("forest_valley", "church", "#1E3A50", "#9EB8A8", "#B2C6B0", "#121E18",
+                   "#6E7E44", "#D8C070", "Rila / Bulgaria"),
+ # The Stanley Plateau really is a flat ice cap, which is what `ice` draws, and
+ # it sits above green afro-alpine slopes — so the warm family is a moss green
+ # rather than the polar blues the other ice covers use. No warm accent: the
+ # Rwenzori is cloud-covered almost permanently.
+ "spot-uganda": ("mountains", "hut", "#22425A", "#AEC2CA", "#CCDAD8", "#16241E",
+                 "#5E7A4E", "#DCE8E4", "Rwenzori / Uganda"),
+ "spot-bangladesh": ("delta", "boat", "#2A4656", "#B6BA9E", "#C4C6A6", "#1A2016",
+                     "#8A6E3A", "#E0B454", "Sundarbans / Ganges delta"),
+ "spot-bosnia": ("gorge", "bridge", "#26466A", "#BCC6C2", "#CCD0C4", "#1A1C18",
+                 "#9A9272", "#DCCE8E", "Neretva / Herzegovina"),
+ # Isfahan: domes over a city on the Iranian plateau. The turquoise the city is
+ # famous for cannot be the accent, because the accent also colours any light
+ # source and a turquoise sun is not a thing.
+ "top5-mosques": ("steppe", "dome", "#1E3E6E", "#C8B894", "#D4C49E", "#221A14",
+                  "#A87C42", "#E8BE56", "Jameh Mosque / Isfahan, Iran"),
+ "top5-salt-flats": ("dunes", "rig", "#30506E", "#D8CAAE", "#E2D6B8", "#2A2016",
+                     "#BE8A58", "#F2C25E", "Chott el Djerid / Tozeur, Tunisia"),
+ "top5-botanical-gardens": ("forest_valley", "house", "#1E3E4C", "#9EBCA6", "#B2CAAC",
+                            "#122018", "#6E8E48", "#DCD468", "Kirstenbosch / Cape Town"),
+ "top5-hill-stations": ("terraces", "house", "#1C3A42", "#8EB08C", "#A4C298", "#101C14",
+                        "#5E8240", "#BCD45E", "Munnar / Kerala, India"),
+ "top5-whale-watching": ("coast_cliff", "boat", "#24445C", "#A2B8C0", "#B4C4C0", "#171C18",
+                         "#8A7A58", "#D2C88E", "Península Valdés / Chubut, Argentina"),
 }
 
 

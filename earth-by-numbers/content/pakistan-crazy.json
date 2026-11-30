@@ -1,0 +1,91 @@
+{
+ "slug": "pakistan-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "pakistan-crazy",
+   "archetype": "mountains",
+   "palette": "pakistan-crazy",
+   "element": "tent",
+   "kicker": "PAKISTAN",
+   "region": "Concordia / Karakoram",
+   "hook": "Four peaks over 8,000 m stand within 20 km of each other.",
+   "stats": [
+    [
+     "5",
+     "OF THE WORLD'S 14"
+    ],
+    [
+     "8,611 m",
+     "K2"
+    ],
+    [
+     "4,693 m",
+     "THE KHUNJERAB PASS INTO CHINA"
+    ]
+   ],
+   "was_hook": {
+    "title": "Four peaks over<br>8,000 m stand<br>within 20 km<br>of each other.",
+    "sub": "All of them in Pakistan, around one glacier.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "5",
+   "bg": "",
+   "label": "of the world's 14 eight-thousanders",
+   "title": "K2, Nanga Parbat, Gasherbrum I, Broad Peak, Gasherbrum II. Four Karakoram, one Himalaya.",
+   "size": "h-sm",
+   "source": "List of mountains in Pakistan: 'Five of the 14 highest independent peaks in the world are in Pakistan'; Eight-thousander. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "8,611",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "m — K2, and Broad Peak is 8 km away",
+   "title": "Before 2021 roughly one climber died on it for every four who reached the top.",
+   "size": "h-sm",
+   "source": "K2; Broad Peak; Baltoro Glacier, which puts three other 8,000 m summits within a 20 km radius. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "4,693",
+   "numsize": "s3",
+   "bg": "",
+   "label": "m — the Khunjerab Pass into China",
+   "title": "The highest paved international border crossing in the world, and the top of the Karakoram Highway.",
+   "size": "h-sm",
+   "source": "Khunjerab Pass. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "The Siachen Glacier is 76 km long and has soldiers on it.",
+   "sub": "It falls from 5,753 m at Indira Col to 3,620 m at its snout, which makes it the longest glacier in the Karakoram and, Wikipedia says, the highest battleground on Earth. The range as a whole is the most glaciated place outside the polar regions, with eighteen summits above 7,500 m.",
+   "source": "Siachen Glacier; Karakoram. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Four mountains over 8,000 metres stand within about 20 kilometres of each other, and they are all in Pakistan.\n\nThey are gathered around one glacier. K2 rises at the head of the Baltoro, and Wikipedia puts three other eight-thousander summits within a 20 km radius of it — Broad Peak is about 8 km away. Concordia, where the Baltoro meets the Godwin-Austen glacier, sits at 4,600 m and is the only place on Earth you can stand and see that many of them.\n\nPAKISTAN BY NUMBERS\nEight-thousanders — 5 of the world's 14\nK2 — 8,611 m, second highest on Earth\nNanga Parbat — 8,126 m, and the only one of the five in the Himalaya\nGasherbrum I — 8,080 m, Broad Peak 8,051 m, Gasherbrum II 8,035 m\nKhunjerab Pass — 4,693 m, highest paved international border crossing\nSiachen Glacier — 76 km, from 5,753 m down to 3,620 m\nSummits above 7,500 m in the Karakoram — eighteen\n\nOne correction worth making, because the internet gets it wrong constantly: the five are not all Karakoram peaks. Four are. Nanga Parbat is the western anchor of the Himalaya, 200-odd kilometres away across the Indus.\n\nK2 is the one that earns its reputation. Before 2021, roughly one person died on the mountain for every four who reached the summit. Wikipedia is direct that it is harder and more dangerous than Everest, partly because it sits further north, where the weather is worse. George Bell, after the 1953 American expedition, called it \"a savage mountain that tries to kill you\", and the name stuck.\n\nThe Khunjerab Pass is the gentler superlative: 4,693 m, paved, with a customs post on it, the highest international border crossing of its kind anywhere.\n\nTwo figures we cut: the Baltoro and Biafo glacier lengths, each given two different ways across articles, and any K2-versus-Everest death multiple, because the K2 page carries no Everest figure to compare against.\n\nWould you go to Concordia, if the only way in is on foot?",
+ "tags": [
+  "pakistan",
+  "k2",
+  "karakoram",
+  "nangaparbat",
+  "khunjerab",
+  "siachen",
+  "geographyfacts",
+  "mountains",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "spot-azerbaijan",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-azerbaijan",
+   "archetype": "swell",
+   "palette": "spot-azerbaijan",
+   "element": "rig",
+   "kicker": "AZERBAIJAN",
+   "region": "Caspian shore / Azerbaijan",
+   "hook": "A landlocked country with 800 km of coastline.",
+   "stats": [
+    [
+     "86,600 km²",
+     "LAND AREA"
+    ],
+    [
+     "800 km",
+     "COASTLINE"
+    ],
+    [
+     "Baku",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "A landlocked<br>country with<br>800 km of<br>coastline.",
+    "sub": "Both things are true, because the Caspian is a lake.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Baku"
+    ],
+    [
+     "Land area",
+     "86,600 km²"
+    ],
+    [
+     "Coastline",
+     "800 km"
+    ],
+    [
+     "Official language",
+     "Azerbaijani"
+    ],
+    [
+     "Currency",
+     "Manat (AZN)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "Baku below the sea",
+     "note": "28 m below sea level, which makes it the lowest-lying national capital in the world and the largest city anywhere below sea level."
+    },
+    {
+     "name": "Gobustan",
+     "note": "Over 6,000 petroglyphs on more than 1,000 rock surfaces across 537 hectares, World Heritage since 2007. Upper Palaeolithic through to the Middle Ages."
+    },
+    {
+     "name": "Villages at altitude",
+     "note": "Khinalug sits at 2,180 m, the highest and most remote village in the country, speaking a language that is an isolate within its own family."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "Nobody can agree how many mud volcanoes exist, or where.",
+   "sub": "One Wikipedia article says about half the world's 700 mud volcanoes are in Azerbaijan. Another says Azerbaijan has nearly 400 of a world total of 1,100. The world total itself is contradicted. What both agree on is the only claim worth making: Azerbaijan has the highest concentration of mud volcanoes on Earth.",
+   "source": "Mud volcanoes in Azerbaijan; Mud volcano. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Yanar Dag",
+     "note": "A hillside that burns, flames up to 3 m. Some accounts say it has burned for 4,000 years; others that a shepherd lit it by accident in the 1950s."
+    },
+    {
+     "name": "Lahıc",
+     "note": "A copper-working village in the Caucasus with underground water channels almost a thousand years old. Most people there speak Tat, not Azerbaijani."
+    },
+    {
+     "name": "Mount Bazardüzü",
+     "note": "4,466 m on the Dagestan border, the highest point of both. Prominence 2,454 m, so it stands clear of everything around it."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Azerbaijan is landlocked, and it has 800 kilometres of coastline.\n\nBoth things are true, because the Caspian is a lake. Wikipedia's lead calls Azerbaijan \"a landlocked country at the boundary of Western Asia and Eastern Europe\", and the same article says the coastline stretches for 800 km. The Caspian Sea is described as the world's largest inland body of water, usually called the world's largest lake, and usually referred to as a full-fledged sea — and legally, the article concludes, it is neither fully a sea nor a lake.\n\nAZERBAIJAN BY NUMBERS\nCapital — Baku, 28 m below sea level\nLand area — 86,600 km²\nCoastline — 800 km, all of it on a lake\nNeighbours — 5: Russia, Georgia, Turkey, Armenia, Iran\nHighest point — Mount Bazardüzü, 4,466 m\nGobustan — over 6,000 petroglyphs on 1,000-plus rock surfaces, World Heritage 2007\nMud volcanoes — the highest concentration on Earth\n\nBaku is the quiet record-holder here: 28 m below sea level makes it the lowest-lying national capital in the world and the largest city anywhere below sea level.\n\nOn the mud volcanoes we will be honest rather than impressive. One article says about half the world's 700 mud volcanoes are Azerbaijani. Another says nearly 400, out of 1,100 worldwide. The disagreement is about the world total, not about Azerbaijan, so we will make only the claim both support: nowhere has a higher concentration of them.\n\nWHERE TO GO\nYanar Dag — a burning hillside near Baku, flames up to 3 m out of porous sandstone. The 4,000-year story and the 1950s shepherd story sit side by side in the same article.\nLahıc — copper-beaters in the Caucasus foothills, with water channels nearly a thousand years old. UNESCO listed the copper craft in 2015.\nGobustan — 537 hectares of carved rock, half an hour south of the capital.\n\nThree figures we cut: the Caspian's area, depth and surface level, each given two or three ways on one page.\n\nDoes a lake with 800 km of your coast on it count as a sea?",
+ "tags": [
+  "azerbaijan",
+  "baku",
+  "caspiansea",
+  "gobustan",
+  "yanardag",
+  "khinalug",
+  "caucasus",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

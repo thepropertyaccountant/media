@@ -1,0 +1,90 @@
+{
+ "slug": "top5-botanical-gardens",
+ "kind": "top5",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "top5-botanical-gardens",
+   "archetype": "forest_valley",
+   "palette": "top5-botanical-gardens",
+   "element": "house",
+   "kicker": "BOTANICAL GARDENS",
+   "region": "Top 5 / Opinion",
+   "hook": "Kew is a glasshouse with a gift shop.",
+   "stats": [
+    [
+     "05",
+     "places ranked"
+    ],
+    [
+     "—",
+     "opinion, not fact"
+    ]
+   ],
+   "was_hook": {
+    "title": "Kew is a<br>glasshouse with<br>a gift shop.",
+    "sub": "Five botanical gardens worth a day. Opinion, not fact.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 1",
+   "rank": "01",
+   "place": "Kirstenbosch",
+   "where": "Cape Town, South Africa",
+   "note": "Grown on the back of Table Mountain and planted almost entirely with things that were already there. The only garden here where the setting and the collection are the same thing.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 2",
+   "rank": "02",
+   "place": "Peradeniya",
+   "where": "Kandy, Sri Lanka",
+   "note": "A river loop filled with avenues of palms and a fig that covers a lawn on its own. Colonial in origin and thoroughly reclaimed.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 3",
+   "rank": "03",
+   "place": "Jardín Etnobotánico",
+   "where": "Oaxaca, Mexico",
+   "note": "Only by guided tour, only at set times, and worth arranging your week around. Every plant is there because people used it, and the guide tells you how.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 4",
+   "rank": "04",
+   "place": "Jardim Botânico",
+   "where": "Rio de Janeiro, Brazil",
+   "note": "Imperial palms down the main allée, Atlantic forest closing in behind, and marmosets treating the whole thing as theirs. A working garden in a living forest.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 5",
+   "rank": "05",
+   "place": "Singapore Botanic Gardens",
+   "where": "Singapore",
+   "note": "The one that proves a city garden can be serious science and still be where people eat their lunch. The rainforest patch inside it predates the city.",
+   "bg": "",
+   "handle": true
+  }
+ ],
+ "caption": "Kew is a glasshouse with a gift shop.\n\nThat is unfair and we will stand by it anyway. Kew is one of the great scientific institutions on Earth, and a visit to it is a paid walk between heritage structures with a queue for the Palm House. Botanical gardens are at their best when the place they are in is doing half the work, and in west London it is not.\n\nFive that are worth a whole day:\n\n01 KIRSTENBOSCH, Cape Town — planted on the eastern slope of Table Mountain, almost entirely with South African species, so the garden and the mountain behind it are continuous. Nothing else on this list manages that.\n\n02 PERADENIYA, Kandy — inside a loop of the Mahaweli, with palm avenues you walk down like corridors and a single fig spreading across its own lawn. Begun under the British and now entirely Sri Lankan.\n\n03 JARDÍN ETNOBOTÁNICO, Oaxaca — guided tours only, at fixed times, in a former convent. Every plant is there because somebody used it for something, and you leave understanding the valley.\n\n04 JARDIM BOTÂNICO, Rio — imperial palms, Atlantic forest pressing in at the edges, marmosets overhead. A serious herbarium that happens to sit in a rainforest.\n\n05 SINGAPORE BOTANIC GARDENS — the argument against our own premise, and it wins. Free, central, scientifically serious, full of people on their lunch break, with a patch of primary rainforest older than the city inside it.\n\nThis is opinion, and gardens are the most personal thing on Earth to rank.\n\nWhich one would you put first? And if you love Kew, tell us why we are wrong.",
+ "tags": [
+  "botanicalgardens",
+  "kirstenbosch",
+  "peradeniya",
+  "oaxaca",
+  "jardimbotanico",
+  "singaporebotanicgardens",
+  "plants",
+  "gardens",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

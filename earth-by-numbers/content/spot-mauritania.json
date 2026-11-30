@@ -1,0 +1,128 @@
+{
+ "slug": "spot-mauritania",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-mauritania",
+   "archetype": "dunes",
+   "palette": "spot-mauritania",
+   "element": "train",
+   "kicker": "MAURITANIA",
+   "region": "Zouérat line / Sahara",
+   "hook": "A 3 km train, and you ride on top of the ore for free.",
+   "stats": [
+    [
+     "1,030,700 km²",
+     "LAND AREA"
+    ],
+    [
+     "3",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "754 km",
+     "COASTLINE"
+    ]
+   ],
+   "was_hook": {
+    "title": "A 3 km train,<br>and you ride on<br>top of the ore<br>for free.",
+    "sub": "Two locomotives, 200 wagons, and no ticket office.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Nouakchott"
+    ],
+    [
+     "Land area",
+     "1,030,700 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "3"
+    ],
+    [
+     "Coastline",
+     "754 km"
+    ],
+    [
+     "Currency",
+     "Ouguiya (MRU)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "The iron ore train",
+     "note": "Up to 3 km long — 200 to 210 ore cars behind two diesel-electric locomotives, each car carrying up to 84 tonnes. Wikipedia calls it among the longest and heaviest trains in the world."
+    },
+    {
+     "name": "The Eye of the Sahara",
+     "note": "A 40 km bullseye in the desert, and not an impact crater. It is an eroded dome lifted by magma, with no shock metamorphism anywhere in it."
+    },
+    {
+     "name": "Banc d'Arguin",
+     "note": "12,000 km² of coast and shallows, World Heritage since 1989. Mauritania's coastal wetlands winter over two million waders."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "The line is 704 km long and has been running since 1963.",
+   "sub": "It exists to carry iron from Zouérat to the port at Nouadhibou — 16.6 million tonnes a year on average, on a single standard-gauge track across the desert. Some passenger cars get attached to the freight. More often, Wikipedia says, passengers simply ride atop the ore hoppers freely.",
+   "source": "Mauritania Railway. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Chinguetti",
+     "note": "Founded in AD 777 and refounded in the 13th century as a caravan town. Five manuscript libraries survive in the old quarter, which Wikipedia calls without peer in West Africa."
+    },
+    {
+     "name": "Banc d'Arguin National Park",
+     "note": "Where the Sahara meets the Atlantic, with no agriculture and no road for most of it. Fishing is still done from sail-powered boats."
+    },
+    {
+     "name": "The Richat Structure",
+     "note": "Best seen from the air, and the rock at its centre is Late Proterozoic. The carbonatite that lifted it cooled 94 to 104 million years ago."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "There is a train in Mauritania that is up to three kilometres long, and you can ride it on top of the ore.\n\nTwo locomotives, 200 wagons, and no ticket office. The Mauritania Railway runs 704 km from the iron mines at Zouérat to the port at Nouadhibou, on one standard-gauge track laid across open desert and opened in 1963. A train is 200 to 210 ore cars plus two or three service cars, each ore car taking up to 84 tonnes. Wikipedia describes it as among the longest and heaviest trains in the world, and then notes, without drama, that passengers more often simply ride atop the ore hopper cars freely.\n\nMAURITANIA BY NUMBERS\nCapital — Nouakchott\nLand area — 1,030,700 km²\nSovereign neighbours — 3: Algeria, Mali, Senegal, plus the disputed territory of Western Sahara\nCoastline — 754 km\nRailway — 704 km, open since 1963\nAverage annual freight — 16.6 million tonnes\nBanc d'Arguin National Park — 12,000 km², World Heritage since 1989\n\nThe Richat Structure is the other reason people come. It is a 40 km concentric bullseye in the desert, visible from orbit, and it is not an impact crater — that idea was tested in the 1960s and failed, with no shock metamorphism found and a reported coesite later identified as barite. It is a deeply eroded dome, pushed up by a body of magma underneath and then cut open by erosion. The carbonatite dikes in it cooled 94 to 104 million years ago.\n\nWHERE TO GO\nChinguetti — founded in AD 777, refounded in the 13th century, with five surviving manuscript libraries. World Heritage since 1996.\nBanc d'Arguin — 12,000 km² where the desert runs into the Atlantic. Mauritania's coastal wetlands hold over two million wintering waders, four species of them above 100,000 each.\nThe Richat Structure — go up in something, or walk the rings.\n\nTwo things we cut: the train's total weight, which nobody states and which we are not going to get by multiplying, and any \"world's longest train\" record, because the record article makes no claim for it at all.\n\nWould you ride on top of the ore?",
+ "tags": [
+  "mauritania",
+  "ironoretrain",
+  "chinguetti",
+  "richatstructure",
+  "bancdarguin",
+  "sahara",
+  "traintravel",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

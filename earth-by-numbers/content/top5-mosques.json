@@ -1,0 +1,90 @@
+{
+ "slug": "top5-mosques",
+ "kind": "top5",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "top5-mosques",
+   "archetype": "steppe",
+   "palette": "top5-mosques",
+   "element": "dome",
+   "kicker": "MOSQUES",
+   "region": "Top 5 / Opinion",
+   "hook": "The Blue Mosque is a queue with a dome.",
+   "stats": [
+    [
+     "05",
+     "places ranked"
+    ],
+    [
+     "—",
+     "opinion, not fact"
+    ]
+   ],
+   "was_hook": {
+    "title": "The Blue Mosque<br>is a queue<br>with a dome.",
+    "sub": "Five mosques worth the detour. Opinion, not fact.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 1",
+   "rank": "01",
+   "place": "Jameh Mosque of Isfahan",
+   "where": "Isfahan, Iran",
+   "note": "Twelve centuries of building in one courtyard, every dynasty adding a room and arguing with the last one in brick. The best architecture lesson on Earth and almost nobody queues for it.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 2",
+   "rank": "02",
+   "place": "Wazir Khan Mosque",
+   "where": "Lahore, Pakistan",
+   "note": "Tilework so dense it reads as textile rather than building, down a bazaar lane with no view of it until you are inside the gate. Tiny, and better for it.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 3",
+   "rank": "03",
+   "place": "Mezquita",
+   "where": "Córdoba, Spain",
+   "note": "A forest of double-tiered arches with a cathedral dropped into the middle of it in the 16th century. The intrusion is part of the point now, however much that annoys everyone.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 4",
+   "rank": "04",
+   "place": "Sheikh Lotfollah",
+   "where": "Isfahan, Iran",
+   "note": "A dome that goes gold then pink as the light moves, over a prayer hall with no minaret and no crowd. Built as a private mosque and it still feels like one.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 5",
+   "rank": "05",
+   "place": "Sultan Qaboos Grand Mosque",
+   "where": "Muscat, Oman",
+   "note": "The only modern one here that earns it. Restrained where the Gulf's others shout, and the one place on this list that makes non-Muslim visitors genuinely welcome.",
+   "bg": "",
+   "handle": true
+  }
+ ],
+ "caption": "The Blue Mosque is a queue with a dome.\n\nIt is a great building that you will experience as a shuffling line, a bag check and a roped-off carpet, surrounded by people photographing the ceiling because there is nothing else to do. Istanbul deserves better than being a single stop, and mosque architecture deserves better than being one Instagram interior.\n\nFive that are worth the detour:\n\n01 JAMEH MOSQUE OF ISFAHAN, Iran — twelve centuries of construction around one courtyard, each dynasty adding a hall and quietly contradicting the previous one. If you only see one piece of Islamic architecture in your life, see this instead of the famous ones.\n\n02 WAZIR KHAN MOSQUE, Lahore — tilework so fine and so dense it stops reading as architecture and starts reading as cloth. It is down a lane in the walled city with no grand approach, and it is small.\n\n03 MEZQUITA, Córdoba — the arcade of double arches, with a cathedral cut into the centre of it in the 1500s. Purists have been furious for five hundred years. The collision is now the most interesting thing about the building.\n\n04 SHEIKH LOTFOLLAH, Isfahan — no minaret, no crowd, and a dome that changes colour through the day. Built for a court rather than a city, and it has kept that scale.\n\n05 SULTAN QABOOS GRAND MOSQUE, Muscat — the only recent building here that justifies itself. Where the Gulf's other grand mosques compete on size, this one is quiet, and it actually wants visitors.\n\nThis is opinion. It is a list of buildings, which means it is taste wearing a ranking's clothes.\n\nWhich one did we get wrong — and go on, defend the Blue Mosque.",
+ "tags": [
+  "mosque",
+  "islamicarchitecture",
+  "isfahan",
+  "lahore",
+  "cordoba",
+  "muscat",
+  "wazirkhanmosque",
+  "architecture",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

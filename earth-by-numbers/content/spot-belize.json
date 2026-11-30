@@ -1,0 +1,128 @@
+{
+ "slug": "spot-belize",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-belize",
+   "archetype": "islands",
+   "palette": "spot-belize",
+   "element": "lighthouse",
+   "kicker": "BELIZE",
+   "region": "Lighthouse Reef / Caribbean",
+   "hook": "A 318 m hole, 124 m deep, in the middle of a reef.",
+   "stats": [
+    [
+     "22,966 km²",
+     "LAND AREA"
+    ],
+    [
+     "2",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "Belmopan",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "A 318 m hole,<br>124 m deep,<br>in the middle<br>of a reef.",
+    "sub": "It was dry land once. Then the sea came back.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Belmopan"
+    ],
+    [
+     "Land area",
+     "22,966 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "2"
+    ],
+    [
+     "Official language",
+     "English"
+    ],
+    [
+     "Currency",
+     "Belize dollar (BZD)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "The Great Blue Hole",
+     "note": "318 m across and 124 m deep, a marine sinkhole on Lighthouse Reef. The stalactites inside it date to roughly 153,000, 66,000, 60,000 and 15,000 years ago."
+    },
+    {
+     "name": "The Belize Barrier Reef",
+     "note": "300 km of it, part of the 900 km Mesoamerican system, and the second largest coral reef system in the world. World Heritage since 1996."
+    },
+    {
+     "name": "Caves with people still in them",
+     "note": "Actun Tunichil Muknal runs about 4.8 km, with 14 sets of skeletal remains in the upper chamber and a river wade to get there."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "The capital was moved inland after a hurricane, and it is still tiny.",
+   "sub": "Hurricane Hattie destroyed about 75% of the houses and businesses in low-lying Belize City in 1961. A site was chosen in 1962 and the government moved to Belmopan in 1970. It remains the smallest capital city in the continental Americas by population.",
+   "source": "Belmopan. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Lighthouse Reef",
+     "note": "An atoll about 35 km long and 8 km wide, 80 km out from Belize City, with a lagoon of 120 km² only 2 to 6 m deep. The hole is in it."
+    },
+    {
+     "name": "Half Moon Caye",
+     "note": "0.168 km² of island — a bird sanctuary since 1924 and Belize's first nature reserve in 1981. One of the few viable red-footed booby colonies in the western Caribbean."
+    },
+    {
+     "name": "Caracol",
+     "note": "Caana stands 43 m, the tallest man-made structure in Belize, on a plateau 500 m above the sea. Its area and population are both given two ways, so we are quoting neither."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "There is a hole in the sea off Belize, 318 metres across and 124 metres deep.\n\nIt was dry land once. Then the sea came back. The Great Blue Hole is a marine sinkhole on Lighthouse Reef, and the way we know its history is the stalactites inside it: formations dated to roughly 153,000, 66,000, 60,000 and 15,000 years ago, which can only grow in air. It was a limestone cave system during phases of the Quaternary glaciation, when sea levels were far lower. When the ocean rose, the cave flooded. Cousteau's expedition confirmed the karst limestone in 1971.\n\nBELIZE BY NUMBERS\nCapital — Belmopan, moved there in 1970\nLand area — 22,966 km²\nSovereign neighbours — 2: Guatemala and Mexico\nGreat Blue Hole — 318 m across, 124 m deep\nBelize Barrier Reef — 300 km, World Heritage since 1996\nLighthouse Reef — about 35 km by 8 km, lagoon 120 km²\nActun Tunichil Muknal — about 4.8 km of cave, 14 sets of remains\n\nBelize is also the only country in Central America where English is the official language — stated flatly by Wikipedia, which is the only reason we are willing to say \"only\".\n\nThe reef is the second largest coral reef system in the world after Australia's, and two articles agree on that. One caution: its infobox carries the bare years \"Endangered: 2009–2018\" without saying what they mark, so we are not narrating a listing and a delisting around them.\n\nWHERE TO GO\nLighthouse Reef — the atoll, 80 km offshore, with a lagoon 2 to 6 m deep and the hole punched through it.\nHalf Moon Caye — 0.168 km², a bird sanctuary since 1924 and the country's first nature reserve in 1981.\nActun Tunichil Muknal — you wade in. The \"Crystal Maiden\" is believed to be a 17-year-old boy.\n\nThree figures we cut: Caracol's area and population, each given several ways, and the Cockscomb Basin's \"world's first jaguar preserve\", which is a book title rather than a claim the article makes.\n\nWould you dive the hole, or is 124 m of nothing beneath you too much?",
+ "tags": [
+  "belize",
+  "greatbluehole",
+  "belizebarrierreef",
+  "lighthousereef",
+  "caracol",
+  "actuntunichilmuknal",
+  "diving",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

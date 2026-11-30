@@ -1,0 +1,92 @@
+{
+ "slug": "spain-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spain-crazy",
+   "archetype": "coast_cliff",
+   "palette": "spain-crazy",
+   "element": "house",
+   "kicker": "SPAIN",
+   "region": "Bidasoa / Basque coast",
+   "hook": "There is an island that changes country twice a year.",
+   "stats": [
+    [
+     "0.682 ha",
+     "PHEASANT ISLAND"
+    ],
+    [
+     "12.9 km²",
+     "LLÍVIA"
+    ],
+    [
+     "1.2 km",
+     "THE BORDER WITH GIBRALTAR"
+    ]
+   ],
+   "was_hook": {
+    "title": "There is an island<br>that changes<br>country twice<br>a year.",
+    "sub": "Spain has it from February. France takes it back in August.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "0.682",
+   "numsize": "s3",
+   "bg": "",
+   "label": "ha — Pheasant Island, the whole condominium",
+   "title": "Spanish from 1 February, French from 1 August, and uninhabited all year.",
+   "size": "h-sm",
+   "source": "Pheasant Island. The world's smallest condominium, under the Treaty of the Pyrenees, 1659. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "12.9",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "km² — Llívia, a Spanish town inside France",
+   "title": "The 1659 treaty handed France the villages of Cerdanya. Llívia was a town.",
+   "size": "h-sm",
+   "source": "Llívia. Confirmed by the Treaty of Llívia, 1660. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "1.2",
+   "numsize": "s3",
+   "bg": "",
+   "label": "km — the border with Gibraltar",
+   "title": "Ceded to Britain in perpetuity in 1713, and Spain still does not accept where the line runs.",
+   "size": "h-sm",
+   "source": "Gibraltar–Spain border, citing the Treaty of Utrecht. The same 1.2 km is given by Borders of Spain. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "The highest point in Spain is not in Europe.",
+   "sub": "Teide, on Tenerife, is 3,715 m — the highest point in Spain and the highest of any island in the Atlantic. Mulhacén, at 3,479 m, is only the highest in peninsular Spain. Spain also holds two cities in Africa: Ceuta at 18.5 km² and Melilla at 12.3 km².",
+   "source": "Teide; Mulhacén; Ceuta; Melilla. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "There is an island that changes country twice a year, and nobody lives on it.\n\nSpain has it from February. France takes it back in August. Pheasant Island sits in the Bidasoa river on the border, all 0.682 hectares of it, and it is the smallest condominium in the world — jointly sovereign, governed by the naval commander of Hondarribia from 1 February to 31 July and by a French viceroy from 1 August to 31 January. The arrangement dates from the Treaty of the Pyrenees in 1659. Access is forbidden except on the occasional heritage open day.\n\nSPAIN BY NUMBERS\nPheasant Island — 0.682 ha, Spanish Feb–Jul, French Aug–Jan\nLlívia — 12.9 km² of Spain entirely inside France\nBorder with Gibraltar — 1.2 km\nCeuta — 18.5 km², on the North African coast\nMelilla — 12.3 km², same\nHighest point — Teide, 3,715 m, in the Canary Islands\nNarrowest point of the Strait of Gibraltar — 14.2 km\n\nLlívia is the same treaty's other loose end. France was to receive the villages of northern Cerdanya; Llívia was the ancient capital of the comarca and therefore a town, not a village, so it stayed Spanish. It is still there, 12.9 km² of Spain surrounded by the Pyrénées-Orientales, with 45 cairns marking the line.\n\nThen there is Gibraltar: a 1.2 km border that three Wikipedia articles agree on, created by a treaty in 1713 that contained no map, which is why Spain does not accept where the line sits.\n\nOne figure we cut: Spain's total land border length. Two articles give 1,928 km and 1,918 km, and neither adds up to its own list of segments.\n\nWhich of these did you not know Spain had?",
+ "tags": [
+  "spain",
+  "pheasantisland",
+  "llivia",
+  "ceuta",
+  "melilla",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

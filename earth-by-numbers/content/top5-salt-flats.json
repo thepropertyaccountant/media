@@ -1,0 +1,90 @@
+{
+ "slug": "top5-salt-flats",
+ "kind": "top5",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "top5-salt-flats",
+   "archetype": "dunes",
+   "palette": "top5-salt-flats",
+   "element": "rig",
+   "kicker": "SALT FLATS",
+   "region": "Top 5 / Opinion",
+   "hook": "Uyuni is a car park with a reflection.",
+   "stats": [
+    [
+     "05",
+     "places ranked"
+    ],
+    [
+     "—",
+     "opinion, not fact"
+    ]
+   ],
+   "was_hook": {
+    "title": "Uyuni is a car<br>park with a<br>reflection.",
+    "sub": "Five salt flats that are not a photo queue. Opinion, not fact.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 1",
+   "rank": "01",
+   "place": "Chott el Djerid",
+   "where": "Tozeur, Tunisia",
+   "note": "A crust that cracks into plates the size of tables, with mirages that genuinely fool you. A road runs straight across it and there is nobody on it.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 2",
+   "rank": "02",
+   "place": "Makgadikgadi",
+   "where": "Botswana",
+   "note": "Pans so flat and empty the horizon curves, and in the wet they fill and bring flamingos and zebra. Two landscapes in one place, six months apart.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 3",
+   "rank": "03",
+   "place": "Salinas Grandes",
+   "where": "Jujuy and Salta, Argentina",
+   "note": "The one next door to Uyuni's hype, at altitude, with salt-cutters still working it by hand in blocks. Same light, a fraction of the traffic.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 4",
+   "rank": "04",
+   "place": "Bonneville Salt Flats",
+   "where": "Utah, United States",
+   "note": "A hard white plain built for going fast in a straight line, and it has been used for exactly that for a century. Industrial, not pretty, and unforgettable.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 5",
+   "rank": "05",
+   "place": "Lake Assal",
+   "where": "Afar, Djibouti",
+   "note": "Salt, basalt and turquoise water in the hottest place anyone lives. The least comfortable entry here and the one you will still be describing years later.",
+   "bg": "",
+   "handle": true
+  }
+ ],
+ "caption": "Uyuni is a car park with a reflection.\n\nThe world's most photographed salt flat is now a day-trip conveyor: the same 4x4 convoy, the same train cemetery, the same hour at the same puddle while nine other groups do perspective jokes behind you. The flat is extraordinary. The experience of it has been industrialised.\n\nFive that have not been:\n\n01 CHOTT EL DJERID, Tunisia — a salt crust that breaks into plates the size of dining tables, with real mirages, and a causeway road across it that you will have largely to yourself.\n\n02 MAKGADIKGADI, Botswana — pans flat enough that the horizon bends. Dry, it is the emptiest place you will stand in; wet, it fills and brings flamingos. Go twice.\n\n03 SALINAS GRANDES, Argentina — high-altitude salt directly across the Andes from Uyuni's queue, still being cut by hand into blocks. The same light, a tenth of the people.\n\n04 BONNEVILLE, Utah — not beautiful. A hard white plain that exists in the public imagination because people drive cars across it very fast, which they have done for a century. Worth going for what it means rather than how it looks.\n\n05 LAKE ASSAL, Djibouti — salt pans against black basalt and improbably blue water, in the Afar, in heat that is difficult to describe. The least pleasant trip on this list and the one that sticks.\n\nThis is opinion. Salt flats are all, in the end, flat and salty, and which one moves you is entirely about what else is happening around it.\n\nTell us which one we are wrong about. And if Uyuni did it for you, say so.",
+ "tags": [
+  "saltflats",
+  "chotteldjerid",
+  "makgadikgadi",
+  "salinasgrandes",
+  "bonneville",
+  "lakeassal",
+  "desert",
+  "offthebeatenpath",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

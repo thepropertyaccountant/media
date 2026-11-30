@@ -1,0 +1,90 @@
+{
+ "slug": "top5-hill-stations",
+ "kind": "top5",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "top5-hill-stations",
+   "archetype": "terraces",
+   "palette": "top5-hill-stations",
+   "element": "house",
+   "kicker": "HILL STATIONS",
+   "region": "Top 5 / Opinion",
+   "hook": "Shimla is a traffic jam at altitude.",
+   "stats": [
+    [
+     "05",
+     "places ranked"
+    ],
+    [
+     "—",
+     "opinion, not fact"
+    ]
+   ],
+   "was_hook": {
+    "title": "Shimla is a<br>traffic jam<br>at altitude.",
+    "sub": "Five hill stations that still work. Opinion, not fact.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 1",
+   "rank": "01",
+   "place": "Munnar",
+   "where": "Kerala, India",
+   "note": "Tea on every slope in every direction, in a part of India that was never really about escaping the heat for the British. Cardamom hills behind, and rain you should plan around.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 2",
+   "rank": "02",
+   "place": "Nuwara Eliya",
+   "where": "Sri Lanka",
+   "note": "Mock-Tudor hotels and a racecourse at altitude, which is absurd, and the tea country around it is the best train ride in Asia.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 3",
+   "rank": "03",
+   "place": "Đà Lạt",
+   "where": "Lâm Đồng, Vietnam",
+   "note": "Built by the French to escape Saigon and now a Vietnamese holiday town with flower farms, pine forest and a genuinely odd architectural streak.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 4",
+   "rank": "04",
+   "place": "Ziro Valley",
+   "where": "Arunachal Pradesh, India",
+   "note": "Apatani rice-and-fish terraces in a flat valley ringed by pine ridges. Needs a permit, which is exactly why it is still like this.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 5",
+   "rank": "05",
+   "place": "Cameron Highlands",
+   "where": "Pahang, Malaysia",
+   "note": "Tea, strawberries and mossy forest a few hours from Kuala Lumpur. The most developed entry here, and the jungle trails above the plantations redeem it.",
+   "bg": "",
+   "handle": true
+  }
+ ],
+ "caption": "Shimla is a traffic jam at altitude.\n\nThe original hill station has become a hill city: the Mall crowded, the ridge built out, and the road up queued bumper to bumper through the season. The point of a hill station was to leave the crowd behind. Shimla is now the crowd, at 2,000 metres.\n\nFive that still do the job:\n\n01 MUNNAR, Kerala — tea on every visible slope, cardamom hills behind it, and a landscape that is worth the trip rather than just cooler than the plains. Check the monsoon before you book.\n\n02 NUWARA ELIYA, Sri Lanka — a racecourse and mock-Tudor hotels at altitude in the tropics, which is ridiculous and charming, and the train in through the tea estates is the best rail journey in Asia.\n\n03 ĐÀ LẠT, Vietnam — built by the French to get out of Saigon, and now thoroughly a Vietnamese holiday town. Pine forest, flower farms, and some of the strangest buildings in the country.\n\n04 ZIRO VALLEY, Arunachal Pradesh — Apatani terraces growing rice and fish in the same paddies, in a flat-bottomed valley ringed by pine. You need a permit to go, which is the whole reason it is still worth going.\n\n05 CAMERON HIGHLANDS, Malaysia — the most built-up entry here, saved by the mossy forest trails above the tea. Easy to reach from Kuala Lumpur, which is both the appeal and the problem.\n\nThis is opinion. Hill stations are nostalgia with a view, and your nostalgia is not ours.\n\nWhich hill station still works for you? And defend Shimla if you can.",
+ "tags": [
+  "hillstation",
+  "munnar",
+  "nuwaraeliya",
+  "dalat",
+  "zirovalley",
+  "cameronhighlands",
+  "teacountry",
+  "mountains",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

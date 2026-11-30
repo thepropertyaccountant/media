@@ -1,0 +1,128 @@
+{
+ "slug": "spot-bulgaria",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-bulgaria",
+   "archetype": "forest_valley",
+   "palette": "spot-bulgaria",
+   "element": "church",
+   "kicker": "BULGARIA",
+   "region": "Rila / Bulgaria",
+   "hook": "The oldest worked gold in the world came out of Varna.",
+   "stats": [
+    [
+     "110,994 km²",
+     "LAND AREA"
+    ],
+    [
+     "5",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "Sofia",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "The oldest<br>worked gold in<br>the world came<br>out of Varna.",
+    "sub": "Six kilos of it, buried before the pyramids were thought of.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Sofia"
+    ],
+    [
+     "Land area",
+     "110,994 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "5"
+    ],
+    [
+     "Official language",
+     "Bulgarian"
+    ],
+    [
+     "Currency",
+     "Euro (EUR)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "The Varna gold",
+     "note": "About 3,000 gold objects, some 6 kilograms in all, from 294 graves dated 4,600 to 4,200 BC. Wikipedia calls it the oldest gold treasure and jewellery in the world."
+    },
+    {
+     "name": "Rila Monastery",
+     "note": "Founded in the 10th century at 1,147 m, World Heritage since 1983. Three hundred chambers, and the Hrelja Tower dates from 1334."
+    },
+    {
+     "name": "Musala and the Rila lakes",
+     "note": "Musala is 2,925 m, the highest point in Bulgaria and in the whole Balkan Peninsula. The Seven Rila Lakes sit between about 2,100 and 2,500 m."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "In February 2026 the lev stopped being money after 146 years.",
+   "sub": "Bulgaria adopted the euro on 1 January 2026, the 21st member of the eurozone, at a fixed rate of one euro to 1.95583 leva. Cash circulated in parallel for a month. Since 1 February 2026 the euro has been the country's sole legal currency.",
+   "source": "Adoption of the euro in Bulgaria. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Plovdiv",
+     "note": "Considered the oldest continually inhabited city in Europe, lived in since about 6,000 BCE. Its Roman theatre held up to 7,000 and still holds concerts."
+    },
+    {
+     "name": "Nesebar",
+     "note": "A rock peninsula on the Black Sea with forty churches surviving whole or in part, Greek since the 6th century BC. World Heritage since 1983."
+    },
+    {
+     "name": "Belogradchik",
+     "note": "Sandstone towers up to 200 m high in the northwest, with a fortress built into the gaps between them."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "The oldest worked gold in the world came out of a cemetery in Varna.\n\nSix kilos of it, buried before anyone had thought of a pyramid. Wikipedia's sentence is unusually direct: \"The oldest gold treasure and jewelry in the world, dating from 4600 BC to 4200 BC, was discovered at the site.\" The Varna Necropolis held 294 graves and about 3,000 gold objects — roughly 6 kilograms in total, made by people with no writing, no wheel and no state, two thousand years before the Giza pyramids.\n\nBULGARIA BY NUMBERS\nCapital — Sofia\nLand area — 110,994 km²\nSovereign neighbours — 5: Greece, Turkey, Serbia, North Macedonia, Romania\nVarna gold — about 3,000 objects, roughly 6 kg, 4600–4200 BC\nMusala — 2,925 m, the highest point in the Balkans\nRila Monastery — founded in the 10th century, at 1,147 m\nCurrency — the euro, since 1 January 2026\n\nA note on that last line, because it is recent. Bulgaria adopted the euro on 1 January 2026 as the 21st member of the eurozone, at a fixed 1.95583 leva to the euro. Both circulated as cash through January. Since 1 February 2026 the euro has been the sole legal currency, which ended 146 years of the lev.\n\nWhile checking, we found an error in our own reference data: the dataset we use gives Bulgaria's area as 110,879 km², which Wikipedia says is its Black Sea economic zone. The land area is 110,994 km².\n\nWHERE TO GO\nPlovdiv — \"considered the oldest European continually inhabited city\", inhabited since around 6,000 BCE, with a Roman theatre that seated up to 7,000 and still gets used.\nNesebar — forty surviving churches on a Black Sea peninsula, a Greek colony from the start of the 6th century BC, World Heritage since 1983.\nRila Monastery — 1,147 m up in the mountains, 300 chambers, and a tower from 1334 that survived everything built around it.\n\nTwo figures we cut: Rila's floor area, 8.7 hectares in one place and 8,800 m² in another, and Belogradchik's formation age, which the article flags as inconsistent itself.\n\nWhich would you rather see — the gold, or the monastery?",
+ "tags": [
+  "bulgaria",
+  "varna",
+  "varnagold",
+  "rilamonastery",
+  "plovdiv",
+  "nesebar",
+  "musala",
+  "balkans",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "kenya-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "kenya-crazy",
+   "archetype": "lake",
+   "palette": "kenya-crazy",
+   "element": "boat",
+   "kicker": "KENYA",
+   "region": "Lake Turkana / Rift Valley",
+   "hook": "The largest permanent desert lake on Earth is in Kenya.",
+   "stats": [
+    [
+     "6,405 km²",
+     "LAKE TURKANA"
+    ],
+    [
+     "5,199 m",
+     "MOUNT KENYA"
+    ],
+    [
+     "6.9",
+     "HECTARES OF ICE LEFT ON MOUNT"
+    ]
+   ],
+   "was_hook": {
+    "title": "The largest<br>permanent desert<br>lake on Earth<br>is in Kenya.",
+    "sub": "It is also the most alkaline lake there is.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "6,405",
+   "numsize": "s3",
+   "bg": "",
+   "label": "km² — Lake Turkana",
+   "title": "The world's largest permanent desert lake, and its largest alkaline lake. World Heritage since 1997.",
+   "size": "h-sm",
+   "source": "Lake Turkana; List of World Heritage Sites in Kenya. Listed as in danger in 2018 over an upstream dam. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "5,199",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "m — Mount Kenya, just south of the equator",
+   "title": "The second highest mountain in Africa, and the country is named after it.",
+   "size": "h-sm",
+   "source": "Mount Kenya. Batian, the summit. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "6.9",
+   "numsize": "s3",
+   "bg": "",
+   "label": "hectares of ice left on Mount Kenya",
+   "title": "A 2024 study found 10% of the 1980s glacier area remaining, about half what was there in 2016.",
+   "size": "h-sm",
+   "source": "Mount Kenya. The 1980s area was about 0.7 km². The glaciers may be gone by 2050. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "Lake Bogoria has more true geysers than anywhere in Africa.",
+   "sub": "At least ten of them, in four groups, erupting up to five metres. It is one of the three lakes in the Kenya Lake System, World Heritage since 2011, strung along a rift that runs the length of the country from Turkana in the north to Magadi in the south.",
+   "source": "Lake Bogoria; Great Rift Valley, Kenya; List of World Heritage Sites in Kenya. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "The largest permanent desert lake on Earth is in Kenya, and it is the most alkaline lake there is as well.\n\nLake Turkana covers 6,405 km² in the far north, 250 km long and never more than 30 km wide, sitting in country that gets almost no rain. Wikipedia gives it two superlatives in one sentence: the world's largest permanent desert lake and the world's largest alkaline lake. By volume it is the fourth largest salt lake anywhere. Its national parks have been World Heritage since 1997, and were added to the danger list in 2018 over a dam upstream in Ethiopia.\n\nKENYA BY NUMBERS\nLake Turkana — 6,405 km², up to 125 m deep\nMount Kenya — 5,199 m at Batian, second highest in Africa\nIce left on Mount Kenya — about 6.9 hectares, per a 2024 study\nGlacier area in the 1980s — about 0.7 km²\nGeysers at Lake Bogoria — at least ten, erupting up to 5 m\nLatitude — Kenya runs between 5°N and 5°S\nLand neighbours — 5, over 3,446 km of border\n\nMount Kenya is the melancholy number. Its glaciers covered about 0.7 km² in the 1980s, already far less than when they were first described in the 1890s. A 2024 study found roughly a tenth of that 1980s area left — around 6.9 hectares, about half what was there in 2016. Wikipedia says they may be gone by 2050.\n\nWe are not giving you a glacier count: one article says eleven, another twelve, and the honest answer is that it changes. We are also not telling you how far the summit is from the equator, because the same article says 16.5 km in one paragraph and 20 km in another. Just south of it will do.\n\nThe Rift is the thread tying all of this together. It runs north to south through the country as part of the Gregory Rift, and the lakes hang off it in order: Turkana, Logipi, Baringo, Bogoria, Nakuru, Elmenteita, Naivasha, Magadi. Bogoria, Nakuru and Elmenteita make up the Kenya Lake System, World Heritage since 2011.\n\nTurkana or Mount Kenya — which would you rather see first?",
+ "tags": [
+  "kenya",
+  "laketurkana",
+  "mountkenya",
+  "riftvalley",
+  "lakebogoria",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

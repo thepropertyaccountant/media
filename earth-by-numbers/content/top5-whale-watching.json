@@ -1,0 +1,90 @@
+{
+ "slug": "top5-whale-watching",
+ "kind": "top5",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "top5-whale-watching",
+   "archetype": "coast_cliff",
+   "palette": "top5-whale-watching",
+   "element": "boat",
+   "kicker": "WHALE WATCHING",
+   "region": "Top 5 / Opinion",
+   "hook": "Reykjavík harbour is the worst base in Iceland.",
+   "stats": [
+    [
+     "05",
+     "places ranked"
+    ],
+    [
+     "—",
+     "opinion, not fact"
+    ]
+   ],
+   "was_hook": {
+    "title": "Reykjavík<br>harbour is the<br>worst base in<br>Iceland.",
+    "sub": "Five places to actually see whales. Opinion, not fact.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 1",
+   "rank": "01",
+   "place": "Península Valdés",
+   "where": "Chubut, Argentina",
+   "note": "Southern right whales calving in a sheltered gulf, close enough to watch from the shore without a boat at all. Orcas intentionally beach themselves here to hunt.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 2",
+   "rank": "02",
+   "place": "Laguna San Ignacio",
+   "where": "Baja California Sur, Mexico",
+   "note": "Grey whales that approach the boats themselves, in a lagoon where the rules keep the number of boats down. The one place where the animal decides.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 3",
+   "rank": "03",
+   "place": "Kaikōura",
+   "where": "New Zealand",
+   "note": "A submarine canyon close inshore means resident sperm whales year-round and a short run out to them. Dusky dolphins in the hundreds as a bonus.",
+   "bg": ""
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 4",
+   "rank": "04",
+   "place": "Azores",
+   "where": "Pico and Faial, Portugal",
+   "note": "Lookouts on the cliffs spot from land and radio the boats, a method inherited from whaling. Sperm whales resident, blues and fins passing through in spring.",
+   "bg": "ink"
+  },
+  {
+   "type": "rank",
+   "kicker": "No. 5",
+   "rank": "05",
+   "place": "Skjálfandi Bay",
+   "where": "Húsavík, Iceland",
+   "note": "The Icelandic answer, four hours north of the one everyone books. Humpbacks in a shallow bay, and blue whales if the summer is kind.",
+   "bg": "",
+   "handle": true
+  }
+ ],
+ "caption": "Reykjavík harbour is the worst place in Iceland to look for a whale.\n\nIt is also where most people book, because it is where they already are. You get a long motor out of a busy bay, a thin chance, and a refund voucher for another sailing you will not have time to take. Iceland is a superb place to see whales. The capital is not the place to leave from.\n\nFive places to actually see them:\n\n01 PENÍNSULA VALDÉS, Argentina — southern right whales come into sheltered gulfs to calve, close enough to watch from the cliffs without a boat. The orcas here deliberately strand themselves on the beach to take sea lions, which is behaviour recorded almost nowhere else.\n\n02 LAGUNA SAN IGNACIO, Mexico — grey whales approach the boats on their own initiative, in a lagoon where boat numbers are capped. The only entry on this list where the whale is making the decision.\n\n03 KAIKŌURA, New Zealand — a deep submarine canyon runs in close to shore, which means resident sperm whales all year and a short boat ride rather than a long one. Dusky dolphins arrive in the hundreds.\n\n04 AZORES — the spotters still work from clifftop lookouts and radio the boats, a technique carried over directly from the whaling era. Resident sperm whales, with blue and fin whales passing in spring.\n\n05 SKJÁLFANDI BAY, Húsavík — the Iceland trip worth taking, four hours north of the one everyone books. A shallow bay, humpbacks close in, and blue whales in a good summer.\n\nThis is opinion, and it is also animals, so nothing here is a guarantee. Anyone promising you a sighting is selling something.\n\nWhere have you actually seen one? And tell us if Reykjavík came good for you.",
+ "tags": [
+  "whalewatching",
+  "peninsulavaldes",
+  "lagunasanignacio",
+  "kaikoura",
+  "azores",
+  "husavik",
+  "wildlife",
+  "oceanlife",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

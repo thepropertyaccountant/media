@@ -1,0 +1,128 @@
+{
+ "slug": "spot-bangladesh",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-bangladesh",
+   "archetype": "delta",
+   "palette": "spot-bangladesh",
+   "element": "boat",
+   "kicker": "BANGLADESH",
+   "region": "Sundarbans / Ganges delta",
+   "hook": "The Sixty Dome Mosque has eighty-one domes.",
+   "stats": [
+    [
+     "148,460 km²",
+     "LAND AREA"
+    ],
+    [
+     "2",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "Dhaka",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "The Sixty Dome<br>Mosque has<br>eighty-one<br>domes.",
+    "sub": "The sixty in the name is probably the pillars.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Dhaka"
+    ],
+    [
+     "Land area",
+     "148,460 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "2"
+    ],
+    [
+     "Official language",
+     "Bengali"
+    ],
+    [
+     "Currency",
+     "Taka (BDT)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "The largest delta on Earth",
+     "note": "The Ganges Delta covers more than 105,000 km², and 67% of it is Bangladesh. Deltaic plain makes up 79% of the country."
+    },
+    {
+     "name": "The Sundarbans",
+     "note": "10,277 km² of tidal mangrove forest, roughly 60% of it Bangladeshi. The Bangladeshi sanctuaries have been World Heritage since 1997."
+    },
+    {
+     "name": "Rivers as infrastructure",
+     "note": "Bangladesh has over 57 trans-boundary rivers, more than any other nation-state. Boats are not a novelty here, they are the road."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "Nobody can agree which beach is the longest, and the maths says they can't.",
+   "sub": "Cox's Bazar is an unbroken 120 km of sand, and its own article calls it the world's longest. Wikipedia's list of longest beaches puts Praia do Cassino in Brazil first at 212 to 254 km and Cox's Bazar third — then marks the Brazilian record disputed and points at the coastline paradox, where measuring more finely always gives you a longer answer.",
+   "source": "Cox's Bazar; List of longest beaches; Praia do Cassino. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Mosque City of Bagerhat",
+     "note": "World Heritage since 1985. The Sixty Dome Mosque, built 1442 to 1459, carries 77 domes in the hall and one on each corner — 81 — on 60 stone columns."
+    },
+    {
+     "name": "Somapura Mahavihara",
+     "note": "A Buddhist monastery at Paharpur with 177 monastic cells, built under the Pala kings around the turn of the 9th century. World Heritage since 1985."
+    },
+    {
+     "name": "Saint Martin's Island",
+     "note": "The only coral island in the country, about 9 km off the tip of the Teknaf peninsula. The waters around it became a marine protected area in 2022."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "The Sixty Dome Mosque in Bangladesh has eighty-one domes.\n\nThe sixty in the name is probably the pillars. Count the roof and you get 77 low domes across the hall plus one on each corner — 81. Count the supports and you get 60 slender stone columns, which is very likely what the Bengali name was describing all along. Built 1442 to 1459 by Khan Jahan Ali, governor of the Sundarbans, and World Heritage since 1985 as part of the Mosque City of Bagerhat.\n\nBANGLADESH BY NUMBERS\nCapital — Dhaka\nLand area — 148,460 km² (the statistics bureau gives 147,570)\nSovereign neighbours — 2\nGanges Delta — over 105,000 km², the largest on Earth\nShare of it in Bangladesh — 67%\nDeltaic plain — 79% of the country\nSundarbans — 10,277 km², about 60% Bangladeshi\nTrans-boundary rivers — over 57, more than any nation-state\nCox's Bazar beach — 120 km, unbroken\n\nThe delta explains the country. More than 105,000 km², the largest river delta on Earth, two-thirds of it inside Bangladesh, and 79% of the country is deltaic plain. Three of the great rivers of Asia arrive in one place and put their silt down.\n\nOn Cox's Bazar we disagree with half the internet. The beach is 120 km of unbroken sand, confirmed twice. But the \"world's longest\" title is contested inside Wikipedia itself: its list of longest beaches puts Praia do Cassino first at 212 to 254 km and Cox's Bazar third — then marks the Brazilian claim disputed too, pointing at the coastline paradox. Measure a coast more finely and it gets longer, so the question may have no fixed answer at all.\n\nWHERE TO GO\nBagerhat — the 81 domes, and a city that once held far more mosques than the fifty-odd still standing.\nSomapura Mahavihara — 177 monastic cells at Paharpur, World Heritage since 1985.\nSaint Martin's Island — the country's only coral island, protected since 2022.\n\nTwo figures we cut: the Sundarbans tiger count, where two articles offer six irreconcilable numbers, and the familiar \"700 rivers\" — the 57 trans-boundary rivers is the sourced one.\n\nWere you told Cox's Bazar was the longest? Who told you?",
+ "tags": [
+  "bangladesh",
+  "sundarbans",
+  "coxsbazar",
+  "bagerhat",
+  "gangesdelta",
+  "paharpur",
+  "southasia",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

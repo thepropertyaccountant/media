@@ -1,0 +1,92 @@
+{
+ "slug": "algeria-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "algeria-crazy",
+   "archetype": "steppe",
+   "palette": "algeria-crazy",
+   "element": "tent",
+   "kicker": "ALGERIA",
+   "region": "Tassili n'Ajjer / Sahara",
+   "hook": "One Algerian province is bigger than 129 countries.",
+   "stats": [
+    [
+     "336,839 km²",
+     "TAMANRASSET"
+    ],
+    [
+     "2,381,741 km²",
+     "THE LARGEST COUNTRY IN AFRICA"
+    ],
+    [
+     "15,000",
+     "ARTWORKS AT TASSILI N'AJJER"
+    ]
+   ],
+   "was_hook": {
+    "title": "One Algerian<br>province is bigger<br>than 129<br>countries.",
+    "sub": "And it is the leftover after the province was split in two.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "336,839",
+   "numsize": "s3",
+   "bg": "",
+   "label": "km² — Tamanrasset, the largest province",
+   "title": "Larger than Vietnam, Malaysia, Norway, Italy or Poland — and this is after 2019 took two districts off it.",
+   "size": "h-sm",
+   "source": "Tamanrasset Province. In Salah and In Guezzam became provinces in their own right in 2019. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "2,381,741",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "km² — the largest country in Africa",
+   "title": "Tenth largest in the world, and more than 80% of it is desert.",
+   "size": "h-sm",
+   "source": "Algeria; List of African countries by area; Geography of Algeria, citing the CIA World Factbook for the desert share. Source: Wikipedia. Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "15,000",
+   "numsize": "s3",
+   "bg": "",
+   "label": "artworks at Tassili n'Ajjer",
+   "title": "Paintings and engravings across one Saharan plateau, World Heritage since 1982.",
+   "size": "h-sm",
+   "source": "Saharan rock art; List of World Heritage Sites in Algeria. The dating is given three ways, so no date is stated. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "Algeria has seven land borders and six neighbours.",
+   "sub": "Tunisia, Libya, Niger, Mali, Mauritania and Morocco are sovereign states. The seventh border is with Western Sahara, a disputed territory that Wikipedia lists as a boundary without calling it a country. The highest point is Mount Tahat, 3,003 m, out in the Hoggar.",
+   "source": "Algeria; Geography of Algeria; Mount Tahat. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "One province of Algeria is bigger than 129 of the 194 UN member states.\n\nAnd it is the leftover after the province was split in two. Tamanrasset covers 336,839 km², which is larger than Vietnam, Malaysia, Norway, Italy or Poland — and that is the figure after 2019, when In Salah and In Guezzam were promoted out of it into provinces of their own.\n\nALGERIA BY NUMBERS\nArea — 2,381,741 km², largest in Africa, tenth in the world\nTamanrasset Province — 336,839 km², bigger than 129 countries\nDesert share — more than 80%\nHighest point — Mount Tahat, 3,003 m, in the Hoggar\nRock artworks at Tassili n'Ajjer — over 15,000\nLand borders — 7, with 6 sovereign neighbours\nProvinces — 69, as of 2025\n\nThe border count is worth getting right, because it is the same trap as China's. Algeria has seven land boundaries. Six are with countries: Tunisia, Libya, Niger, Mali, Mauritania, Morocco. The seventh is with Western Sahara, which Wikipedia lists as a boundary and pointedly does not call a state. \"Seven countries\" is wrong; \"seven borders, six countries\" is right.\n\nTassili n'Ajjer is the reason to go. Over 15,000 paintings and engravings on a sandstone plateau in the deep Sahara, World Heritage since 1982, recording a green Sahara with cattle and rivers in it. We are not dating the art: one article offers 10,000–6,000 years before present, \"up to 12,000 years ago\", and 5,000–3,900 BP, in that order.\n\nThe Casbah of Algiers has been World Heritage since 1992. Its citadel covers 9,000 square metres and dates from 1597.\n\nOne figure we cut: Algeria's total land border length. The infobox says 6,343 km, the body says 6,734 km, and the segments add up to the first one.\n\nHad you any idea a single province could be this big?",
+ "tags": [
+  "algeria",
+  "sahara",
+  "tassilinajjer",
+  "tamanrasset",
+  "hoggar",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

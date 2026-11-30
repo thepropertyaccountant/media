@@ -1,0 +1,128 @@
+{
+ "slug": "spot-uganda",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-uganda",
+   "archetype": "mountains",
+   "palette": "spot-uganda",
+   "element": "hut",
+   "kicker": "UGANDA",
+   "region": "Rwenzori / Uganda",
+   "hook": "There are glaciers on the equator, and they are going.",
+   "stats": [
+    [
+     "15.39% of the country",
+     "WATER"
+    ],
+    [
+     "5",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "Kampala",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "There are<br>glaciers on the<br>equator, and<br>they are going.",
+    "sub": "7.5 km² of ice in 1906. About 1.5 km² by 2005.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Kampala"
+    ],
+    [
+     "Water",
+     "15.39% of the country"
+    ],
+    [
+     "Sovereign neighbours",
+     "5"
+    ],
+    [
+     "Official languages",
+     "English and Swahili"
+    ],
+    [
+     "Currency",
+     "Ugandan shilling (UGX)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "The Rwenzori",
+     "note": "Permanently snow-capped and glaciated, just north of the equator. Margherita Peak reaches 5,109 m, and the range is the highest non-volcanic, non-orogenic mountains in the world."
+    },
+    {
+     "name": "Lake Victoria",
+     "note": "59,947 km², Africa's largest lake by area and the largest tropical lake in the world. Uganda holds 45% of it, Tanzania 49%, Kenya 6%."
+    },
+    {
+     "name": "Bwindi",
+     "note": "A forest running from 1,190 to 2,607 m, World Heritage since 1994. A 2018 census counted 459 mountain gorillas there in 36 groups, plus 16 loners."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "Uganda has the Nile's outflow and its highest sources, and neither is the source.",
+   "sub": "The Nile's formal source — the start of the longest year-round watercourse in its basin — is a spring at 2,539 m in Rwanda. Lake Victoria is only informally called the source, because it feeds the White Nile at Jinja. The Ripon and Owen falls where Speke's river left the lake are under the Nalubaale dam.",
+   "source": "Nile; Jinja, Uganda. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Murchison Falls",
+     "note": "The whole Nile forced through a gap 7 m wide, then dropping 43 m. About 300 cubic metres a second through a gorge under 10 m across."
+    },
+    {
+     "name": "The Ssese Islands",
+     "note": "Eighty-four islands in Lake Victoria, about 43 of them inhabited. Bugala alone is more than half the archipelago's land."
+    },
+    {
+     "name": "Kidepo Valley",
+     "note": "1,442 km² in the far northeast, a game reserve from 1958 and a national park from 1962, with over 77 mammal species and 476 birds."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "There are glaciers on the equator in Uganda, and they are nearly gone.\n\n7.5 km² of ice in 1906. About 1.5 km² by 2005. The Rwenzori Mountains sit just north of the equator and their upper regions are permanently snow-capped and glaciated, with Margherita Peak at 5,109 m. In 1906 there were 43 named glaciers across six of those mountains — about half of all the glacier ice in Africa. By 2005 fewer than half were left, on three mountains, covering roughly 1.5 km². A drone survey found the Stanley Plateau glacier lost another 29.5% between 2020 and 2024.\n\nUGANDA BY NUMBERS\nCapital — Kampala\nWater — 15.39% of the country\nSovereign neighbours — 5\nMargherita Peak — 5,109 m\nGlacier area, 1906 — 7.5 km², across 43 named glaciers\nGlacier area, 2005 — about 1.5 km², on three mountains\nLake Victoria — 59,947 km², 45% of it Ugandan\nGorillas in Bwindi — 459, 2018 census\n\nNo present-day glacier count and no date for when they go: the article states neither. No African ranking for Margherita either — one article calls it third, another fourth.\n\nThe Nile question is better than the usual version. The formal source, the start of the longest year-round watercourse in the basin, is a spring at 2,539 m in Rwanda. Lake Victoria is called the source only informally, because the White Nile leaves it at Jinja. The Nile's highest sources are in the Rwenzori. And the falls where Speke saw a river leaving the lake in 1858, and declined to follow it, are now under the Nalubaale dam.\n\nWHERE TO GO\nMurchison Falls — the whole Nile through a 7 m gap, then a 43 m drop.\nThe Ssese Islands — 84 islands, 43 of them lived on.\nKidepo Valley — 1,442 km² in the far northeast, 77 mammal species and 476 birds.\n\nFour figures we cut: the Nile's length, 7,088 km on one page and 6,650 km on another; Bwindi's area, given three ways; the undated \"half the world's gorillas\" line; and Lake Bunyonyi's depth, where Wikipedia credits the famous 900 m to tourist guides and gives 40 m as the scientific figure.\n\nGlaciers or gorillas — which gets you on the plane?",
+ "tags": [
+  "uganda",
+  "rwenzori",
+  "margheritapeak",
+  "lakevictoria",
+  "bwindi",
+  "murchisonfalls",
+  "glaciers",
+  "eastafrica",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

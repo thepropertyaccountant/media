@@ -1,0 +1,91 @@
+{
+ "slug": "usa-crazy",
+ "kind": "crazy",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "usa-crazy",
+   "archetype": "islands",
+   "palette": "usa-crazy",
+   "element": "rig",
+   "kicker": "USA",
+   "region": "Aleutians / Alaska",
+   "hook": "Alaska is the westernmost and the most easterly state at once.",
+   "stats": [
+    [
+     "2",
+     "HEMISPHERES"
+    ],
+    [
+     "12.65 km²",
+     "POINT ROBERTS"
+    ],
+    [
+     "137 km apart",
+     "THE HIGHEST AND LOWEST POINTS"
+    ]
+   ],
+   "was_hook": {
+    "title": "Alaska is the<br>westernmost and<br>the most easterly<br>state at once.",
+    "sub": "The Aleutians reach far enough west to come out the other side.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 02",
+   "number": "2",
+   "bg": "",
+   "label": "hemispheres — Alaska is in both of them",
+   "title": "Pochnoi Point sits at 179 degrees 46 minutes EAST. It is in the Aleutians.",
+   "size": "h-sm",
+   "source": "List of extreme points of the United States; Semisopochnoi Island. The island is 15.6 km west of the 180th meridian, in the Eastern Hemisphere by longitude. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 03",
+   "number": "12.65",
+   "numsize": "s3",
+   "bg": "ink",
+   "sea": true,
+   "label": "km² — Point Roberts, Washington",
+   "title": "A piece of Washington you drive 40 km through Canada to reach.",
+   "size": "h-sm",
+   "source": "Point Roberts, Washington. Created when the 1846 Oregon Treaty extended the 49th parallel. Air and water access exist. Source: Wikipedia."
+  },
+  {
+   "type": "bignum",
+   "kicker": "Stat 04",
+   "number": "137",
+   "numsize": "s3",
+   "bg": "",
+   "label": "km apart — the highest and lowest points",
+   "title": "Mount Whitney at 4,421 m and Badwater Basin at 86 m below sea level. Both in California.",
+   "size": "h-sm",
+   "source": "Death Valley National Park; Mount Whitney; Badwater Basin; Geography of California. Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "Stat 05",
+   "bg": "sun",
+   "size": "h-sm",
+   "title": "There is a corner of Kentucky you cannot reach from Kentucky.",
+   "sub": "The Kentucky Bend is 69.6 km² of Kentucky encircled by Tennessee and Missouri, left behind when surveyors guessed where the state line would meet a river that then moved. The 1811 earthquakes were reported to have made that stretch of the Mississippi flow backwards.",
+   "source": "Kentucky Bend. 17.5 sq mi land, 9.4 sq mi water. Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Alaska holds both the westernmost point of the United States and its most easterly longitude.\n\nThe Aleutians reach far enough west to come out the other side. Pochnoi Point, on Semisopochnoi Island, sits at 179°46' East — in the Eastern Hemisphere, and therefore the most easterly longitude in the country. Amatignak Island, 179°08' West, is the westernmost by the same method.\n\nUNITED STATES BY NUMBERS\nMost easterly longitude — Pochnoi Point, Alaska, 179°46'E\nWesternmost by longitude — Amatignak Island, Alaska, 179°08'W\nPoint Roberts — 12.65 km², reached by road only through Canada\nKentucky Bend — 69.6 km² of Kentucky, encircled by two other states\nHighest and lowest points of the lower 48 — 137 km apart, both in California\nAlaska — 665,384 sq mi, larger than Texas, California and Montana combined\nTime zones — nine, counting territories\n\nBe careful with the framing: Semisopochnoi is not east of the 180th meridian. It is 15.6 km west of it, and the International Date Line was deliberately drawn around the state so Alaska stays on one legal day.\n\nPoint Roberts is the 1846 Oregon Treaty's doing. The border was set at the 49th parallel without anyone checking what it cut off, and it cut off the tip of a peninsula — 12.65 km² of Washington state, a 40 km drive through British Columbia from the rest of it.\n\nThe Kentucky Bend is stranger still, because the river moved. Surveyors running the Kentucky–Tennessee line had only estimated where it would meet the Mississippi, the 1811–1812 earthquakes rearranged that stretch, and Tennessee spent decades disputing the result before giving up.\n\nOne figure we cut: Alaska's coastline. Two articles agree on nearly 34,000 miles of tidal shoreline, but the state's land area appears as 588,400 and 570,380 sq mi on two pages, so only the total is quoted.\n\nWhich one of these would you most like to drive to?",
+ "tags": [
+  "usa",
+  "alaska",
+  "aleutianislands",
+  "pointroberts",
+  "kentuckybend",
+  "geographyfacts",
+  "didyouknow",
+  "maps",
+  "worldfacts",
+  "earthbynumbers"
+ ]
+}

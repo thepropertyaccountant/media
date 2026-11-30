@@ -1,0 +1,128 @@
+{
+ "slug": "spot-bosnia",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-bosnia",
+   "archetype": "gorge",
+   "palette": "spot-bosnia",
+   "element": "bridge",
+   "kicker": "BOSNIA",
+   "region": "Neretva / Herzegovina",
+   "hook": "Bosnia has three presidents at the same time.",
+   "stats": [
+    [
+     "51,209 km²",
+     "LAND AREA"
+    ],
+    [
+     "3",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "20 km",
+     "COASTLINE"
+    ]
+   ],
+   "was_hook": {
+    "title": "Bosnia has<br>three presidents<br>at the same<br>time.",
+    "sub": "The chairmanship moves between them every eight months.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Sarajevo"
+    ],
+    [
+     "Land area",
+     "51,209 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "3"
+    ],
+    [
+     "Coastline",
+     "20 km"
+    ],
+    [
+     "Currency",
+     "Convertible mark (BAM)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "A presidency of three",
+     "note": "One Bosniak, one Croat, one Serb, each elected for four years. The chairmanship rotates every eight months, starting with whoever polled highest."
+    },
+    {
+     "name": "Stari Most",
+     "note": "Finished in 1566, shelled to pieces on 9 November 1993, reopened 23 July 2004. World Heritage since 2005, and about 30 m across."
+    },
+    {
+     "name": "Twenty kilometres of coast",
+     "note": "Neum is the only town on it, which makes it the country's whole access to the Adriatic. Croatian peninsulas wrap around it."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "Sarajevo has a mosque, a Catholic church, an Orthodox church and a synagogue in one neighbourhood.",
+   "sub": "Wikipedia states it plainly, and notes the city is sometimes called the Jerusalem of Europe. The National Museum holds the Sarajevo Haggadah, issued in Barcelona around 1350 and described as the oldest Sephardic Jewish document in the world, saved by a librarian who smuggled it out of the city.",
+   "source": "Sarajevo. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Mostar",
+     "note": "The bridge, and a diving competition held every summer since 1968. The span and height are given two ways in one article, so about 30 m is as far as we will go."
+    },
+    {
+     "name": "Una National Park",
+     "note": "350 km² plus a 198 km² buffer, established in 2008. Štrbački buk drops 25 m on the border with Croatia."
+    },
+    {
+     "name": "Trebević",
+     "note": "The 1984 Olympic bobsleigh track, 1,300 m of it, used as an artillery position during the siege. Fighting holes are still drilled into one of the last turns."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Bosnia and Herzegovina has three presidents at the same time.\n\nThe chairmanship moves between them every eight months. The Presidency is a three-member body — one Bosniak, one Croat, one Serb — with the first two elected from the Federation and the third from Republika Srpska. Each serves four years, two consecutive terms at most, and the chairmanship rotates every eight months beginning with whoever polled highest.\n\nBOSNIA BY NUMBERS\nCapital — Sarajevo\nLand area — 51,209 km²\nSovereign neighbours — 3\nCoastline — 20 km, with one town on it\nStari Most — finished 1566, destroyed 1993, reopened 2004\nConvertible mark — 1.95583 to the euro\n1984 Winter Olympics — 49 nations\nBjelašnica — 2,067 m, weather station since 1878\n\nThe coastline is twenty kilometres long and Neum is the only town on it, which is the country's entire access to the Adriatic. International law gives it a right of passage to open sea through the Croatian waters wrapped around it.\n\nStari Most's dates are worth having straight: begun 1557, finished 1566 by Mimar Hayruddin, an apprentice of Sinan; shelled to collapse on 9 November 1993; reopened 23 July 2004; World Heritage the year after. The diving competition off it has run every summer since 1968.\n\nThe currency is a small piece of economic history. The convertible mark was created under the Dayton Agreement and introduced on 22 June 1998, pegged one-to-one to the German mark. When the euro replaced the mark, the peg came too — which is why one euro is still exactly 1.95583 convertible marks, the German mark's old rate preserved in another country's money.\n\nWHERE TO GO\nMostar — the bridge, the divers, and the old town around both.\nUna National Park — 350 km², with Štrbački buk dropping 25 m.\nTrebević — 1,300 m of derelict Olympic bobsleigh track above the city.\n\nOne claim we had to correct on ourselves: Sarajevo did not have Europe's first electric tram. It had Europe's first full-time tram line, from 1885, horse-drawn. Electrification came in 1895.\n\nThree presidents, eight months each. Would that work anywhere else?",
+ "tags": [
+  "bosnia",
+  "sarajevo",
+  "mostar",
+  "starimost",
+  "neum",
+  "unanationalpark",
+  "balkans",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}

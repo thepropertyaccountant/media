@@ -1272,5 +1272,285 @@
    "#0F1E16"
   ],
   "accent": "#96CC5E"
+ },
+ "spain-crazy": {
+  "sky": [
+   "#2C4858",
+   "#A4BCBE"
+  ],
+  "planes": [
+   "#B8CAC2",
+   "#7c927b",
+   "#4f644a",
+   "#374f32",
+   "#15231A"
+  ],
+  "accent": "#D8DCA8"
+ },
+ "italy-crazy": {
+  "sky": [
+   "#28486A",
+   "#B6C8DA"
+  ],
+  "planes": [
+   "#C8D2D4",
+   "#a29a89",
+   "#776a54",
+   "#62533a",
+   "#1E1F1B"
+  ],
+  "accent": "#E8C878"
+ },
+ "usa-crazy": {
+  "sky": [
+   "#2C3E4C",
+   "#93A5AA"
+  ],
+  "planes": [
+   "#86A0A4",
+   "#64776d",
+   "#455245",
+   "#364333",
+   "#131D1B"
+  ],
+  "accent": "#C2CEC6"
+ },
+ "algeria-crazy": {
+  "sky": [
+   "#2E4668",
+   "#CBB394"
+  ],
+  "planes": [
+   "#D6C2A0",
+   "#a97e5e",
+   "#7b4f33",
+   "#68361d",
+   "#2A1810"
+  ],
+  "accent": "#F0A83E"
+ },
+ "pakistan-crazy": {
+  "sky": [
+   "#1A3456",
+   "#BACCDC"
+  ],
+  "planes": [
+   "#CEDAE2",
+   "#969999",
+   "#686663",
+   "#4c4b48",
+   "#141A20"
+  ],
+  "accent": "#DEE8F0"
+ },
+ "myanmar-crazy": {
+  "sky": [
+   "#1E4252",
+   "#94BEB6"
+  ],
+  "planes": [
+   "#7CB8B2",
+   "#5f8c75",
+   "#436449",
+   "#355135",
+   "#101F1C"
+  ],
+  "accent": "#EFC059"
+ },
+ "kenya-crazy": {
+  "sky": [
+   "#2A4254",
+   "#AEBCAC"
+  ],
+  "planes": [
+   "#BCC4B2",
+   "#719280",
+   "#406657",
+   "#2a4f41",
+   "#1C1A14"
+  ],
+  "accent": "#E0B44E"
+ },
+ "spot-mauritania": {
+  "sky": [
+   "#2E4866",
+   "#D2BC9A"
+  ],
+  "planes": [
+   "#DCC8A6",
+   "#a97e5f",
+   "#794b33",
+   "#64321e",
+   "#2A1A14"
+  ],
+  "accent": "#EDA63E"
+ },
+ "spot-azerbaijan": {
+  "sky": [
+   "#27404E",
+   "#A4BAB8"
+  ],
+  "planes": [
+   "#B6C6C2",
+   "#748884",
+   "#475956",
+   "#2d403e",
+   "#101818"
+  ],
+  "accent": "#F08A30"
+ },
+ "spot-paraguay": {
+  "sky": [
+   "#2A4A58",
+   "#B8BE96"
+  ],
+  "planes": [
+   "#C6C8A0",
+   "#938e62",
+   "#665f39",
+   "#4f4a26",
+   "#1C2016"
+  ],
+  "accent": "#DCB850"
+ },
+ "spot-belize": {
+  "sky": [
+   "#15455A",
+   "#7CC4C2"
+  ],
+  "planes": [
+   "#63BFC4",
+   "#4d9087",
+   "#376558",
+   "#2c5346",
+   "#0E2426"
+  ],
+  "accent": "#F2CE5A"
+ },
+ "spot-bulgaria": {
+  "sky": [
+   "#1E3A50",
+   "#9EB8A8"
+  ],
+  "planes": [
+   "#B2C6B0",
+   "#7e8f6d",
+   "#556041",
+   "#3e4b2b",
+   "#121E18"
+  ],
+  "accent": "#D8C070"
+ },
+ "spot-uganda": {
+  "sky": [
+   "#22425A",
+   "#AEC2CA"
+  ],
+  "planes": [
+   "#CCDAD8",
+   "#849684",
+   "#52624d",
+   "#384b32",
+   "#16241E"
+  ],
+  "accent": "#DCE8E4"
+ },
+ "spot-bangladesh": {
+  "sky": [
+   "#2A4656",
+   "#B6BA9E"
+  ],
+  "planes": [
+   "#C4C6A6",
+   "#928865",
+   "#66593a",
+   "#4f4426",
+   "#1A2016"
+  ],
+  "accent": "#E0B454"
+ },
+ "spot-bosnia": {
+  "sky": [
+   "#26466A",
+   "#BCC6C2"
+  ],
+  "planes": [
+   "#CCD0C4",
+   "#9d9b89",
+   "#6f6c5a",
+   "#565443",
+   "#1A1C18"
+  ],
+  "accent": "#DCCE8E"
+ },
+ "top5-mosques": {
+  "sky": [
+   "#1E3E6E",
+   "#C8B894"
+  ],
+  "planes": [
+   "#D4C49E",
+   "#a58d65",
+   "#775f3d",
+   "#614828",
+   "#221A14"
+  ],
+  "accent": "#E8BE56"
+ },
+ "top5-salt-flats": {
+  "sky": [
+   "#30506E",
+   "#D8CAAE"
+  ],
+  "planes": [
+   "#E2D6B8",
+   "#b59b79",
+   "#84694c",
+   "#6f5134",
+   "#2A2016"
+  ],
+  "accent": "#F2C25E"
+ },
+ "top5-botanical-gardens": {
+  "sky": [
+   "#1E3E4C",
+   "#9EBCA6"
+  ],
+  "planes": [
+   "#B2CAAC",
+   "#7e966d",
+   "#556942",
+   "#3e532d",
+   "#122018"
+  ],
+  "accent": "#DCD468"
+ },
+ "top5-hill-stations": {
+  "sky": [
+   "#1C3A42",
+   "#8EB08C"
+  ],
+  "planes": [
+   "#A4C298",
+   "#728e60",
+   "#4b623b",
+   "#354c28",
+   "#101C14"
+  ],
+  "accent": "#BCD45E"
+ },
+ "top5-whale-watching": {
+  "sky": [
+   "#24445C",
+   "#A2B8C0"
+  ],
+  "planes": [
+   "#B4C4C0",
+   "#8a8c7d",
+   "#635e4d",
+   "#4d4835",
+   "#171C18"
+  ],
+  "accent": "#D2C88E"
  }
 }

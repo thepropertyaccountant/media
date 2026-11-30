@@ -1,0 +1,128 @@
+{
+ "slug": "spot-paraguay",
+ "kind": "spotlight",
+ "slides": [
+  {
+   "type": "poster",
+   "seed": "spot-paraguay",
+   "archetype": "wetland",
+   "palette": "spot-paraguay",
+   "element": "boat",
+   "kicker": "PARAGUAY",
+   "region": "Paraguay river / Gran Chaco",
+   "hook": "Paraguay is landlocked and keeps a navy anyway.",
+   "stats": [
+    [
+     "406,752 km²",
+     "LAND AREA"
+    ],
+    [
+     "3",
+     "SOVEREIGN NEIGHBOURS"
+    ],
+    [
+     "Asunción",
+     "CAPITAL"
+    ]
+   ],
+   "was_hook": {
+    "title": "Paraguay is<br>landlocked and<br>keeps a navy<br>anyway.",
+    "sub": "Wikipedia's words: a strong naval tradition.",
+    "size": "h-md"
+   }
+  },
+  {
+   "type": "ledger",
+   "kicker": "The basics",
+   "bg": "",
+   "rows": [
+    [
+     "Capital",
+     "Asunción"
+    ],
+    [
+     "Land area",
+     "406,752 km²"
+    ],
+    [
+     "Sovereign neighbours",
+     "3"
+    ],
+    [
+     "Official languages",
+     "Spanish and Guaraní"
+    ],
+    [
+     "Currency",
+     "Guaraní (PYG)"
+    ]
+   ],
+   "source": "Dataset: mledoze/countries (CC-BY-SA)."
+  },
+  {
+   "type": "items",
+   "kicker": "Why go",
+   "title": "Three reasons",
+   "bg": "ink",
+   "items": [
+    {
+     "name": "A navy with no sea",
+     "note": "The Paraguay and Paraná rivers reach the Atlantic through Argentina, so the fleet can get to open water. It fought in the Paraguayan War and the Chaco War."
+    },
+    {
+     "name": "Guaraní is co-official",
+     "note": "Not a minority language with a grant attached — a national language with equal official status, which more than 90% of the country speaks alongside Spanish."
+    },
+    {
+     "name": "Itaipú",
+     "note": "14 GW installed across twenty 700 MW units. In 2019 it supplied 80.0% of Paraguay's electricity, and the country still exported most of its share."
+    }
+   ],
+   "source": "Source: Wikipedia."
+  },
+  {
+   "type": "fact",
+   "kicker": "One more thing",
+   "bg": "sun",
+   "title": "61% of the country is Chaco, and 95% of Paraguayans live in the other bit.",
+   "sub": "The Paraguayan Chaco covers 246,925 km² of thorn scrub and seasonal flood west of the river, and Wikipedia calls it one of the most sparsely inhabited areas in South America. The figure it states is the inverse: about 95% of the population lives in the eastern Paraneña region.",
+   "source": "Paraguayan Chaco; Geography of Paraguay. Source: Wikipedia.",
+   "size": "h-sm"
+  },
+  {
+   "type": "items",
+   "kicker": "Where to go",
+   "title": "Three places",
+   "bg": "",
+   "items": [
+    {
+     "name": "Trinidad and Jesús de Tavarangue",
+     "note": "Jesuit mission ruins, World Heritage since 1993. Trinidad was founded in 1712, late in a system the Jesuits ran for about 150 years."
+    },
+    {
+     "name": "Saltos del Monday",
+     "note": "Three main falls over 40 m high and about 120 m wide on the Monday river, near Ciudad del Este and nothing like as crowded as the other ones."
+    },
+    {
+     "name": "Cerro Tres Kandú",
+     "note": "842 m in Guairá, and the highest point in the country. Paraguay is flatter than people expect."
+    }
+   ],
+   "source": "Source: Wikipedia.",
+   "handle": true
+  }
+ ],
+ "caption": "Paraguay is landlocked, and it keeps a navy.\n\nWikipedia's words, not ours: \"Although Paraguay is a landlocked country, it maintains a strong naval tradition.\" The reason is the rivers. The Paraguay and the Paraná run down to the Atlantic through Argentina, so a vessel leaving Asunción can in principle reach open sea, and the navy has fought in both the Paraguayan War and the Chaco War. We are not telling you how many ships it has: one article says 34 surface vessels, another says around a dozen.\n\nPARAGUAY BY NUMBERS\nCapital — Asunción\nLand area — 406,752 km²\nSovereign neighbours — 3: Argentina, Bolivia, Brazil\nOfficial languages — Spanish and Guaraní\nItaipú — 14 GW, from twenty 700 MW units\nShare of Paraguay's electricity from Itaipú, 2019 — 80.0%\nChaco share of the land — 61%\nShare of the population in the eastern region — about 95%\nHighest point — Cerro Tres Kandú, 842 m\n\nItaipú is the number everyone gets slightly wrong, including us until we checked. It did not supply \"almost all\" of Paraguay's power: in 2019 it supplied 80.0%, with Yacyretá on 18.2% and Acaray on 1.8%. Paraguay owns half the dam and uses a fraction of that half, which is why it is one of the world's largest net exporters of electricity — in 2021 it exported 53.5% of everything it produced. As of 2020 only China's Three Gorges produced more electricity.\n\nThe other thing worth knowing is the language. Guaraní is not a heritage project in Paraguay; it is a co-official national language that more than 90% of the population speaks, in a continent where that has happened almost nowhere else.\n\nWHERE TO GO\nTrinidad and Jesús de Tavarangue — Jesuit reduction ruins in the south, World Heritage since 1993. Trinidad dates from 1712.\nSaltos del Monday — three main falls, over 40 m high and about 120 m wide, a short drive from Ciudad del Este.\nCerro Tres Kandú — 842 m, the roof of a country most people assume is flat. It mostly is.\n\nWhich is the stranger fact — the navy, or that four-fifths of the power comes from one dam?",
+ "tags": [
+  "paraguay",
+  "itaipu",
+  "asuncion",
+  "guarani",
+  "granchaco",
+  "jesuitmissions",
+  "southamerica",
+  "worldfacts",
+  "travelinspo",
+  "earthbynumbers"
+ ]
+}
