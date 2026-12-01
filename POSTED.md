@@ -25,3 +25,4 @@ topic within six months.
 | 2026-11-28 | Legal fees on buying a rental: deductible where total legal fees for the income year are $10,000 or less | queue/28-legal-fees-on-purchase.md |
 | 2026-11-29 | Clothing and grooming: plain clothing, hairdressing, cosmetics and glasses are not deductible; distinctive work clothing is | queue/30-clothing-and-grooming.md |
 | 2026-11-30 | Gross rent: your rental income is the rent the tenant paid, not what the property manager deposited | queue/31-gross-rent-not-net.md |
+| 2026-12-01 | Secured on the rental does not mean deductible: interest follows what the money paid for, not what secures the loan | queue/32-interest-follows-purpose.md |
