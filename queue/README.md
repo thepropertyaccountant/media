@@ -109,7 +109,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 30 | open | The suit is not deductible. Neither is the haircut. | Agent | posted |
 | 31 | open | Your rent is what the tenant paid, not what landed in your account | Property | posted |
 | 32 | open | Secured on the rental does not mean deductible | Property | posted |
-| 33 | open | Your bank deposit is not your commission | Agent | bank |
+| 33 | open | Your bank deposit is not your commission | Agent | posted |
 | 34 | open | Empty between tenants. Still deductible. | Property | bank |
 | 35 | open | Inherited the house? The bright-line test does not apply. | Property | bank |
 | 36 | open | Year one on commission is not tax free. It is deferred. | Agent | bank |
