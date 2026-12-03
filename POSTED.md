@@ -27,3 +27,4 @@ topic within six months.
 | 2026-11-30 | Gross rent: your rental income is the rent the tenant paid, not what the property manager deposited | queue/31-gross-rent-not-net.md |
 | 2026-12-01 | Secured on the rental does not mean deductible: interest follows what the money paid for, not what secures the loan | queue/32-interest-follows-purpose.md |
 | 2026-12-02 | Your bank deposit is not your commission: file GST from the invoice, not the bank feed | queue/33-gst-from-the-invoice-not-the-deposit.md |
+| 2026-12-03 | Vacant periods: ongoing costs keep counting while the rental is rented out or available to be rented out | queue/34-vacant-between-tenants.md |

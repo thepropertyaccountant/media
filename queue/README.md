@@ -110,7 +110,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 31 | open | Your rent is what the tenant paid, not what landed in your account | Property | posted |
 | 32 | open | Secured on the rental does not mean deductible | Property | posted |
 | 33 | open | Your bank deposit is not your commission | Agent | posted |
-| 34 | open | Empty between tenants. Still deductible. | Property | bank |
+| 34 | open | Empty between tenants. Still deductible. | Property | posted |
 | 35 | open | Inherited the house? The bright-line test does not apply. | Property | bank |
 | 36 | open | Year one on commission is not tax free. It is deferred. | Agent | bank |
 | 37 | open | You can claim the paint. You cannot claim the weekend. | Property | bank |
