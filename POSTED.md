@@ -28,3 +28,4 @@ topic within six months.
 | 2026-12-01 | Secured on the rental does not mean deductible: interest follows what the money paid for, not what secures the loan | queue/32-interest-follows-purpose.md |
 | 2026-12-02 | Your bank deposit is not your commission: file GST from the invoice, not the bank feed | queue/33-gst-from-the-invoice-not-the-deposit.md |
 | 2026-12-03 | Vacant periods: ongoing costs keep counting while the rental is rented out or available to be rented out | queue/34-vacant-between-tenants.md |
+| 2026-12-04 | Settlement gifts: gifts of food and drink are 50% deductible, the non-food items in the same basket are not halved | queue/27-settlement-gifts.md |
