@@ -30,3 +30,4 @@ topic within six months.
 | 2026-12-03 | Vacant periods: ongoing costs keep counting while the rental is rented out or available to be rented out | queue/34-vacant-between-tenants.md |
 | 2026-12-04 | Settlement gifts: gifts of food and drink are 50% deductible, the non-food items in the same basket are not halved | queue/27-settlement-gifts.md |
 | 2026-12-05 | Inherited property: the bright-line test does not apply on the transfer or the later sale, but a share bought from another beneficiary is in | queue/35-inherited-property-bright-line.md |
+| 2026-12-06 | First year on commission: no provisional tax in year one, but the income tax is due 7 February and year two's instalments start if that bill tops $5,000 | queue/36-first-year-on-commission.md |
