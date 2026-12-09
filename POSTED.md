@@ -32,3 +32,4 @@ topic within six months.
 | 2026-12-05 | Inherited property: the bright-line test does not apply on the transfer or the later sale, but a share bought from another beneficiary is in | queue/35-inherited-property-bright-line.md |
 | 2026-12-06 | First year on commission: no provisional tax in year one, but the income tax is due 7 February and year two's instalments start if that bill tops $5,000 | queue/36-first-year-on-commission.md |
 | 2026-12-08 | Your own labour: you can claim the paint, not the weekend. Materials and the trip count; your time does not | queue/37-your-own-labour.md |
+| 2026-12-09 | Low-value assets: $1,000 or less comes off in full, unless bought from the same supplier at the same time as other assets on the same depreciation rate | queue/38-low-value-assets-and-the-invoice.md |

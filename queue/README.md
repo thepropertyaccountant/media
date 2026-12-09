@@ -114,7 +114,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 35 | open | Inherited the house? The bright-line test does not apply. | Property | posted |
 | 36 | open | Year one on commission is not tax free. It is deferred. | Agent | posted |
 | 37 | open | You can claim the paint. You cannot claim the weekend. | Property | posted |
-| 38 | open | Under $1,000 comes off in full. Unless you bought six at once. | Property | bank |
+| 38 | open | Under $1,000 comes off in full. Unless you bought six at once. | Property | posted |
 | 22 | open | This year's provisional tax is sized on last year's income | Agent | bank |
 | 39 | open | Not every body corporate levy is deductible | Property | bank |
 | 40 | open | Bought off the plans? Your bright-line clock started early. | Property | bank |
