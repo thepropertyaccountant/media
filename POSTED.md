@@ -35,3 +35,4 @@ topic within six months.
 | 2026-12-09 | Low-value assets: $1,000 or less comes off in full, unless bought from the same supplier at the same time as other assets on the same depreciation rate | queue/38-low-value-assets-and-the-invoice.md |
 | 2026-12-10 | GST and short-stay property: register and the property is in the GST net — output tax on the sale price when you sell, and on market value if you stop short-stay renting | queue/29-gst-registered-short-stay-sale.md |
 | 2026-12-11 | Provisional tax: the standard option is last year's residual income tax plus 5%, and the three other ways to pay | queue/22-smoothing-provisional-tax.md |
+| 2026-12-12 | Body corporate levies: the general levy for maintenance, administration and insurance is normally deductible; a levy for capital improvements is not, and a mixed levy only if the repair portion can be reasonably determined | queue/39-body-corporate-levies.md |

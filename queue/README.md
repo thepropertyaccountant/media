@@ -116,7 +116,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 37 | open | You can claim the paint. You cannot claim the weekend. | Property | posted |
 | 38 | open | Under $1,000 comes off in full. Unless you bought six at once. | Property | posted |
 | 22 | open | This year's provisional tax is sized on last year's income | Agent | posted |
-| 39 | open | Not every body corporate levy is deductible | Property | bank |
+| 39 | open | Not every body corporate levy is deductible | Property | posted |
 | 40 | open | Bought off the plans? Your bright-line clock started early. | Property | bank |
 | 41 | open | The drive to the office is not a business trip | Agent | bank |
 | 42 | open | Renting to family at mates' rates caps your deductions | Property | bank |
