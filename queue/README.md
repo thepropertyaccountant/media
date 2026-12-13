@@ -117,7 +117,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 38 | open | Under $1,000 comes off in full. Unless you bought six at once. | Property | posted |
 | 22 | open | This year's provisional tax is sized on last year's income | Agent | posted |
 | 39 | open | Not every body corporate levy is deductible | Property | posted |
-| 40 | open | Bought off the plans? Your bright-line clock started early. | Property | bank |
+| 40 | open | Bought off the plans? Your bright-line clock started early. | Property | posted |
 | 41 | open | The drive to the office is not a business trip | Agent | bank |
 | 42 | open | Renting to family at mates' rates caps your deductions | Property | bank |
 | 43 | open | Flatmate in your own home? The rent is income. | Property | bank |
@@ -282,12 +282,21 @@ on the day — a confirmation here is a head start, not a dispensation.
 | 45 | A boarder paying $245 a week or less is not taxable | **Same.** $245 is the 2025-26 rate; no newer one published. The $237 for 2024-25 is not on the page — drop it. |
 | 25 | Airbnb collects 15% GST. You may get 8.5% back. | **Confirmed.** 15% collected, 6.5% to IRD, 8.5% passed to a host who is not registered. |
 
-One thing this pass did **not** settle, already guarded in its draft:
+One thing this pass did **not** settle, now resolved:
 
-- **The "2 years for sales on or after 1 July 2024" qualifier.** The 2-year
-  period is confirmed, but none of the bright-line pages read states the
-  1 July 2024 qualifier in those words. It is in IR1229, which was not opened.
-  Source it there before putting that date beside the period on a slide.
+- **The "2 years for sales on or after 1 July 2024" qualifier. Resolved
+  13 December 2026.** IR1229 (March 2026 edition) was opened on that run and
+  states at p.6: "For residential property sold on or after 1 July 2024, the
+  bright-line test looks at whether your bright-line end date for the property
+  is within 2 years of your bright-line start date." The same wording, without
+  "residential", is on the bright-line property rule page
+  (https://www.ird.govt.nz/property/buying-and-selling-residential-property/the-brightline-property-rule),
+  which adds "For property sold before 1 July 2024, different timeframes
+  apply." QB 25/11 (9 May 2025) puts it as a condition: the 2-year test
+  "potentially applies only if" you "dispose of the residential land on or
+  after 1 July 2024". The date may now go beside the period on a slide,
+  rechecked on the day like any other figure. Note the start-and-end-dates
+  page alone does not carry the qualifier in its body text.
 
 One environment note, because it cost time: this sandbox's proxy answers a raw
 `curl` to ird.govt.nz with a 403 on CONNECT. Every Inland Revenue URL in this
