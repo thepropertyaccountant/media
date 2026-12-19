@@ -38,3 +38,4 @@ topic within six months.
 | 2026-12-12 | Body corporate levies: the general levy for maintenance, administration and insurance is normally deductible; a levy for capital improvements is not, and a mixed levy only if the repair portion can be reasonably determined | queue/39-body-corporate-levies.md |
 | 2026-12-13 | Off the plans: the bright-line clock starts at the sale and purchase agreement, not the registration of title, and the build time counts toward the two years | queue/40-off-the-plans-bright-line.md |
 | 2026-12-16 | Home to work travel: the commute is private even from a long way out; business travel is to an alternative workplace for the same agency on the same day | queue/41-home-to-work-travel.md |
+| 2026-12-19 | Mates' rates: renting to family below market value — the profit is still taxable, and a loss generally cannot be deducted beyond the rent received | queue/42-mates-rates.md |
