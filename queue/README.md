@@ -120,7 +120,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 40 | open | Bought off the plans? Your bright-line clock started early. | Property | posted |
 | 41 | open | The drive to the office is not a business trip | Agent | posted |
 | 42 | open | Renting to family at mates' rates caps your deductions | Property | posted |
-| 43 | open | Flatmate in your own home? The rent is income. | Property | bank |
+| 43 | open | Flatmate in your own home? The rent is income. | Property | posted |
 | 44 | open | Ninety days of logbook buys three years of claims | Agent | bank |
 | 45 | open | A boarder paying $245 a week or less is not taxable income | Property | bank |
 | 46 | open | The bond is not income. Until you keep some of it. | Property | bank |
