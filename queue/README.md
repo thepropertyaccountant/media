@@ -123,7 +123,7 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 43 | open | Flatmate in your own home? The rent is income. | Property | posted |
 | 44 | open | Ninety days of logbook buys three years of claims | Agent | bank |
 | 45 | open | A boarder paying $245 a week or less is not taxable income | Property | bank |
-| 46 | open | The bond is not income. Until you keep some of it. | Property | bank |
+| 46 | open | The bond is not income. Until you keep some of it. | Property | posted |
 | 19 | open | The marketing you pay for is deductible. If it stays paid by you. | Agent | bank |
 | 49 | open | Separating? The property transfer is not a bright-line sale. | Property | bank |
 | 50 | open | Moving out and renting the house? Value the chattels that week. | Property | bank |
