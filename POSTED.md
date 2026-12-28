@@ -41,3 +41,4 @@ topic within six months.
 | 2026-12-19 | Mates' rates: renting to family below market value — the profit is still taxable, and a loss generally cannot be deducted beyond the rent received | queue/42-mates-rates.md |
 | 2026-12-22 | Flatmate in your own home: the rent is income, and the deduction is apportioned by floor area (their room in full, shared areas halved) then by income-earning days | queue/43-flatmates-in-your-own-home.md |
 | 2026-12-25 | Tenancy bond: money lodged with MBIE is not income, bond released to you for rent arrears is, and rent paid in advance is taxable the year you receive it | queue/46-the-tenants-bond.md |
+| 2026-12-28 | Marketing you fund yourself: advertising and marketing are claimable, but only the share you spent yourself and were not reimbursed for | queue/19-marketing-you-fund-yourself.md |
