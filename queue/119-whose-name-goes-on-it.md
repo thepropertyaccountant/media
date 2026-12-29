@@ -43,7 +43,7 @@ Finished copy. Change it only where a figure or rule has moved.
 
 The offer went in on Sunday night. In the wrong name. Fifteen minutes with an accountant first can prevent years of tax.
 
-By the time most investors ask an accountant whose name the rental should be in, it is already in someone's name.
+Investors often ask an accountant whose name the rental should be in after it is already in someone's name.
 
 It matters because the owner pays the tax. An individual pays between 10.5% and 39% depending on their other income. A company pays 28%. A trust that earns more than $10,000 and keeps it pays 39%. A look-through company is taxed through its owners.
 

@@ -49,7 +49,7 @@ These rules look at who you are associated with. For property, that means your s
 
 The ten years is counted differently for each. For dealers and developers it runs from when you bought. For builders it runs from when improvements were completed.
 
-There are exclusions, and the main home is one. But many couples in this position have never been told. If one of you is in the trade, ask before the property goes on the market.
+There are exclusions, and the main home is one. It is easy to miss, so if one of you is in the trade, ask before the property goes on the market.
 
 Sell when it suits you, with the answer in hand. Send this to a tradie's other half.
 

@@ -15,7 +15,7 @@ Read on 30 December 2026. A starting point, not a clearance: recheck every line.
   tax only.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `No, a pay rise will<br>not make you<br>take home less.`
+1. **dark, hook** — h-lg: `No, a higher bracket<br>does not tax<br>all your income.`
    sub: `Tax brackets, explained like you're 13.`
 2. **light** — kicker `Imagine`. h-md: `Buckets in a row.<br>Your income fills<br>the first, then<br>spills into the next.` tag: `one at a time`
 3. **dark** — kicker `Each bucket has a rate`. h-md: `Only the money in that<br>bucket is taxed at it.`

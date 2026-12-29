@@ -17,7 +17,7 @@ Read on 30 December 2026. A starting point, not a clearance: recheck every line.
 
 ## Slides (7)
 1. **dark, hook** — h-lg: `The bright-line<br>test, explained<br>like you're 13.`
-   sub: `Two minutes now, and you will never be caught by it.`
+   sub: `Two minutes now could save you a nasty surprise later.`
 2. **light** — kicker `Imagine`. h-md: `You buy a bike, and<br>sell it a year later for<br>more than you paid.` tag: `you made money`
 3. **dark** — kicker `Now make it a house`. h-md: `If you sell it too<br>soon, the profit is<br>treated like wages.`
    sub: `And taxed like wages, at your normal rate.`

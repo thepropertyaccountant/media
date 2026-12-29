@@ -236,7 +236,7 @@ def slides_of(html):
 
 def short_label(text, limit=22):
     t = _text(text)
-    t = re.split(r"[,—(]| - ", t)[0].strip()
+    t = re.split(r",(?!\d)|[—(]| - ", t)[0].strip()
     if len(t) > limit:
         out = ""
         for w in t.split():

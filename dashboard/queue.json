@@ -1333,7 +1333,7 @@
   {
    "key": "61",
    "file": "61",
-   "title": "Most agents guess at what they can claim. The list already exists.",
+   "title": "Guessing what you can claim as an agent? The list already exists.",
    "category": "Contractor",
    "status": "bank",
    "stage": "Bank",
@@ -3102,7 +3102,7 @@
   },
   {
    "label": "Made at",
-   "value": "2026-12-29T21:08:23Z"
+   "value": "2026-12-29T21:25:24Z"
   },
   {
    "label": "Read from",

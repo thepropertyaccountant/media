@@ -39,7 +39,7 @@ You spent thousands getting started. It is not all deductible. Sort it into thre
 
 The money you spent getting set up as a broker is not automatically deductible. The form for business income says so in as many words: do not include the costs of setting up a business.
 
-Most people find this out by claiming everything. The branding, the advice, the registrations and the laptop all go in as one lump called start-up costs.
+It is easy to claim everything. The branding, the advice, the registrations and the laptop all go in as one lump called start-up costs.
 
 It needs sorting. Running costs from when you began trading are ordinary expenses. Equipment you use in the business is an asset and is depreciated, or claimed at once if it is low in value. Costs of getting the business into existence are the ones to ask about.
 

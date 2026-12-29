@@ -38,7 +38,7 @@ A deduction gives you back your tax rate. It does not give you back the price. I
 
 That is fine if you needed the thing. It is a bad deal if you bought it for the tax.
 
-So flip it round. Work out what your rental or your business needs. Buy that. Then make sure every dollar of it is claimed, because that is where most people lose money: not on what they failed to buy, but on what they bought and forgot to claim.
+So flip it round. Work out what your rental or your business needs. Buy that. Then make sure every dollar of it is claimed, because the money you lose is not on what you failed to buy. It is on what you bought and forgot to claim.
 
 Send this to the friend who gets a new laptop every March.
 

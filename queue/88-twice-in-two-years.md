@@ -38,7 +38,7 @@ You lived in every house you sold. The third can still be taxed. The exclusion w
 
 The main home exclusion from the bright-line test can be used twice in any two years. The third sale does not get it, even if you lived there the whole time.
 
-Most people never come near the limit. The ones who do are moving for work, separating, or trading up quickly, and they assume the family home is always safe.
+You can reach the limit by moving for work, separating or trading up quickly. It is easy to assume the family home is always safe.
 
 If the exclusion is not available and you are selling within two years of buying, the profit can be taxed. The two years for counting uses is the period immediately before the sale, so timing matters. In some cases a later sale date brings an earlier one outside the window.
 

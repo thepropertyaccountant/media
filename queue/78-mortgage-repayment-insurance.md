@@ -39,7 +39,7 @@ Whether you can claim mortgage repayment insurance on a rental comes down to one
 
 Inland Revenue's rental guide allows a deduction for the premiums where the lender required you to have the cover. It does not extend that to a policy you decided to take out yourself.
 
-Most people do not remember which it was. The loan offer will tell you, because if the cover was compulsory it will be listed as a condition. Keep a copy with the year's records.
+Not sure which it was? The loan offer will tell you, because if the cover was compulsory it will be listed as a condition. Keep a copy with the year's records.
 
 Insuring the property itself is simpler. That premium is deductible, for the period the property is rented or available to rent.
 

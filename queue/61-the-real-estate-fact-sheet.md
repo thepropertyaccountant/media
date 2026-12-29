@@ -33,7 +33,7 @@ audience can claim. Most of them have never seen it.
   the wages row, the caption should not suggest paying family.
 
 ## Slides (8)
-1. **dark, hook** — h-md: `Most agents guess at<br>what they can claim.<br>The list already exists.`
+1. **dark, hook** — h-md: `Guessing what you can<br>claim as an agent?<br>The list already exists.`
    sub: `Inland Revenue wrote it for your industry, in plain terms.`
 2. **light** — kicker `Three tests first`. h-md: `You paid it, it<br>relates to your<br>income, and you<br>can prove it.` tag: `all three`
 3. **dark, rows** — kicker `Named in the fact sheet`
@@ -49,7 +49,7 @@ audience can claim. Most of them have never seen it.
 8. **deep, sign-off** — CTA: `In real estate? Check your claims against Inland Revenue's own list.`
 
 ## Caption
-Hook: `Most agents guess at what they can claim. The list already exists. Inland Revenue wrote it for your industry, in plain terms.`
+Hook: `Guessing what you can claim as an agent? The list already exists. Inland Revenue wrote it for your industry, in plain terms.`
 
 Then: it starts with three tests. You must have spent the money yourself and
 not been reimbursed, the cost must be directly related to earning your income,

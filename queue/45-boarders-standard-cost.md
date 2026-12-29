@@ -43,9 +43,9 @@ households, and a hard limit on how many boarders it covers.
 
 ## Slides (7)
 1. **dark, hook** — h-md: `You took in a boarder<br>and now you are<br>worried about tax.`
-   sub: `At $245 a week or less, there may be nothing to declare.`
+   sub: `Under $245 a week, there may be nothing to declare.`
 2. **light** — kicker `The standard-cost method`. h-md: `A weekly cost per<br>boarder, set for<br>you.` tag: `no receipts needed`
-3. **dark** — kicker `Charge up to it`. h-md: `No tax, no return,<br>no record of what<br>you spent.`
+3. **dark** — kicker `Stay under it`. h-md: `No tax, no return,<br>no record of what<br>you spent.`
    sub: `For that income. The rest of your return carries on as usual.`
 4. **light** — kicker `Charge more`. h-md: `Work it through on<br>Inland Revenue's<br>worksheet.` tag red: `the excess is taxable`
    sub: `The full calculation also allows for housing and transport, so the line is not always $245.`
@@ -56,11 +56,11 @@ households, and a hard limit on how many boarders it covers.
 7. **deep, sign-off** — CTA: `Home-stay student arriving? Check the weekly figure for the year.`
 
 ## Caption
-Hook: `You took in a boarder and now you are worried about tax. At $245 a week or less, there may be nothing to declare.`
+Hook: `You took in a boarder and now you are worried about tax. Under $245 a week, there may be nothing to declare.`
 
 Then: Inland Revenue sets a standard weekly cost for having a boarder or
 home-stay student in your own home. For the 2025-26 income year it is $245 per
-boarder. Where what you are paid is within the standard cost, there is no tax
+boarder. Where what you are paid is below the standard cost, there is no tax
 on it, no return to file for it and no receipts to keep. Above that, the
 calculation gets fuller, because the method also allows for housing and
 transport costs, so the right step is Inland Revenue's worksheet, not an

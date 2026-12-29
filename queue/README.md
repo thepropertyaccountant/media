@@ -184,7 +184,7 @@ At three carousels a week this lasts until about mid July 2027.
 | 103 | open | Your insurance commission arrived and the tax is still owing. | Broker | bank |
 | 97 | open | You had to sell. The tax bill came anyway. | Property | bank |
 | 122 | open | Provisional tax, explained like you're 13 | Property | bank |
-| 61 | open | Most agents guess at what they can claim. The list already exists. | Agent | bank |
+| 61 | open | Guessing what you can claim as an agent? The list already exists. | Agent | bank |
 | 60 | open | Scared to move the rental into your trust because of the tax clock? | Property | bank |
 | 78 | open | You pay mortgage insurance on the rental and have never claimed it. | Property | bank |
 | 119 | open | The offer went in on Sunday night. In the wrong name. | Broker | bank |

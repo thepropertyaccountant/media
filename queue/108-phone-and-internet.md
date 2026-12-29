@@ -20,7 +20,7 @@ Read on 30 December 2026. A starting point, not a clearance: recheck every line.
 ## Slides (7)
 1. **dark, hook** — h-md: `Your phone runs your<br>business and you<br>claim nothing for it.`
    sub: `Count one normal month and claim that share.`
-2. **light** — kicker `The usual return`. h-md: `All of it, or none of<br>it. Both are wrong<br>for most brokers.` tag: `look at the use`
+2. **light** — kicker `The usual return`. h-md: `All of it, or none of<br>it. Both are usually<br>wrong for a broker.` tag: `look at the use`
 3. **dark** — kicker `A separate work line`. h-md: `Used only for the<br>business, claim<br>the full cost.`
    sub: `It is the simplest answer if you are on the phone all day.`
 4. **light** — kicker `One phone for everything`. h-md: `Work out the<br>business share and<br>keep the working.` tag: `fair and reasonable`
@@ -38,7 +38,7 @@ Finished copy. Change it only where a figure or rule has moved.
 
 Your phone runs your business and you claim nothing for it. Count one normal month and claim that share.
 
-A broker lives on the phone, and most returns still either claim the whole bill or leave it off.
+A broker lives on the phone, so claiming the whole bill, or leaving it off, is rarely right.
 
 If you have a line that is only for work, the full cost is deductible. If one phone does everything, you claim the business share. The same goes for home internet. Inland Revenue leaves the method to you, provided it gives a fair and reasonable result.
 

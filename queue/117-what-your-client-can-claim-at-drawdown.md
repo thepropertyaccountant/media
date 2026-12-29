@@ -41,7 +41,7 @@ Finished copy. Change it only where a figure or rule has moved.
 
 Your investor clients leave money behind on settlement day. Four loan costs can be claimed. One email from you sorts it.
 
-When an investor buys a rental with a mortgage, several of the costs of getting the loan are deductible. Most of them never reach the accountant.
+When an investor buys a rental with a mortgage, several of the costs of getting the loan are deductible. They only get claimed if the paperwork reaches the accountant.
 
 Inland Revenue's guide allows arrangement fees for the mortgage on a rental, a valuation the lender required, and mortgage repayment insurance where the lender made it a condition. Legal fees on the purchase can be deducted too, where the client's total legal fees for the year are $10,000 or less.
 
