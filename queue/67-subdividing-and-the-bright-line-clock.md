@@ -33,8 +33,8 @@ behind it are not, and nobody has heard of them.
   point of slide 5 is that it may not be.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Subdividing does<br>not restart your<br>bright-line clock.`
-   sub: `The new section keeps the old title's start date.`
+1. **dark, hook** — h-md: `You subdivided<br>and think the two<br>years started again.`
+   sub: `It did not. The new section generally keeps the old start date.`
 2. **light** — kicker `The start date`. h-md: `The date the<br>undivided property<br>was registered to<br>you.` tag: `no reset`
 3. **dark** — kicker `So`. h-md: `Held it for years?<br>The section is<br>already past two.`
    sub: `For the bright-line test, at least.`
@@ -45,7 +45,7 @@ behind it are not, and nobody has heard of them.
 7. **deep, sign-off** — CTA: `Thinking of selling the back section? Bright-line is the easy test.`
 
 ## Caption
-Hook: `Subdividing your property does not restart the bright-line clock on the new section.`
+Hook: `You subdivided and think the two years started again. It did not. The new section generally keeps the old start date.`
 
 Then: the bright-line start date for a section you have subdivided is the date
 the original, undivided property was registered to you. If you have owned the
@@ -59,3 +59,6 @@ done and how much, which is why the time for advice is before the surveyor is
 engaged, not after the section has sold.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Know your real date before you sell. Save this with the survey plan.`
+Hashtags: five at most.

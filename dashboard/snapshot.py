@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NZ = ZoneInfo("Pacific/Auckland")
 DAILY_UNTIL = dt.date(2026, 12, 13)                  # daily cadence ends (inclusive)
-SLOT_DAYS = {1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 31}  # after that: cron */3
+SLOT_WEEKDAYS = {1, 2, 3}                            # Tue, Wed, Thu (from 31 Dec 2026)
 MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
 def category(aud):
@@ -59,7 +59,7 @@ def in_window(win, d):
     return any(a <= md <= b for a, b in win)
 
 def is_slot(d):
-    return d <= DAILY_UNTIL or d.day in SLOT_DAYS
+    return d <= DAILY_UNTIL or d.weekday() in SLOT_WEEKDAYS
 
 def main():
     readme = (ROOT / "queue" / "README.md").read_text()
@@ -84,7 +84,7 @@ def main():
     # what has gone out, from the log
     log = []
     for date, topic, source in table_rows(posted_md, "# Posted carousels"):
-        m = re.match(r"queue/(\d\d)-", source)
+        m = re.match(r"queue/(\d{2,3})-", source)
         f = m.group(1) if m else ""
         cat = posts[f]["category"] if f in posts else (
             "Rental" if re.search(r"bright-line|rental", source) else "Contractor")
@@ -156,22 +156,63 @@ def main():
                          status="held", stage="Needs you", posted_on="", expected_on="",
                          order=None, in_run=False, window="", note=p["hold"]))
 
+    # reels have their own queue: one a day from 3 January 2027
+    reels = json.loads((ROOT / "reels" / "scripts.json").read_text())
+    day = max(today, dt.date(2027, 1, 3))
+    nzd = lambda t: dt.datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(NZ).date()
+    if any(r["posted_at"] and nzd(r["posted_at"]) == day for r in reels):
+        day += dt.timedelta(days=1)
+    wait = [r for r in reels if not r["posted_at"]]
+    promo = json.loads((ROOT / "campaign" / "plan.json").read_text())   # these take the evening reel's slot
+    taken = {c["date"] for c in promo}
+    for c in promo:
+        done = c["posted_at"]
+        rows.append(dict(key=c["id"], file=c["id"], title="Offer " + ("reel: " if c["type"] == "reel" else "post: ") + c["alt"].split("$250")[0].strip(),
+                         category="Rental", status="posted" if done else "bank", stage="Posted" if done else "Bank",
+                         posted_on=nzd(done).isoformat() if done else "", expected_on="" if done else c["date"],
+                         order=None, in_run=not done, window="", note="Campaign"))
+    base = dict(order=None, in_run=False, window="", note="Reel")
+    for r in reels:
+        if r["posted_at"]:
+            rows.append(dict(key=r["id"], file=r["id"], title="Reel: " + r["beats"][0].replace("*", ""),
+                             category=category(r["audience"]), status="posted", stage="Posted",
+                             posted_on=nzd(r["posted_at"]).isoformat(), expected_on="", **base))
+    while wait:
+        if day.isoformat() in taken:
+            day += dt.timedelta(days=1)
+            continue
+        ok = [r for r in wait if r.get("from", "0") <= day.isoformat() <= r.get("until", "9")]
+        if not ok and not any(r.get("from", "0") > day.isoformat() for r in wait):
+            break                                   # only expired ones left
+        if ok:
+            r = ok[0]
+            wait.remove(r)
+            rows.append(dict(key=r["id"], file=r["id"], title="Reel: " + r["beats"][0].replace("*", ""),
+                             category=category(r["audience"]), status="bank", stage="Bank", posted_on="",
+                             expected_on=day.isoformat(), **{**base, "in_run": True}))
+        day += dt.timedelta(days=1)
+    dated = sorted((r for r in rows if r["expected_on"]), key=lambda r: (r["expected_on"], r["note"] in ("Reel", "Campaign")))
+    for i, r in enumerate(dated, 1):
+        r["order"] = i
+
     out = dict(
         rows=rows,
         meta=[
             dict(label="Made by", value="dashboard/snapshot.py in thepropertyaccountant/media"),
             dict(label="Made at", value=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")),
-            dict(label="Read from", value="queue/README.md and POSTED.md"),
+            dict(label="Read from", value="queue/README.md, POSTED.md and reels/scripts.json"),
             dict(label="Cadence used for expected dates",
-                 value=f"Every day to {DAILY_UNTIL.isoformat()}, then days 1, 4, 7 ... 31 of each month"),
+                 value=f"Every day to {DAILY_UNTIL.isoformat()}, then Tuesday, Wednesday and Thursday, with a reel every day from 3 January 2027"),
             dict(label="First slot with nothing to post", value=first_gap.isoformat() if first_gap else "none inside 500 days"),
         ],
     )
     dest = ROOT / "dashboard" / "queue.json"
     dest.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    c = lambda s: sum(r["status"] == s for r in rows)
-    print(f"wrote {dest.relative_to(ROOT)}: {len(rows)} posts - {c('posted')} posted, {c('queued')} queued, "
-          f"{c('bank')} bank, {c('held')} held; first empty slot {first_gap}")
+    c = lambda s: sum(r["status"] == s and r["note"] not in ("Reel", "Campaign") for r in rows)
+    print(f"wrote {dest.relative_to(ROOT)}: {len(rows)} rows - {c('posted')} posted, {c('queued')} queued, "
+          f"{c('bank')} bank, {c('held')} held; first empty slot {first_gap}; "
+          f"{sum(r['note'] == 'Reel' and r['status'] == 'bank' for r in rows)} reels waiting; "
+          f"{sum(not c['posted_at'] for c in promo)} campaign posts waiting")
 
 if __name__ == "__main__":
     main()

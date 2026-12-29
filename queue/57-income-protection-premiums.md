@@ -32,8 +32,8 @@ protection. Most either claim every premium on the insurance statement or none.
 - Keep "may be" in the hook. The answer depends on the policy.
 
 ## Slides (7)
-1. **dark, hook** — h-md: `Income protection<br>premiums may be<br>deductible. Life<br>cover is not.`
-   sub: `The test is whether the payout would be taxed.`
+1. **dark, hook** — h-md: `No sick leave, a<br>premium every<br>month, and you may<br>not be claiming it.`
+   sub: `If the payout would be taxed, the premium may be deductible.`
 2. **light** — kicker `The test`. h-md: `If the payout<br>would be taxable,<br>the premium is<br>deductible.` tag: `they travel together`
 3. **dark** — kicker `Which payouts are taxable`. h-md: `Those that replace<br>lost income.`
    sub: `Inland Revenue: generally taxable, but check the exact terms of your policy.`
@@ -45,7 +45,7 @@ protection. Most either claim every premium on the insurance statement or none.
 7. **deep, sign-off** — CTA: `Paying for income protection? One question to your insurer settles it.`
 
 ## Caption
-Hook: `Income protection premiums may be deductible. Life insurance premiums are not, and the two often arrive on the same statement.`
+Hook: `No sick leave, a premium every month, and you may not be claiming it. If the payout would be taxed, the premium may be deductible.`
 
 Then: on commission there is no sick leave, so a lot of salespeople carry
 income protection. Whether the premium is deductible depends on the payout. If
@@ -58,3 +58,6 @@ answer in writing, keep it with the year's records, and split the premiums on
 the statement accordingly instead of claiming all of it or none.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Cover you can afford because it is claimed properly. Save this and email your insurer.`
+Hashtags: five at most.

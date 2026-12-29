@@ -23,8 +23,8 @@ registration covers everything they do, and claim GST on the rental's repairs.
 - Slide 4 is observation about how the mistake happens, not a stated rule.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `GST registered?<br>Your rental is<br>still outside it.`
-   sub: `Long-term residential rent is exempt, whoever owns the property.`
+1. **dark, hook** — h-md: `GST registered for<br>work? Do not let it<br>touch your rental.`
+   sub: `Long-term rent sits outside GST. Your software may not know that.`
 2. **light** — kicker `The rule`. h-md: `No GST on<br>long-term<br>residential rent.` tag: `exempt`
 3. **dark** — kicker `The other half`. h-md: `So no GST back<br>on the rental's<br>costs.`
    sub: `Not the repairs, not the rates, not the new oven.`
@@ -37,7 +37,7 @@ registration covers everything they do, and claim GST on the rental's repairs.
 7. **deep, sign-off** — CTA: `GST registered with a rental? Keep the rental out of the GST return.`
 
 ## Caption
-Hook: `Being GST registered for your business does not bring your rental property into GST.`
+Hook: `GST registered for work? Do not let it touch your rental. Long-term rent sits outside GST. Your software may not know that.`
 
 Then: renting out residential property long-term is exempt from GST. There is
 no GST on the rent, and for the same reason there is no GST to claim back on
@@ -50,3 +50,6 @@ thing for Inland Revenue to find. Keep the rental's paperwork apart from the
 business. Short-stay letting is a different activity with different rules.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Clean books on both sides. Send this to anyone running a rental and a business.`
+Hashtags: five at most.

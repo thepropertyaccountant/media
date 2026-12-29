@@ -1,0 +1,2359 @@
+[
+ {
+  "id": "r01",
+  "slug": "rental-loses-money-still-taxed",
+  "kind": "pain",
+  "art": "24-principal-is-not-deductible",
+  "audience": "Property",
+  "beats": [
+   "Your rental takes *every dollar* you have.",
+   "Then you get a *tax bill*.",
+   "It is not a mistake.",
+   "Paying off the loan is *not a cost*. Only the interest is.",
+   "So work the tax out on the profit. *Set it aside first.*",
+   "Own the rental. Do not let it own you."
+  ],
+  "caption": "Your rental drains your account and you still owe tax. Here is why.\n\nThe interest on the loan comes off the rent. The part that pays the loan down does not. So you can be short of cash and still have a taxable profit.\n\nThe fix is boring and it works: work the tax out on the profit, and move it to another account before the loan payment goes out.\n\nSend this to a landlord who thinks their accountant got it wrong.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Principal not deductible",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ],
+   [
+    "Interest 100% from 1 April 2025",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/property-interest-rules"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r02",
+  "slug": "deductible-is-not-free",
+  "kind": "13",
+  "art": "30-clothing-and-grooming",
+  "audience": "Property",
+  "beats": [
+   "\"Just buy it. It's *deductible*.\"",
+   "Spend $1,000. Save $330. *You are still $670 down.*"
+  ],
+  "caption": "Deductible does not mean free. At a 33% tax rate you get 33 cents back for each dollar. The other 67 are gone.\n\nBuy what you need. Then claim every cent of it. In that order.\n\nSend this to the friend who gets a new laptop every March.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "33% rate; 1,000 × 33% = 330",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r09",
+  "slug": "mates-rates",
+  "kind": "pain",
+  "art": "42-mates-rates",
+  "audience": "Property",
+  "beats": [
+   "You let your *sister* live in the rental. Cheap.",
+   "Kind. And it may *cost you*.",
+   "Rent it below market and your deductions are generally *capped*.",
+   "At the rent *she actually paid*.",
+   "Know the number *before* you offer.",
+   "Help family. Without a surprise."
+  ],
+  "caption": "Renting to family at mates' rates is a kind thing to do. It also changes your tax.\n\nWhere the rent is below market value, your deductions are generally limited to the rent you received. If the property makes a loss, you generally cannot claim it.\n\nThat might be fine. It is much better to know before you name the rent.\n\nSend this to the soft touch in your family.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Below true rental value: deductions generally limited to income received, IR264 p.12",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r04",
+  "slug": "bright-line-13",
+  "kind": "13",
+  "art": "120-like-youre-13-bright-line",
+  "audience": "Property",
+  "beats": [
+   "The bright-line test, explained *like you're 13*.",
+   "It is a *stopwatch* on your house.",
+   "It starts when the title is yours. It stops when you *sign to sell*.",
+   "Under two years? The profit is usually *taxed like wages*.",
+   "Check two dates. *Then* list the house."
+  ],
+  "caption": "The bright-line test in fifteen seconds.\n\nIt is a stopwatch. For a normal purchase it starts when the title transfers to you and stops when you sign the sale agreement. Sell inside two years and the profit is usually taxed. Your main home is usually outside it.\n\nSend this to anyone about to call an agent.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Start, end, two years for sales from 1 July 2024",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r05",
+  "slug": "letting-fee",
+  "kind": "short",
+  "art": "73-finding-a-tenant-is-deductible",
+  "audience": "Property",
+  "beats": [
+   "You paid a *letting fee*. Did it ever reach your tax return?",
+   "It is deductible. Even if it came out of the *first rent payment*."
+  ],
+  "caption": "When an agent finds you a tenant, that fee is deductible. It is often taken out of the first rent payment, so it never shows up in your bank account and never makes it onto the return.\n\nPull the property manager's annual statement and read it line by line. You have already paid for these. Claim them.\n\nSave this for tax time.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Commission to find tenants, IR264 p.6",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r06",
+  "slug": "client-wrong-name",
+  "kind": "pain",
+  "art": "119-whose-name-goes-on-it",
+  "audience": "Broker",
+  "beats": [
+   "The offer went in on *Sunday night*.",
+   "In the *wrong name*.",
+   "The owner pays the tax. Every year.",
+   "You: 10.5% to 39%. A company: 28%. A trust: up to 39%.",
+   "Fifteen minutes with an accountant *before* the offer.",
+   "Brokers: your client will *remember who told them*."
+  ],
+  "caption": "Most investors ask whose name the rental should be in after it is already in someone's name.\n\nWhoever owns it pays the tax on the profit, and moving it later is a transfer that can have a tax cost of its own.\n\nIt takes a short conversation before the offer. Sometimes the answer is to buy in your own name, and then at least you know.\n\nMortgage brokers, send this to the client you are about to pre-approve.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Individual rates",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ],
+   [
+    "Company 28%",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/tax-rates-for-businesses"
+   ],
+   [
+    "Trust 33%/39%",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/trusts-and-estates/income/trustee-tax-rates"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r07",
+  "slug": "ring-fencing-13",
+  "kind": "13",
+  "art": "121-like-youre-13-ring-fencing",
+  "audience": "Property",
+  "beats": [
+   "Ring-fencing, explained *like you're 13*.",
+   "Two money jars. One for your *job*. One for your *rental*.",
+   "The rental jar runs short.",
+   "You *cannot* tip it into the job jar to pay less tax.",
+   "But the loss waits. *It is used in a good year.*",
+   "So write it down. It is worth money."
+  ],
+  "caption": "Your rental lost money. Your tax on your wages did not move. That is ring-fencing.\n\nThe loss is not gone. It carries forward and is used against rental profit later.\n\nIt only works if someone recorded it. If you have changed accountants or filed a return yourself, check it carried across.\n\nSend this to someone who keeps asking where their refund went.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Losses not usable against wages, carried forward",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/pay-tax-on-your-rental-income"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r29",
+  "slug": "tax-on-the-15th",
+  "kind": "pain",
+  "art": "06-provisional-tax-15-january",
+  "audience": "Property",
+  "beats": [
+   "Christmas *emptied* the account.",
+   "And provisional tax is due *15 January*.",
+   "It is based on *last year*. You pay it from *this year*.",
+   "Check the amount in myIR *today*. Not on the 14th.",
+   "Next year, put it aside in *November*.",
+   "Then January can be a *holiday*."
+  ],
+  "caption": "For most people with a 31 March year end, a provisional tax instalment is due on 15 January. Right after the most expensive month of the year.\n\nIt is worked out on last year's tax, so it does not care what December cost you.\n\nLog in to myIR and find the figure now. If this year is much quieter than last year, ask about your options before the due date and not after.\n\nSend this to someone still at the beach.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "15 January instalment for a 31 March balance date; standard option based on last year",
+    "https://www.ird.govt.nz/income-tax/provisional-tax/provisional-tax-due-dates"
+   ],
+   [
+    "15 January instalment for a 31 March balance date; standard option based on last year",
+    "https://www.ird.govt.nz/income-tax/provisional-tax"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null,
+  "until": "2027-01-13"
+ },
+ {
+  "id": "r08",
+  "slug": "sold-binned-receipts",
+  "kind": "short",
+  "art": "81-seven-years-after-you-stop",
+  "audience": "Property",
+  "beats": [
+   "You sold the rental and *threw out the receipts*.",
+   "Keep them *seven years*. Even after it is sold."
+  ],
+  "caption": "Selling the rental does not end the paperwork. Inland Revenue says to keep rental records for at least seven years, even if you no longer rent the property out.\n\nBefore settlement, download every statement from the property manager. Their portal will not be there forever.\n\nSend this to someone settling this month.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "7 years even if no longer rented",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-records"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r03",
+  "slug": "depreciation-folklore",
+  "kind": "pain",
+  "art": "77-the-depreciation-you-did-not-claim",
+  "audience": "Property",
+  "beats": [
+   "You skipped the depreciation *on purpose*.",
+   "So there is nothing to pay back when you sell. Right?",
+   "*Wrong.*",
+   "If you never opted out, you can be treated as if *you claimed it*.",
+   "So claim it. Or formally opt out.",
+   "It is your deduction. *Take it.*"
+  ],
+  "caption": "A lot of landlords leave depreciation off the return so they will not have to pay it back when they sell. It does not work like that.\n\nUnless you formally elect out, you are treated as having claimed it. You get the bill without ever having had the benefit.\n\nCheck your last return. If there is no depreciation schedule, ask why.\n\nSave this and look tonight.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "\"you'll be considered to have claimed it\", IR264 p.25",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r10",
+  "slug": "tax-brackets-13",
+  "kind": "13",
+  "art": "125-like-youre-13-tax-brackets",
+  "audience": "Property",
+  "beats": [
+   "\"I turned down the overtime. It puts me in a *higher bracket*.\"",
+   "Only the money *over the line* is taxed more. The rest does not change."
+  ],
+  "caption": "A higher tax bracket does not tax everything you earn at the higher rate. Only the part over the line.\n\nEarn a dollar over $78,100 and that one dollar is taxed at 33%. Everything under it stays where it was.\n\nOwn a rental as well? The profit goes on top of your wages, so it is taxed at your highest rate. That is the number to plan with.\n\nSend this to someone who keeps saying no to more hours.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "33% from $78,101",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r11",
+  "slug": "double-glazing",
+  "kind": "pain",
+  "art": "84-double-glazing-is-capital",
+  "audience": "Property",
+  "beats": [
+   "You spent *thousands* on double glazing.",
+   "And expected it off your tax.",
+   "Fixing a broken pane is a *repair*.",
+   "Making it better is an *improvement*. Different rule.",
+   "Get the quote *split in two*.",
+   "Claim the repairs. Enjoy the warm tenants."
+  ],
+  "caption": "New double glazing in a rental is not a repair. Inland Revenue uses it as an example of an improvement.\n\nThat does not make it a bad idea. Tenants stay longer in warm houses. But do not budget on a tax deduction that is not coming.\n\nIf the job includes real repairs, ask for them on their own line of the quote.\n\nSave this before you sign.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Installing double glazing is capital",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r12",
+  "slug": "broker-gst",
+  "kind": "pain",
+  "art": "100-broker-commission-is-gst-exempt",
+  "audience": "Broker",
+  "beats": [
+   "Mortgage brokers.",
+   "Are you charging GST you *do not need to*?",
+   "Inland Revenue put it in writing in *November 2026*.",
+   "In its example, upfront, trail and refix commission are *all exempt*.",
+   "Check how *yours* is being treated.",
+   "Then stop guessing."
+  ],
+  "caption": "If you are a mortgage broker paid by lenders, read this one.\n\nInland Revenue's statement IS 26/14 (20 November 2026) uses a mortgage broker as a worked example. The upfront, trail and refix commissions are all exempt from GST.\n\nReferral fees and some insurance commission are treated differently, and your own arrangements may not match the example. Talk to your accountant before you change anything.\n\nSend it to another broker. Most have not seen it.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "IS 26/14 Example 6, pp.31-35",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/interpretation-statements/2026/is-26-14.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r13",
+  "slug": "kids-trust",
+  "kind": "short",
+  "art": "91-rent-paid-to-the-children",
+  "audience": "Property",
+  "beats": [
+   "You paid the kids from the trust to *save tax*.",
+   "Under 16 and over $1,000 a year? Usually *taxed at 39%*."
+  ],
+  "caption": "Paying trust income to young children to use their low tax rate rarely works. For a child under 16, it is usually taxed at 39%. There is an exception for $1,000 or less in the tax year, and a few others.\n\nIf your trust owns a rental, look at who receives the income and how old they are before the year ends.\n\nSave this for March.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Under 16, 39%, $1,000",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/trusts-and-estates/income/distributions/beneficiary-tax"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r14",
+  "slug": "provisional-13",
+  "kind": "13",
+  "art": "122-like-youre-13-provisional-tax",
+  "audience": "Property",
+  "beats": [
+   "Provisional tax, explained *like you're 13*.",
+   "It is *not extra tax*.",
+   "It is next year's tax. *In pieces.*",
+   "You get it when more than *$5,000* was left to pay last year.",
+   "Put a little aside each month.",
+   "And the dates *stop mattering*."
+  ],
+  "caption": "Provisional tax feels like being taxed twice. It is the same tax, sooner, in pieces.\n\nIt starts when you had more than $5,000 of income tax left to pay at the end of the year. Common for landlords in profit and anyone who works for themselves.\n\nThe first year hurts because the old bill and the new instalments overlap. After that it settles.\n\nSave this for your next instalment.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "More than $5,000",
+    "https://www.ird.govt.nz/income-tax/provisional-tax"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r15",
+  "slug": "part-year",
+  "kind": "short",
+  "art": "75-nine-twelfths",
+  "audience": "Property",
+  "beats": [
+   "You lived in it for three months. Then claimed *twelve months* of rates.",
+   "Claim only the months it was *rented or available*."
+  ],
+  "caption": "The year you move in, move out, buy or sell is where rental returns go wrong. Rates, insurance and interest come as yearly figures, and the whole figure ends up on the return.\n\nCount the months it was rented or available to rent. A short gap between tenants still counts. Living in it does not.\n\nSave this if anything changed this year.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Cannot claim full year's costs if not rented all year, IR264 p.11",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r16",
+  "slug": "married-builder",
+  "kind": "pain",
+  "art": "86-a-builder-in-the-family",
+  "audience": "Property",
+  "beats": [
+   "You married a *builder*.",
+   "Your rental may have a *ten-year* tax clock.",
+   "Not two.",
+   "The rules look at *who you are connected to*.",
+   "Ask *before* you list it.",
+   "Then sell when it suits you."
+  ],
+  "caption": "The bright-line test is two years. There is another rule that can run for ten.\n\nIf you or someone you are associated with, such as your husband or wife, is a builder, developer or property dealer, selling a rental inside ten years can be taxed. The dates are counted differently for each, and there are exclusions.\n\nMost couples in this position have never been told.\n\nSend this to a builder's other half.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "10-year rules",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/dealers-developers-builders"
+   ],
+   [
+    "Spouse associated",
+    "https://www.ird.govt.nz/managing-my-tax/associated-persons"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r17",
+  "slug": "depreciation-13",
+  "kind": "13",
+  "art": "123-like-youre-13-depreciation",
+  "audience": "Property",
+  "beats": [
+   "Depreciation, explained *like you're 13*.",
+   "Your phone is worth *less* every year.",
+   "So is the *oven* in your rental.",
+   "You can claim a slice of that. *Every year.*",
+   "Walk through the place. *Make a list.*",
+   "A deduction without spending a cent."
+  ],
+  "caption": "Things wear out, and tax lets you claim for it. That is depreciation.\n\nIt covers what is inside a rental, like carpet and the stove. It does not cover the house itself, because residential buildings are at 0%.\n\nWalk through the property, write down what is there and what each thing cost. That list can be worth a deduction every year.\n\nSave this before your next inspection.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Chattels and 0% building, IR264 pp.18-20",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r25",
+  "slug": "loan-insurance",
+  "kind": "pain",
+  "art": "78-mortgage-repayment-insurance",
+  "audience": "Property",
+  "beats": [
+   "The bank made you take *insurance* on the rental loan.",
+   "You have paid it *every month* since.",
+   "Have you *ever* claimed it?",
+   "If the lender *required* it, you can.",
+   "Find the *loan offer*. It will say.",
+   "You are paying it anyway. *Claim it.*"
+  ],
+  "caption": "Mortgage repayment insurance on a rental is deductible if your lender required it.\n\nIf you chose to take it yourself, it does not meet that test. Most people do not remember which it was. The loan offer will say, because it is listed as a condition.\n\nIf you find it was compulsory, tell your accountant. You may have been missing it for years.\n\nSave this and dig out the paperwork.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "\"if you are required by the lender\", IR264 p.9",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r19",
+  "slug": "rates-refund-letting",
+  "kind": "short",
+  "art": "76-half-each",
+  "audience": "Property",
+  "beats": [
+   "You own it *together*. Only one of you declares the rent.",
+   "Two owners. *Two returns.* Each files their share."
+  ],
+  "caption": "If you own a rental with someone else, each of you puts your own share of the rent and the costs on your own tax return. One of you doing the bookkeeping does not change that.\n\nCheck the title, then check both returns match it. If they do not, it is fixable.\n\nSend this to the person you bought with.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Each co-owner's share, IR264 pp.13, 15",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r20",
+  "slug": "up-and-sell",
+  "kind": "pain",
+  "art": "97-you-had-to-sell",
+  "audience": "Property",
+  "beats": [
+   "You *had* to sell.",
+   "Job gone. Rates up. No choice.",
+   "The tax bill comes *anyway*.",
+   "The test looks at *dates*. Not reasons.",
+   "Check yours *before* you accept the offer.",
+   "One phone call. No second shock."
+  ],
+  "caption": "Being forced to sell does not switch off the bright-line test. Inland Revenue says that even if you have to sell unexpectedly, the tax rules do not change.\n\nIf you are close to two years, know your exact dates before you accept an offer. If tax is going to be owed, know that before the money is spent.\n\nSend this to someone under pressure. Kindly.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rules do not change",
+    "https://www.ird.govt.nz/property/buying-and-selling/situations/common-situations"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r21",
+  "slug": "repair-13",
+  "kind": "13",
+  "art": "126-like-youre-13-repairs",
+  "audience": "Property",
+  "beats": [
+   "Repair or improvement? *Like you're 13.*",
+   "Fix a flat tyre. *Same bike.* That is a repair.",
+   "Add a motor. *Better bike.* That is an improvement.",
+   "Your rental works *the same way*.",
+   "Ask for *two lines* on the quote.",
+   "Claim the repairs *this year*."
+  ],
+  "caption": "One question decides whether you can claim work on your rental this year: did it put things back the way they were, or make them better?\n\nPatching a roof is a repair. Adding a deck is not. Most jobs are a bit of both on one invoice, and that is where people lose out.\n\nAsk the tradie to split the quote.\n\nSave this for the next job.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Restore to previous state",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r30",
+  "slug": "tax-due-february",
+  "kind": "pain",
+  "art": "48-the-seventh-of-february",
+  "audience": "Property",
+  "beats": [
+   "The rent is *long gone*.",
+   "The tax on it is due *7 February*.",
+   "Nobody takes tax off your rent *as you go*. So it lands in one lump.",
+   "Look up the figure in myIR *this week*.",
+   "Got a tax agent? You may have until *7 April*.",
+   "Know the number. *Sleep better.*"
+  ],
+  "caption": "Tax on last year's rental profit is due on 7 February for most people. If you are on a tax agent's list it can be 7 April.\n\nPAYE never touched that rent, which is why it feels like a bill from nowhere.\n\nCheck the amount in myIR while there is still time to plan. If you cannot pay it all, talk to Inland Revenue before the date and not after it.\n\nSend this to a landlord who has gone quiet about it.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "End-of-year tax due 7 February, 7 April with an agent extension",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/income-tax-assessments/refunds-and-tax-bills"
+   ],
+   [
+    "End-of-year tax due 7 February, 7 April with an agent extension",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3"
+   ],
+   [
+    "End-of-year tax due 7 February, 7 April with an agent extension",
+    "https://www.ird.govt.nz/income-tax/provisional-tax"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null,
+  "from": "2027-01-24",
+  "until": "2027-02-05"
+ },
+ {
+  "id": "r22",
+  "slug": "kiwisaver",
+  "kind": "short",
+  "art": "106-kiwisaver-before-30-june",
+  "audience": "Broker",
+  "beats": [
+   "You went out on your own. Your *KiwiSaver stopped*.",
+   "Put in *$1,042.86* by 30 June. The government adds *$260.72*."
+  ],
+  "caption": "On a salary, KiwiSaver happens without you. On commission, nothing goes in unless you put it there.\n\nPut in $1,042.86 of your own money between 1 July and 30 June and the government adds $260.72, if your taxable income is $180,000 or less and you are aged 16 to 65. Put in less and you still get 25 cents for each dollar.\n\nLog in and see where you are up to.\n\nSend this to a self-employed mate.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "$1,042.86, $260.72, $180,000",
+    "https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/growing-my-kiwisaver-account/getting-the-kiwisaver-government-contribution"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r23",
+  "slug": "chasing-rent",
+  "kind": "pain",
+  "art": "74-the-cost-of-chasing-rent",
+  "audience": "Property",
+  "beats": [
+   "Your tenant *stopped paying*.",
+   "So you paid a *lawyer*.",
+   "Now you are out of pocket *twice*.",
+   "The legal cost of recovering rent is *deductible*. So is an eviction.",
+   "Find the invoice. *Claim it.*",
+   "Get something back from a bad year."
+  ],
+  "caption": "A bad tenancy costs you twice: once in rent and once in the cost of chasing it.\n\nThe second part can be claimed. Inland Revenue's rental guide lists legal action to recover unpaid rent, evicting a tenant and drawing up a tenancy agreement.\n\nIt gets missed because it happens in a year you would rather forget.\n\nSend this to a landlord in the middle of it.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rent recovery, eviction, agreements, IR264 p.9",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r24",
+  "slug": "wages-and-rental",
+  "kind": "short",
+  "art": "99-when-the-rent-starts-provisional-tax",
+  "audience": "Property",
+  "beats": [
+   "Your wages are taxed as you go. *Your rent is not.*",
+   "Move *a third of the profit* aside each month. Done."
+  ],
+  "caption": "PAYE looks after the tax on your wages. Nothing looks after the tax on your rent, so it turns up as a bill.\n\nIf your top tax rate is 33%, putting about a third of the rental profit aside each month will usually cover it. Earn over $180,000 and it is closer to 40%.\n\nIt is dull and it means February is just another month.\n\nSave this and set up the transfer today.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "33% and 39% bands",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r18",
+  "slug": "split-loan",
+  "kind": "pain",
+  "art": "115-split-the-loan",
+  "audience": "Broker",
+  "beats": [
+   "One loan. For the *rental* and the *kitchen*.",
+   "Now somebody has to *untangle it*.",
+   "Every. Single. Year.",
+   "Only the rental's share of the interest is *deductible*.",
+   "Two accounts. *From day one.*",
+   "Be the broker their accountant *recommends*."
+  ],
+  "caption": "A client tops up the mortgage to buy a rental and adds a bit for the kitchen. One loan, two purposes.\n\nOnly the interest on the rental part is deductible, so every year someone has to work out the split again, and it gets harder with each repayment.\n\nSet up two loan accounts at the start and the bank statement does the job.\n\nSend this to your broker before you top up.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Interest limited where money borrowed for another purpose, IR264 p.6",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r26",
+  "slug": "cash-profit-13",
+  "kind": "13",
+  "art": "127-like-youre-13-equity-and-profit",
+  "audience": "Property",
+  "beats": [
+   "No cash left. Still a tax bill. *Like you're 13.*",
+   "You sell lemonade for *$10*.",
+   "You pay your brother back *$6*.",
+   "You have $4. But you *earned $10*.",
+   "Your mortgage is *your brother*.",
+   "Paying it down is *not a cost*. The interest is."
+  ],
+  "caption": "This is the question landlords ask most: how can I owe tax when there is nothing left in the account?\n\nBecause paying back a loan is not a cost. The interest is, and it comes off the rent. The part that shrinks the loan does not.\n\nThe good news is that the money going off the loan is still yours. It has just moved into the house.\n\nSend this to someone who has said \"but I made no money\".\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Principal not deductible",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r27",
+  "slug": "small-mistake",
+  "kind": "short",
+  "art": "93-a-small-mistake",
+  "audience": "Property",
+  "beats": [
+   "You found a mistake in last year's return. *Stomach drops.*",
+   "If the tax difference is *$1,000 or less*, you may be able to fix it in this one."
+  ],
+  "caption": "Finding a mistake in an old return feels worse than it is.\n\nIf the difference in tax is $1,000 or less, you may be able to correct it in your next return. That is $1,000 of tax, not $1,000 of expenses. Inland Revenue asks you not to send a replacement return.\n\nBigger than that, or not sure? It can still be put right. Ask someone.\n\nSend this to anyone who has been sitting on one.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "$1,000 or less tax difference",
+    "https://www.ird.govt.nz/managing-my-tax/fixing-mistakes-in-my-return"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r28",
+  "slug": "who-do-you-ask",
+  "kind": "pain",
+  "art": "62-portfolio-or-property-by-property",
+  "audience": "Property",
+  "beats": [
+   "You own a *million-dollar asset*.",
+   "And do the tax on it *once a year*. In a rush.",
+   "Fees missed. Losses forgotten. Repairs in the wrong box.",
+   "None of it is *hard*. It just needs someone looking.",
+   "Get it checked *once, properly*.",
+   "Then get your weekends back."
+  ],
+  "caption": "Most of the money landlords lose at tax time is not lost to anything clever. It is a letting fee that never reached the return, a loss nobody carried forward, a repair that was lumped in with an upgrade.\n\nNone of it is hard. It needs someone who does it every day to look at it properly once.\n\nI am Felix, a chartered accountant in Auckland. I look after rental property owners. If you want a second pair of eyes on yours, send me a message that says CHECK.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r33",
+  "slug": "moved-out-rented-it",
+  "kind": "pain",
+  "art": "50-when-your-home-becomes-a-rental",
+  "audience": "Property",
+  "beats": [
+   "You moved out and *rented the house*.",
+   "And lost a deduction *the same week*.",
+   "The oven. The carpet. The curtains. *They count now.*",
+   "At what they were *worth that day*. Not what you paid.",
+   "Take photos. *Write a value next to each.*",
+   "One hour. A deduction *for years*."
+  ],
+  "caption": "When your home becomes a rental, the things inside it become rental assets. You can depreciate them from their market value on that day.\n\nNot from what you paid in 2019. From what a used one is worth now.\n\nAlmost nobody does it at the time, and it is much harder to work out three years later. Walk through with your phone before the tenants move in.\n\nSend this to someone about to rent out their place.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Chattels enter at market value on the day the home becomes a rental",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r32",
+  "slug": "empty-not-lost",
+  "kind": "short",
+  "art": "34-vacant-between-tenants",
+  "audience": "Property",
+  "beats": [
+   "Five weeks *empty*. No rent. Do the costs still count?",
+   "*Yes*, if it was available to rent. Keep the listing as proof."
+  ],
+  "caption": "An empty rental hurts. At least the costs do not stop counting.\n\nIf the property was available to rent, rates, insurance and interest still count for that time. A short gap to redecorate between tenants is fine too. Living in it yourself is not.\n\nKeep the listing and the agent's emails. That is your proof.\n\nSave this for the next gap.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Ongoing costs count while rented or available; short gap to redecorate",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Ongoing costs count while rented or available; short gap to redecorate",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/interpretation-statements/is-1203.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r35",
+  "slug": "off-the-plans",
+  "kind": "pain",
+  "art": "40-off-the-plans-bright-line",
+  "audience": "Property",
+  "beats": [
+   "You bought *off the plans*.",
+   "You think your two years start *when you get the keys*.",
+   "They started when you *signed*.",
+   "The build time *already counted*.",
+   "So you may be clear *sooner* than you think.",
+   "Find the contract. *Check the date.*"
+  ],
+  "caption": "Good news for once. If you bought off the plans, the bright-line clock generally started when you signed the agreement to buy, not when the title came through.\n\nAll that time waiting for the build counts towards your two years. The clock stops when you sign to sell.\n\nOther rules can still tax a sale, such as buying it to resell. So check both.\n\nSend this to someone still waiting for their townhouse.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Off-the-plans start date is the date of the agreement",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test"
+   ],
+   [
+    "Off-the-plans start date is the date of the agreement",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/start-and-end-dates"
+   ],
+   [
+    "Off-the-plans start date is the date of the agreement",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r34",
+  "slug": "claim-the-paint",
+  "kind": "short",
+  "art": "37-your-own-labour",
+  "audience": "Property",
+  "beats": [
+   "You gave up a *whole weekend* to paint the rental. What can you claim?",
+   "The paint. The drive. *Not the weekend.*"
+  ],
+  "caption": "Your own time on your own rental is worth nothing at tax time. No money left your hands, so there is no cost to claim.\n\nThe materials count, and so does the trip to do the work. Pay a painter to do repair work and the whole invoice counts, labour included.\n\nWorth knowing before you give up another Saturday.\n\nSend this to whoever is holding the other roller.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Own labour not deductible; materials and travel are",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Own labour not deductible; materials and travel are",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r83",
+  "slug": "interest-only",
+  "kind": "pain",
+  "art": "116-interest-only-is-not-a-tax-trick",
+  "audience": "Broker",
+  "beats": [
+   "Your client wants *interest-only*.",
+   "\"It is *better for tax*.\"",
+   "Interest is deductible *either way*.",
+   "They would pay more interest *to save some tax on it*.",
+   "It is a *cash flow* choice. Not a tax one.",
+   "Tell them that. *They will trust you more.*"
+  ],
+  "caption": "Mortgage brokers, you will hear this one a lot.\n\nInterest on a rental loan is deductible whether or not they are paying the loan down. On interest-only there is more interest to claim because they are paying more interest. At a 33% rate they are still out 67 cents of every dollar.\n\nIt can be the right call for cash flow. It is not a tax saving.\n\nSend this to a client before they decide.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Interest deductible; principal not; 33% rate",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/property-interest-rules"
+   ],
+   [
+    "Interest deductible; principal not; 33% rate",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ],
+   [
+    "Interest deductible; principal not; 33% rate",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-property-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r36",
+  "slug": "two-years-not-safe",
+  "kind": "pain",
+  "art": "09-intention-test",
+  "audience": "Property",
+  "beats": [
+   "You waited *two years*. So the sale is tax free. Right?",
+   "*Not always.*",
+   "There is another question. *Why did you buy it?*",
+   "Bought to resell? It can be taxed *whenever* you sell.",
+   "Write down your reason *on the day you buy*.",
+   "Future you will be *very grateful*."
+  ],
+  "caption": "Two years is the bright-line test. It is not the only test.\n\nIf you bought a property meaning to sell it, the profit can be taxed no matter how long you held it. That question has no time limit.\n\nThe best evidence is made when you buy: an email to the bank, a note to your accountant, a plan to rent it out.\n\nSave this before your next purchase.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Purpose of resale has no time limit",
+    "https://www.ird.govt.nz/property/buying-and-selling/bright-line"
+   ],
+   [
+    "Purpose of resale has no time limit",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r31",
+  "slug": "healthy-homes-13",
+  "kind": "13",
+  "art": "10-healthy-homes-deductibility",
+  "audience": "Property",
+  "beats": [
+   "Healthy Homes costs, *like you're 13*.",
+   "Your bike light breaks. You fix it. *That is a repair.*",
+   "Your bike never had a light. You add one. *That is new.*",
+   "Fixing the old fan? *Claim it this year.*",
+   "First ever heat pump? It is an asset. *Claim it slowly.*",
+   "So keep the invoices *in two piles*."
+  ],
+  "caption": "You spent the money because you had to. That does not make it all deductible this year.\n\nFixing something that was already there is usually a repair. Putting in something the house never had, like a first heat pump, is usually capital. A heat pump can then be depreciated, so you still get something each year.\n\nTwo piles of invoices now saves an argument in March.\n\nSave this for tax time.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Repair v new asset; first heat pump is capital",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Repair v new asset; first heat pump is capital",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r39",
+  "slug": "break-fee",
+  "kind": "pain",
+  "art": "58-mortgage-break-fees",
+  "audience": "Property",
+  "beats": [
+   "Breaking your fixed rate *cost thousands*.",
+   "And it felt like *money for nothing*.",
+   "On a rental loan, that fee is treated as *interest*.",
+   "Interest you can *claim*.",
+   "It is on the loan statement. *Look for \"fee\".*",
+   "Get *something* back."
+  ],
+  "caption": "Inland Revenue has ruled that a fee for breaking a fixed rate on a rental loan is treated as interest, so it can be claimed. That covers leaving early and leaving because you sold.\n\nIt gets missed because the bank calls it a fee, so it never makes it into the interest total for the year.\n\nThe loan needs to be for the rental only. A mixed loan is a different conversation.\n\nSend this to anyone who refixed early.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Break fees on a rental loan deductible, BR Pub 12/01-12/03",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/rulings/public/pu12001-12003.pdf"
+   ],
+   [
+    "Break fees on a rental loan deductible, BR Pub 12/01-12/03",
+    "https://www.taxtechnical.ird.govt.nz/rulings/public/br-pub-1201-1203-deductibility-of-break-fees-paid-by-a-landlord-to-exit-early-from-or-vary-the-inter"
+   ],
+   [
+    "Break fees on a rental loan deductible, BR Pub 12/01-12/03",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions/property-interest-rules"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r38",
+  "slug": "keep-gst-away",
+  "kind": "short",
+  "art": "56-residential-rent-is-outside-gst",
+  "audience": "Property",
+  "beats": [
+   "GST registered for work? *Keep it away from your rental.*",
+   "No GST on long-term rent. *So none back on its costs.*"
+  ],
+  "caption": "Long-term residential rent is exempt from GST. That cuts both ways: you do not charge it, and you cannot claim it back on the rates, the repairs or the new oven.\n\nIt goes wrong when one login and one shoebox cover both the business and the rental. Set the rental up on its own.\n\nAirbnb-style stays follow different rules.\n\nSave this if you do your own GST.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Long-term residential rent exempt; no input claims",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Long-term residential rent exempt; no input claims",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/gst-and-renting-out-residential-property"
+   ],
+   [
+    "Long-term residential rent exempt; no input claims",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/gst-and-renting-out-residential-property/gst-and-your-short-stay-rental-income"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r41",
+  "slug": "tax-on-less",
+  "kind": "pain",
+  "art": "55-what-comes-off-a-bright-line-gain",
+  "audience": "Property",
+  "beats": [
+   "You sold early. The profit *will be taxed*.",
+   "But is that *really* your profit?",
+   "Agent's commission. *Comes off.*",
+   "The lawyer. Buying *and* selling. *Comes off.*",
+   "The new kitchen you could never claim? *It counts here.*",
+   "Pay tax on what you made. *Not a dollar more.*"
+  ],
+  "caption": "If a sale is caught by the bright-line test, you are taxed on the profit after costs. More comes off than people think.\n\nWhat you paid, the legal bills on the way in and out, the agent's commission and capital improvements. Not anything you already claimed against the rent, and not your private costs.\n\nFind the renovation invoices before you file, not after.\n\nSave this if you have sold or are about to.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Costs deductible from a bright-line gain; not costs already claimed",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r37",
+  "slug": "the-bach-13",
+  "kind": "13",
+  "art": "11-mixed-use-holiday-home",
+  "audience": "Property",
+  "beats": [
+   "Your bach and tax, *like you're 13*.",
+   "You use it. You rent it. *And it sits empty.*",
+   "Three kinds of nights. *Count them all.*",
+   "A night nobody booked is an *empty* night. Even if it was listed.",
+   "62 empty days or more? *Different rules.*",
+   "So start a *calendar* on the fridge."
+  ],
+  "caption": "If you use the bach yourself, rent it out and it sits empty for 62 days or more in the year, a special set of tax rules applies.\n\nMost people get stuck on the empty nights. Being listed online does not count as being rented.\n\nA calendar on the fridge with three colours solves nearly all of it.\n\nSend this to whoever holds the keys.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Mixed-use asset rules; 62 days unused; listed but not booked is unused",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-expenses/mixed-use-assets"
+   ],
+   [
+    "Mixed-use asset rules; 62 days unused; listed but not booked is unused",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/tax-by-rental-property-type/renting-out-a-holiday-home"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r46",
+  "slug": "ltc-myth",
+  "kind": "pain",
+  "art": "82-the-ltc-loss-myth",
+  "audience": "Property",
+  "beats": [
+   "Someone sold you a *company* for your rental.",
+   "\"The losses will *cut your tax*.\"",
+   "They *will not*.",
+   "Rental losses stay with *rental income*. Whoever owns it.",
+   "So ask one question. *What is it for?*",
+   "If nobody can say, *stop paying for it*."
+  ],
+  "caption": "A look-through company passes its profits and losses to its owners. That part is true. People hear it and think the rental loss will come off their wages.\n\nIt does not. The ring-fencing rules follow the property, whether you own it yourself or through a look-through company.\n\nThere can be other good reasons for a company. Ask what yours is for.\n\nSend this to someone paying two sets of fees.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Ring-fencing applies to LTC-owned rentals",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Ring-fencing applies to LTC-owned rentals",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies"
+   ],
+   [
+    "Ring-fencing applies to LTC-owned rentals",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/pay-tax-on-your-rental-income"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r44",
+  "slug": "two-valuations",
+  "kind": "short",
+  "art": "80-two-valuations",
+  "audience": "Property",
+  "beats": [
+   "Two valuations. *One* you can claim. Which?",
+   "The one the *bank* needed. *Not* the one for insurance."
+  ],
+  "caption": "A valuation the bank required so you could get the rental mortgage is deductible. A valuation done for insurance is not, even though the insurance premium is.\n\nThe invoices look the same. In March you will not remember which was which.\n\nWrite the reason on it the day it arrives.\n\nSave this for your next refinance.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Valuation required for mortgage deductible; for insurance not, IR264",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Valuation required for mortgage deductible; for insurance not, IR264",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r49",
+  "slug": "how-many-flips",
+  "kind": "pain",
+  "art": "87-no-magic-number-of-sales",
+  "audience": "Property",
+  "beats": [
+   "You have done up *three houses*.",
+   "A mate said three is *fine*.",
+   "There is *no safe number*.",
+   "Inland Revenue looks at the *pattern*. All of it.",
+   "Even the house *you live in*.",
+   "So check it *before* the next one. Then renovate in peace."
+  ],
+  "caption": "People swap numbers at barbecues. Two is fine, three is fine, five is a business. There is no such rule.\n\nWhat matters is your history of buying and selling as a whole. A regular pattern can be taxed, including with your own home, and waiting two years does not settle it.\n\nWrite down why you bought each one. Then get someone to look at the whole list.\n\nSend this to the friend with the skip on the drive.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "No set number; pattern considered; can reach main home",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/history-of-buying-and-selling"
+   ],
+   [
+    "No set number; pattern considered; can reach main home",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/exclusions-to-the-brightline-test"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r84",
+  "slug": "settlement-email",
+  "kind": "short",
+  "art": "117-what-your-client-can-claim-at-drawdown",
+  "audience": "Broker",
+  "beats": [
+   "Brokers: *one email* on settlement day makes you a *hero*.",
+   "Tell them to keep the *loan fee*, *valuation* and *insurance* invoices."
+  ],
+  "caption": "Investor clients lose deductions on settlement day because nobody tells them to keep the paperwork.\n\nFees for arranging the rental mortgage can generally be claimed. So can a valuation the lender required, and repayment insurance the lender required.\n\nSave a short email with that list and send it to every investor who settles. Their accountant will notice who sent it.\n\nSend this to your admin.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Arrangement fees, required valuation, required insurance, IR264",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Arrangement fees, required valuation, required insurance, IR264",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r40",
+  "slug": "loss-locker-13",
+  "kind": "13",
+  "art": "53-bright-line-losses",
+  "audience": "Property",
+  "beats": [
+   "You sold at a *loss*. Inside two years. *Like you're 13.*",
+   "The loss goes in a *locker*.",
+   "You cannot use it on *your wages*.",
+   "Only on a *taxed profit from land*. One day.",
+   "It does not vanish. *But you have to remember it.*",
+   "So write it down. *Keep the papers.*"
+  ],
+  "caption": "Selling inside two years at a loss is a bad day. The loss is not gone, though.\n\nIt can only be used against profit from other taxable land sales. If you have none, it carries forward until you do. It will not cut the tax on your wages.\n\nKeep the workings somewhere you will find them in five years.\n\nSend this to someone who sold at the wrong time.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Bright-line loss ring-fenced to land sale income, carried forward",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ],
+   [
+    "Bright-line loss ring-fenced to land sale income, carried forward",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r50",
+  "slug": "third-home",
+  "kind": "pain",
+  "art": "88-twice-in-two-years",
+  "audience": "Property",
+  "beats": [
+   "You *lived* in every house you sold.",
+   "So none of them are taxed. *Right?*",
+   "The main home rule works *twice* in two years.",
+   "The third one *can be taxed*.",
+   "Count back two years *from the sale*.",
+   "Then move because you *want to*. Not in a panic."
+  ],
+  "caption": "Selling the home you live in is usually outside the bright-line test. There is a limit.\n\nIf you have already used that exclusion twice in the two years before the sale, you cannot use it again. A regular pattern of buying and selling your homes can also rule it out.\n\nIf you move often, count first and sign second.\n\nSend this to someone who moves house for fun.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Main home exclusion not available if used twice in two years",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/exclusions-to-the-brightline-test"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r45",
+  "slug": "advice-first",
+  "kind": "short",
+  "art": "79-the-advice-before-you-bought",
+  "audience": "Property",
+  "beats": [
+   "You paid for advice *before* you bought the rental. Can you claim it?",
+   "*No.* But the yearly accounts? *Yes.* Ask for two invoices."
+  ],
+  "caption": "Paying someone to check whether a rental will stack up is a cost of getting one. It is not deductible. The yearly fee for the rental accounts is.\n\nIn the year you buy, both can turn up on one bill. Ask for them on separate invoices so the part you can claim is easy to see.\n\nAnd get the advice anyway. It is cheaper than the wrong house.\n\nSave this if you are looking.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Fees investigating viability not deductible; annual accounts are, IR264",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r51",
+  "slug": "adding-your-partner",
+  "kind": "pain",
+  "art": "89-adding-a-name-to-the-title",
+  "audience": "Property",
+  "beats": [
+   "You put your partner *on the title*.",
+   "A lovely thing to do.",
+   "It can also *restart a tax clock*.",
+   "On *their* share. Not yours.",
+   "Some couples get *relief*. So ask before the lawyer files it.",
+   "Share the house. *Skip the surprise.*"
+  ],
+  "caption": "Adding someone to the title is a disposal of the share that changes hands, even if no money is paid.\n\nFor the bright-line test, the start date can reset for that share. The share you keep carries on from when you bought. Some transfers between associated people get relief and do not reset, if the conditions are met.\n\nIt is a five minute question before the lawyer lodges it.\n\nSend this to someone who just got engaged.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Start date resets for the transferred share; rollover relief conditions",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/ownership-transfers-and-rollover-relief"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r42",
+  "slug": "one-dollar-over",
+  "kind": "pain",
+  "art": "59-rental-in-a-trust",
+  "audience": "Property",
+  "beats": [
+   "Your trust made *$10,001*.",
+   "One dollar *too many*.",
+   "Now *all of it* is taxed at 39%. Not just the dollar.",
+   "It is a *cliff*. Not a step.",
+   "So look at the number *before 31 March*.",
+   "There may still be *time to choose*."
+  ],
+  "caption": "A trust that keeps $10,000 or less of income for the year pays 33%. One dollar more and the whole lot is taxed at 39%.\n\nIncome paid out to beneficiaries is worked out differently, with special rules for children. What your trust can do depends on the deed.\n\nThe point is timing. Look at it in February and there are choices. Look at it in July and there may be none.\n\nSend this to a fellow trustee.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Trustee rate 33% to $10,000, 39% on all if over",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/trusts-and-estates/income/trustee-tax-rates"
+   ],
+   [
+    "Trustee rate 33% to $10,000, 39% on all if over",
+    "https://www.taxpolicy.ird.govt.nz/publications/2024/2024-sr-39-trustee-tax-rate"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null,
+  "from": "2027-02-08",
+  "until": "2027-03-27"
+ },
+ {
+  "id": "r43",
+  "slug": "what-is-a-trust-13",
+  "kind": "13",
+  "art": "60-into-the-family-trust",
+  "audience": "Property",
+  "beats": [
+   "A family trust, *like you're 13*.",
+   "You put your bike in *Grandma's shed*.",
+   "She has the key. She looks after it *for all the kids*.",
+   "It is *not your bike* any more.",
+   "So moving it in can *count as a transfer*. Check first.",
+   "Done right, *everyone gets a ride*."
+  ],
+  "caption": "A trust means someone holds property for the benefit of other people. Once the rental is in it, it is not yours in the way it was.\n\nMoving a rental into a trust is a change of owner. Since 1 July 2024 there is relief that can carry your original dates and cost across for the bright-line test, if you meet the conditions.\n\nA trust is not a tax trick. Know why you want one first.\n\nSend this to someone whose mate told them to get a trust.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rollover relief to trusts from 1 July 2024, conditions apply",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/ownership-transfers-and-rollover-relief"
+   ],
+   [
+    "Rollover relief to trusts from 1 July 2024, conditions apply",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ],
+   [
+    "Rollover relief to trusts from 1 July 2024, conditions apply",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/questions-we-ve-been-asked/2025/qb-25-15.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r52",
+  "slug": "the-missing-form",
+  "kind": "short",
+  "art": "90-the-ir833",
+  "audience": "Property",
+  "beats": [
+   "You declared the sale. *You still missed a form.*",
+   "A bright-line sale needs an *IR833* too. It is inside your return."
+  ],
+  "caption": "If your sale is caught by the bright-line test, there is an information form that goes with the return: the IR833. You need it even if the profit is already in your accounts.\n\nIn myIR it is an option you select inside the income tax return, so it is easy to scroll past.\n\nHave the sale agreement, the settlement statement and your costs beside you.\n\nSave this if you sold this year.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "IR833 required with a bright-line sale",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/complete_a_bright-line_residential_property_sale_information_form"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r55",
+  "slug": "new-build-writeoff",
+  "kind": "pain",
+  "art": "96-investment-boost-is-not-for-rentals",
+  "audience": "Property",
+  "beats": [
+   "\"New builds get a *20% write-off*.\"",
+   "Did someone put that in your *numbers*?",
+   "Rental houses are *left out*.",
+   "So are *improvements* to them.",
+   "Take it out. *Run the numbers again.*",
+   "Buy it because it *works*. Not because of a rumour."
+  ],
+  "caption": "Investment Boost lets a business claim 20% of a new asset up front. It does not cover residential rental buildings or improvements to them, and building new does not get around that.\n\nIf a spreadsheet or a sales pitch has it in there, take it out and see whether the deal still works.\n\nBetter to find that out now than at your first tax return.\n\nSend this to someone looking at a new townhouse.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Residential rental buildings excluded from Investment Boost",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-expenses/new-assets---investment-boost/what--you-can-claim-with-investment-boost"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r47",
+  "slug": "ltc-13",
+  "kind": "13",
+  "art": "83-the-ltc-deadline",
+  "audience": "Property",
+  "beats": [
+   "A look-through company, *like you're 13*.",
+   "A normal company is a *box*. It pays its own tax.",
+   "This one is a *glass box*.",
+   "Tax looks *straight through it*. To you.",
+   "You still get a company. *You* pay the tax.",
+   "Good for some. *Ask before you buy the box.*"
+  ],
+  "caption": "A look-through company is still a real company. For income tax, though, its profits and losses belong to the owners, in line with their shares.\n\nThat suits some rental owners and not others. It will not free up a rental loss to use against your wages, and it has to have five or fewer counted owners.\n\nIt also has forms with deadlines, so decide early.\n\nSend this to someone who has one and does not know why.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "LTC treatment and five counted owners",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/becoming-a-look-through-company"
+   ],
+   [
+    "LTC treatment and five counted owners",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/eligibility-to-be-a-look-through-company"
+   ],
+   [
+    "LTC treatment and five counted owners",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/becoming-a-look-through-company/choose-to-become-a-look-through-company"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r53",
+  "slug": "the-sleepout",
+  "kind": "short",
+  "art": "94-the-sleepout",
+  "audience": "Property",
+  "beats": [
+   "Someone is paying to live in your *sleepout*. Does it count?",
+   "*Yes.* So do the costs you have *never claimed*."
+  ],
+  "caption": "Rent from a sleepout, cottage or caravan on your property is income. It is usually treated as separate from your home, not like a flatmate in the spare room.\n\nThat means its own costs can come off: its power, its repairs, its share of the insurance.\n\nIf nobody has mentioned this to you before, it is better to sort it out than to wait.\n\nSend this to someone with a cabin out the back.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Sleepout rent is income, treated separately from the main home",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/tax-by-rental-property-type/renting-out-a-cottage-caravan-or-sleep-out"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r85",
+  "slug": "deposit-has-tax-in-it",
+  "kind": "pain",
+  "art": "118-client-selling-inside-two-years",
+  "audience": "Broker",
+  "beats": [
+   "Your client is selling a rental to *buy the next one*.",
+   "The deposit looks *healthy*.",
+   "Some of it may be *tax*.",
+   "Ask when they *bought it*. And when they will *sign to sell*.",
+   "Under two years? *Get the tax worked out first.*",
+   "A deal that *settles*. A client who *stays*."
+  ],
+  "caption": "Sale price less the mortgage is not always what an investor has to spend. If they sell inside two years, the profit is generally taxed as income.\n\nOn an $80,000 gain at 33% that is $26,400 that is not really deposit.\n\nTwo dates tell you whether to worry: when the title went into their name and when they will sign the sale agreement.\n\nBrokers, save this for your next pre-approval.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Bright-line dates; 80,000 x 33% = 26,400",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/start-and-end-dates"
+   ],
+   [
+    "Bright-line dates; 80,000 x 33% = 26,400",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ],
+   [
+    "Bright-line dates; 80,000 x 33% = 26,400",
+    "https://www.ird.govt.nz/property/buying-and-selling/residential-land-withholding-tax/when-rlwt-is-deducted"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r56",
+  "slug": "back-section",
+  "kind": "pain",
+  "art": "98-selling-off-the-back",
+  "audience": "Property",
+  "beats": [
+   "You want to *sell off the back*.",
+   "You have owned it for years. *So it is yours to keep.* Right?",
+   "It depends on the *work you do*.",
+   "Start developing within *ten years* of buying and it can be *taxed*.",
+   "Unless the work is *minor*. Someone has to judge that.",
+   "Ask *before* the surveyor. Keep more of it."
+  ],
+  "caption": "Cutting off the back section can be a great move. It can also be taxed, even if you have owned the place for years.\n\nA big one is timing. If development starts within ten years of buying and is more than minor, the profit can be income. Why you bought, and your history, count as well.\n\nThe cheapest time to ask is before anyone puts a peg in the ground.\n\nSend this to a neighbour with a big lawn.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Subdivision within ten years unless minor",
+    "https://www.ird.govt.nz/property/buying-and-selling/situations/subdividing-and-developing"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r48",
+  "slug": "ltc-deadline",
+  "kind": "short",
+  "art": "83-the-ltc-deadline",
+  "audience": "Property",
+  "beats": [
+   "Want your company to be a *look-through company* next year?",
+   "Most need the form in *before 1 April*. Miss it and you wait *a year*."
+  ],
+  "caption": "An existing company has to choose look-through status before its income year starts. For most that means before 1 April. The form is the IR862.\n\nA brand new company has longer: until its first return is due.\n\nOne warning. Losses the company has already built up are cancelled when it changes. Check that before you sign.\n\nSave this and deal with it in February.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "IR862, before the income year starts; existing losses cancelled",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/becoming-a-look-through-company"
+   ],
+   [
+    "IR862, before the income year starts; existing losses cancelled",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/eligibility-to-be-a-look-through-company"
+   ],
+   [
+    "IR862, before the income year starts; existing losses cancelled",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/look-through-companies/becoming-a-look-through-company/choose-to-become-a-look-through-company"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null,
+  "from": "2027-02-10",
+  "until": "2027-03-27"
+ },
+ {
+  "id": "r54",
+  "slug": "commercial-13",
+  "kind": "13",
+  "art": "95-commercial-is-different",
+  "audience": "Property",
+  "beats": [
+   "Houses and shops, *like you're 13*.",
+   "Same landlord. *Two different games.*",
+   "House: *no GST* on the rent.",
+   "Shop: *usually GST* on the rent.",
+   "Know one game? *You still have to learn the other.*",
+   "Read the rules. *Then* buy the shop."
+  ],
+  "caption": "If you have only owned houses, commercial property will catch you out.\n\nLong-term residential rent has no GST. Commercial rent generally does. Commercial fit-out can be depreciated separately, and residential fit-out generally cannot.\n\nTurning a shop into flats can also trigger a GST adjustment. Price that in before you sign, not after.\n\nSend this to the investor who is bored of houses.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "GST on commercial rent; fit-out depreciation; change of use",
+    "https://www.ird.govt.nz/property/commercial-property/gst-and-commercial-accommodation"
+   ],
+   [
+    "GST on commercial rent; fit-out depreciation; change of use",
+    "https://www.ird.govt.nz/property/commercial-property/depreciation-and-fit-outs"
+   ],
+   [
+    "GST on commercial rent; fit-out depreciation; change of use",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-expenses/depreciation"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r57",
+  "slug": "subdivided-clock",
+  "kind": "short",
+  "art": "67-subdividing-and-the-bright-line-clock",
+  "audience": "Property",
+  "beats": [
+   "You split the section. *Do the two years start again?*",
+   "Usually *not*. The new piece keeps the *old date*."
+  ],
+  "caption": "For the bright-line test, a new section generally keeps the start date of the land it came from. Own the property for years and the section is usually past two years already.\n\nThat is only one test. Separate rules can tax a subdivision or development, whatever the bright-line clock says.\n\nGet both answers before you spend money on the surveyor.\n\nSave this if you have a big back yard.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Subdivided land keeps original start date; other rules apply",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/start-and-end-dates"
+   ],
+   [
+    "Subdivided land keeps original start date; other rules apply",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ],
+   [
+    "Subdivided land keeps original start date; other rules apply",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir300---ir399/ir361/ir361.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r64",
+  "slug": "airbnb-gst-trap",
+  "kind": "pain",
+  "art": "29-gst-registered-short-stay-sale",
+  "audience": "Property",
+  "beats": [
+   "You registered for GST to *claim it back* on the Airbnb.",
+   "A *nice refund*.",
+   "Now you want to *sell*.",
+   "GST may be owed on the *whole house*.",
+   "Even *stopping* can trigger it.",
+   "Plan the way *out*. Before you go *in*."
+  ],
+  "caption": "Registering for GST on short-stay letting can bring a refund when you buy and fit out. It can also bring the property into the GST net.\n\nSell it and GST can apply to the sale price. Switch to a long-term tenant and it can apply to the market value, with no sale at all.\n\nIf you are already registered, work out what leaving would cost while it is still a choice.\n\nSend this to a host thinking about long-term tenants.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "GST on sale or change of use for registered short-stay owner",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/gst-and-renting-out-residential-property/gst-and-selling-or-changing-the-use-of-a-rental-property"
+   ],
+   [
+    "GST on sale or change of use for registered short-stay owner",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ad277/goods-and-services-gst-on-listed-services.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r58",
+  "slug": "insurer-paid-13",
+  "kind": "13",
+  "art": "66-when-the-insurer-pays",
+  "audience": "Property",
+  "beats": [
+   "Insurance and tax, *like you're 13*.",
+   "You break a window. *Mum pays.*",
+   "Can you say *you* paid? No.",
+   "Same with your rental. Insurer paid it? *You cannot claim it.*",
+   "But the *excess* came out of your pocket.",
+   "That part *is* yours. *Claim it.*"
+  ],
+  "caption": "When the insurer pays for a repair, the payout and the repair cancel out. Neither goes in the return. Claiming the repair as well is a mistake that is easy to make, because you have the invoice in your hand.\n\nWhat you paid yourself, usually the excess, is deductible.\n\nIf the thing was destroyed and replaced, the rules are different. Ask.\n\nSave this for storm season.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Insured repair: payout and repair excluded; excess deductible, IR264",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r59",
+  "slug": "drive-to-rental",
+  "kind": "short",
+  "art": "65-the-drive-to-your-rental",
+  "audience": "Property",
+  "beats": [
+   "You drove to the rental *all year*. And claimed *nothing*.",
+   "Date. Distance. Reason. *That is all you need.*"
+  ],
+  "caption": "Trips to inspect the rental or do repairs count. You can use Inland Revenue's kilometre rates instead of adding up petrol and servicing.\n\nWhat you need is a record: the date, how far, and why. A note in your phone is fine.\n\nAn inspection every few weeks across town adds up to real money over a year.\n\nSave this and start with your next trip.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Travel to inspect or repair deductible; kilometre rates; records",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ],
+   [
+    "Travel to inspect or repair deductible; kilometre rates; records",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Travel to inspect or repair deductible; kilometre rates; records",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-expenses/claiming-vehicle-expenses"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r66",
+  "slug": "flat-in-brisbane",
+  "kind": "pain",
+  "art": "63-the-rental-overseas",
+  "audience": "Property",
+  "beats": [
+   "You own a flat in *Brisbane*.",
+   "You pay tax *over there*. So that is it sorted.",
+   "*It is not.*",
+   "Live here? *That rent is taxed here too.*",
+   "Tax paid there can usually come off. *Up to a limit.*",
+   "Tell your accountant. *Before someone else does.*"
+  ],
+  "caption": "If you are a New Zealand tax resident, rent from a property overseas generally goes on your New Zealand return, worked out under New Zealand rules and in New Zealand dollars.\n\nTax you paid over there may be credited here, up to the New Zealand tax on that income.\n\nIf it has been left off, it is much better to come forward than to be asked.\n\nSend this to someone with a place across the ditch.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Overseas rent taxable to NZ tax residents; foreign tax credit limit",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/tax-by-rental-property-type/renting-out-an-overseas-property"
+   ],
+   [
+    "Overseas rent taxable to NZ tax residents; foreign tax credit limit",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/interpretation-statements/is-20-06.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r62",
+  "slug": "flatmate-13",
+  "kind": "13",
+  "art": "43-flatmates-in-your-own-home",
+  "audience": "Property",
+  "beats": [
+   "Got a *flatmate*? Tax, *like you're 13*.",
+   "They pay you. *That is income.*",
+   "But they use some of the *house*.",
+   "Their room: *count all of it*.",
+   "The kitchen and lounge: *count half*.",
+   "That share of the bills *comes off*. It might be most of it."
+  ],
+  "caption": "If you own the home, what a flatmate pays you is income. The good part is that a share of the house costs comes off it.\n\nTheir room in full, half of the areas you share, measured by floor area, and only for the days they were there.\n\nGet a tape measure out once and you can use it every year.\n\nIf you are all renting together and splitting the bill, this is not you.\n\nSend this to someone with a flatmate and a mortgage.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Flatmate room in full, half shared areas, by days",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/tax-by-rental-property-type/renting-out-a-room-in-my-main-home"
+   ],
+   [
+    "Flatmate room in full, half shared areas, by days",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rules-for-working-out-rental-income-and-expenses/actual-cost-method/working-out-expenses-when-you-live-in-the-property"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r61",
+  "slug": "the-boarder",
+  "kind": "short",
+  "art": "45-boarders-standard-cost",
+  "audience": "Property",
+  "beats": [
+   "You took in a *boarder*. Now you are scared of the *tax*.",
+   "*$245 a week* or less each? There may be *nothing to declare*."
+  ],
+  "caption": "Inland Revenue lets you use a set weekly cost for boarders and homestay students. Charge no more than that and there is no tax to pay on it and no receipts to keep.\n\nFor the current figures it starts at $245 a week for each boarder, for up to four at a time. Charge more and there is a worksheet.\n\nBoarders get meals or services. A flatmate is a different set of rules.\n\nSend this to someone with a student in the spare room.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Standard-cost $245 a week, up to four boarders",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rules-for-working-out-rental-income-and-expenses/standard-cost-method-for-boarders-and-home-stay-students"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r86",
+  "slug": "drawings-13",
+  "kind": "13",
+  "art": "114-taxed-on-profit-not-drawings",
+  "audience": "Broker",
+  "beats": [
+   "Self-employed? *Like you're 13.*",
+   "You earn *$110* mowing lawns.",
+   "You put *$60* in your pocket. Leave *$50* in the tin.",
+   "Tax is on the *$110*.",
+   "Not on what you *took out*.",
+   "So take the *tax* out first. *Then* pay yourself."
+  ],
+  "caption": "\"I only paid myself $60,000\" is not how it works when you are self-employed. You are taxed on the profit, whether you spent it or left it in the account.\n\nMoving money from the business account to your own is not a wage and not a cost.\n\nTake the tax out as each commission lands and what is left is really yours.\n\nSend this to a broker in their first year.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Self-employed taxed on net profit, not drawings",
+    "https://www.ird.govt.nz/roles/self-employed"
+   ],
+   [
+    "Self-employed taxed on net profit, not drawings",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir300---ir399/ir320/ir320.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r69",
+  "slug": "working-for-families",
+  "kind": "pain",
+  "art": "71-working-for-families-and-the-rental",
+  "audience": "Property",
+  "beats": [
+   "The rental finally *made money*.",
+   "Then *Working for Families* asked for some back.",
+   "Your payments run on a *guess*.",
+   "The rental *was not in it*.",
+   "Update your income in myIR *now*.",
+   "Keep what is yours. *Owe nothing in winter.*"
+  ],
+  "caption": "Working for Families is paid on an estimate of your family's income. Rental profit counts. If it was not in the estimate, you can be paid too much and asked for it back after 31 March.\n\nA rental loss does not help. It is left out.\n\nUpdating the estimate takes a few minutes, and it is far easier than repaying a lump sum later.\n\nSend this to a parent with a rental.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rental profit counted in family income; losses excluded",
+    "https://www.ird.govt.nz/working-for-families/all-about-working-for-families/working-out-your-family-income"
+   ],
+   [
+    "Rental profit counted in family income; losses excluded",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/adjust-your-income/types-of-income/losses"
+   ],
+   [
+    "Rental profit counted in family income; losses excluded",
+    "https://www.ird.govt.nz/working-for-families/changes"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r65",
+  "slug": "airbnb-gst-13",
+  "kind": "13",
+  "art": "25-gst-on-short-stay-marketplaces",
+  "audience": "Property",
+  "beats": [
+   "Airbnb and GST, *like you're 13*.",
+   "You are not GST registered. *Your guest still pays 15%.*",
+   "Airbnb takes it. *Not you.*",
+   "The tax office keeps *6.5%* of it...",
+   "...and *8.5%* comes back to *you*.",
+   "So check your payout. *That bit is yours.*"
+  ],
+  "caption": "Since 1 April 2024 the booking platform collects 15% GST on short stays, whether or not you are registered.\n\nIf you are not registered, part of it comes back to you: 8.5%, called a flat-rate credit. It makes up for the GST you pay on costs and cannot claim.\n\nIf you are registered, tell the platform. The credit is not for you.\n\nSend this to a host who has never read the payout report.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Marketplace GST 15%; 8.5% flat-rate credit to unregistered hosts",
+    "https://www.ird.govt.nz/sharing-economy/sellers-of-listed-services/gst-for-listed-services"
+   ],
+   [
+    "Marketplace GST 15%; 8.5% flat-rate credit to unregistered hosts",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ad277/goods-and-services-gst-on-listed-services.pdf"
+   ],
+   [
+    "Marketplace GST 15%; 8.5% flat-rate credit to unregistered hosts",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/gst-and-renting-out-residential-property/gst-and-your-short-stay-rental-income"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r87",
+  "slug": "referral-fees",
+  "kind": "short",
+  "art": "102-a-referral-is-not-arranging",
+  "audience": "Broker",
+  "beats": [
+   "Mortgage brokers: lender commission is *GST exempt*. Referral fees?",
+   "*Usually not.* Passing on a name is *not arranging a loan*."
+  ],
+  "caption": "Inland Revenue's November 2026 statement says arranging a loan for a lender is exempt from GST. Introducing a client and stepping back is different, and is generally taxable.\n\nList every fee you get that is not lender commission: solar, conveyancing, moving companies, insurance referrals. Those are the ones to ask about.\n\nTalk to your accountant before you change anything.\n\nSend this to another broker.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "IS 26/14: arranging exempt, introducing taxable",
+    "https://www.taxtechnical.ird.govt.nz/-/media/project/ir/tt/pdfs/interpretation-statements/2026/is-26-14.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r71",
+  "slug": "when-you-separate",
+  "kind": "pain",
+  "art": "49-relationship-property-transfers",
+  "audience": "Property",
+  "beats": [
+   "Separating is *hard enough*.",
+   "Now the house is going into *one name*.",
+   "That move is *generally not taxed*.",
+   "But the *old date* comes with it.",
+   "Sell soon after and the two-year test *can still apply*.",
+   "Know the dates. *One less thing to carry.*"
+  ],
+  "caption": "When a property moves from one partner to the other under a relationship property agreement, that transfer generally does not trigger bright-line tax.\n\nWhat comes with it is the original date. If you then sell, the test looks back to when it was first bought. The main home exclusion may still help.\n\nAsk the lawyer and the accountant to talk to each other. It saves you being the go-between.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Relationship property rollover; original date carries over",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/ownership-transfers-and-rollover-relief/transfers-of-relationship-property"
+   ],
+   [
+    "Relationship property rollover; original date carries over",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ],
+   [
+    "Relationship property rollover; original date carries over",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r68",
+  "slug": "student-loan-13",
+  "kind": "13",
+  "art": "70-student-loan-and-rental-profit",
+  "audience": "Property",
+  "beats": [
+   "Rental and a *student loan*? *Like you're 13.*",
+   "Your wages pay the loan back *a bit at a time*.",
+   "Your rent *does not*. Nobody takes it out.",
+   "So the loan sends a bill *later*.",
+   "Often *12 cents* of each dollar of profit.",
+   "Put it in a jar *now*. No surprise."
+  ],
+  "caption": "Rental profit can count towards your student loan repayments, on top of the tax. For most people over the repayment threshold that is 12% of the profit.\n\nIt is not taken out as you go, so it arrives as a bill after the year ends. A rental loss does not work the other way: it is ignored.\n\nIf you put a third aside for tax, put 12% on top.\n\nSend this to a young landlord.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "12% on non-salary income once over thresholds; losses ignored",
+    "https://www.ird.govt.nz/student-loans/living-in-new-zealand-with-a-student-loan/repaying-my-student-loan-when-i-am-self-employed-or-earn-other-income"
+   ],
+   [
+    "12% on non-salary income once over thresholds; losses ignored",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/adjust-your-income/types-of-income/losses"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r67",
+  "slug": "moved-to-sydney",
+  "kind": "short",
+  "art": "68-moved-overseas-kept-the-rental",
+  "audience": "Property",
+  "beats": [
+   "Moved to *Sydney*. Kept the *Auckland rental*. Still file here?",
+   "*Yes.* Rent from a New Zealand property is taxed *in New Zealand*."
+  ],
+  "caption": "You can leave the country. The rental's tax stays.\n\nRent from New Zealand property is taxed here wherever you live. If you were a non-resident for the whole year, it is usually an IR3NR. If you left part way through, it is usually still an IR3 for that year.\n\nThe country you live in now may want to know about it too.\n\nSend this to a mate who has moved.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "NZ rent taxable in NZ; IR3NR for full-year non-residents",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/who-pays-tax-on-rental-income"
+   ],
+   [
+    "NZ rent taxable in NZ; IR3NR for full-year non-residents",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/tax-by-rental-property-type/non-residents-renting-out-new-zealand-residential-property"
+   ],
+   [
+    "NZ rent taxable in NZ; IR3NR for full-year non-residents",
+    "https://www.ird.govt.nz/roles/non-residents/income-tax-return-for-non-resident-individual-taxpayers-ir3nr"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r75",
+  "slug": "bank-deposit-rent",
+  "kind": "pain",
+  "art": "31-gross-rent-not-net",
+  "audience": "Property",
+  "beats": [
+   "Your return says *$31,150* of rent.",
+   "Your tenant paid *$36,400*.",
+   "The property manager took fees and repairs out *first*.",
+   "So costs got *hidden*. Some can be claimed. Some cannot.",
+   "Start from what the *tenant* paid. Then list every cost.",
+   "Now you can see *where your money goes*."
+  ],
+  "caption": "The money that lands in your account from a property manager is not your rent. It is what was left after fees and repairs.\n\nThe return asks for total rent, then the costs on their own lines. If you only use the deposit, a repair can go missing, or something that is not deductible can slip through.\n\nAsk for the annual statement. It has everything.\n\nThe figures here are an example.\n\nSave this for tax time.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Return total rents before fees; example arithmetic",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rules-for-working-out-rental-income-and-expenses/actual-cost-method"
+   ],
+   [
+    "Return total rents before fees; example arithmetic",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r60",
+  "slug": "rent-paid-ahead",
+  "kind": "short",
+  "art": "46-the-tenants-bond",
+  "audience": "Property",
+  "beats": [
+   "The tenant paid *next month's rent* in March. *Which year is it?*",
+   "*This one.* Rent counts when you *get it*."
+  ],
+  "caption": "Rent paid in advance is income in the year you receive it, not the year it covers. If a tenant pays April's rent in March, it goes in this year's return.\n\nBond is different. While it sits with Tenancy Services it is not your income. If some is released to you for unpaid rent, that part is.\n\nCheck the last week of March before you file.\n\nSave this for the end of the tax year.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rent in advance taxable when received; bond for arrears is income",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Rent in advance taxable when received; bond for arrears is income",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rules-for-working-out-rental-income-and-expenses/actual-cost-method"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r72",
+  "slug": "body-corp-13",
+  "kind": "13",
+  "art": "39-body-corporate-levies",
+  "audience": "Property",
+  "beats": [
+   "Body corporate fees, *like you're 13*.",
+   "Everyone in the building puts money *in one pot*.",
+   "Some of it *fixes and insures* things. *You can claim that.*",
+   "Some of it buys something *new and better*. *Usually not.*",
+   "The bill *will not tell you* which.",
+   "So ask them. *One email.*"
+  ],
+  "caption": "A normal body corporate levy, for maintenance, administration and insurance, is generally deductible. A levy raised for capital improvements is not, even though it comes on the same letterhead.\n\nThe notice rarely says which is which. The budget and the minutes do.\n\nEmail the body corporate and ask what each levy was for. Keep the reply.\n\nSend this to someone who owns an apartment.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Operating levies deductible; capital levies not",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r70",
+  "slug": "inherited-the-house",
+  "kind": "short",
+  "art": "35-inherited-property-bright-line",
+  "audience": "Property",
+  "beats": [
+   "You inherited a house. *Does the two-year test apply?*",
+   "Generally *no*. Not when you get it. Not when you sell."
+  ],
+  "caption": "There is enough to deal with when someone dies. This one is usually simple.\n\nThe bright-line test generally does not apply to inherited property, whether you keep it or sell it soon after.\n\nTwo things to check. If you bought out a brother or sister, that share was bought and not inherited. And if the person had bought it to resell, other rules can still matter.\n\nSave this for someone who may need it.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Inherited property outside bright-line; bought-out share is not",
+    "https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/ownership-transfers-and-rollover-relief/transfers-of-deceased-estate-and-inherited-property"
+   ],
+   [
+    "Inherited property outside bright-line; bought-out share is not",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1200---ir1299/ir1229/bright-line-property-tax.pdf"
+   ],
+   [
+    "Inherited property outside bright-line; bought-out share is not",
+    "https://www.ird.govt.nz/property/buying-and-selling/situations/inheriting-property"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r63",
+  "slug": "airbnb-room",
+  "kind": "short",
+  "art": "23-short-stay-standard-cost",
+  "audience": "Property",
+  "beats": [
+   "Rent out a *spare room* on Airbnb? *Read this first.*",
+   "In your own home, the first *$65 a night* may be tax free. Up to *100 nights*."
+  ],
+  "caption": "If you own your home and rent out a room for short stays, there is a set nightly cost you can use instead of keeping receipts. It was $65 a night for the 2025-26 year.\n\nCharge that or less, for 100 nights or fewer, and there is no tax on it. Charge more and only the extra is taxed.\n\nIt is for your own home, not a separate rental.\n\nSend this to someone with a spare room and a big mortgage.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Short-stay standard cost $65 owned home 2025-26, 100 nights",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rules-for-working-out-rental-income-and-expenses/short-stay-standard-cost-for-renting-out-your-home-or-its-rooms"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r78",
+  "slug": "money-in-the-skip",
+  "kind": "pain",
+  "art": "51-writing-off-what-you-throw-out",
+  "audience": "Property",
+  "beats": [
+   "You ripped out the old *carpet*.",
+   "And threw a *deduction* in the skip.",
+   "If it still had value *on the books*, that can come off.",
+   "So can the cost of *taking it away*.",
+   "Tell your accountant what you *threw out*. Not just what you bought.",
+   "Nobody else *will ask*."
+  ],
+  "caption": "When something in the rental wears out and gets dumped, whatever value it has left on the depreciation schedule can usually come off that year. The cost of removing it can count too.\n\nIt has to have been on the schedule in the first place, and it does not work for the building itself.\n\nEveryone remembers to send the invoice for the new carpet. Send a note about the old one.\n\nSave this for the next renovation.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Loss on disposal of chattels; removal cost; not buildings",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Loss on disposal of chattels; removal cost; not buildings",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir260/ir260.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r74",
+  "slug": "loan-purpose-13",
+  "kind": "13",
+  "art": "32-interest-follows-purpose",
+  "audience": "Property",
+  "beats": [
+   "Can you claim the interest? *Like you're 13.*",
+   "You borrow $10 *to buy lemons*. You sell lemonade. *The interest counts.*",
+   "You borrow $10 *for a movie*. *It does not.*",
+   "It does not matter *who lent it*.",
+   "Or that your *lemonade stand* backed the loan.",
+   "Only what you *spent it on*."
+  ],
+  "caption": "A top-up on the rental mortgage to buy a car is a car loan. It does not matter that the rental secures it.\n\nInterest follows what the money was used for. Used to buy or run the rental, it generally counts. Used for a holiday, it does not.\n\nIf you want both, keep them in separate loan accounts so nobody has to untangle it later.\n\nSend this to someone about to top up.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Interest follows use of funds, not security, IR264",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Interest follows use of funds, not security, IR264",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r73",
+  "slug": "six-heaters",
+  "kind": "short",
+  "art": "38-low-value-assets-and-the-invoice",
+  "audience": "Property",
+  "beats": [
+   "Each heater was *under $1,000*. So claim all six now?",
+   "*Not on one invoice.* Bought together, they are *counted together*."
+  ],
+  "caption": "Something for the rental that costs $1,000 or less can usually be claimed in full in the year you buy it. There is a catch.\n\nBuy several of the same kind of thing from the same supplier at the same time and they are looked at as one purchase. Six $900 heaters is $5,400, and that gets depreciated.\n\nYou still get the deduction. It just takes longer.\n\nSave this before you fit out a rental.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "$1,000 low-value asset rule; same supplier, time and rate",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "$1,000 low-value asset rule; same supplier, time and rate",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir260/ir260.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r80",
+  "slug": "used-to-live-there",
+  "kind": "pain",
+  "art": "43-flatmates-in-your-own-home",
+  "audience": "Property",
+  "beats": [
+   "\"I *used to live there*. So it is not taxed.\"",
+   "Careful.",
+   "It matters *how much of the time* it was your home.",
+   "Lived in it six months, rented it for a year? *It may not be covered.*",
+   "Work it out *before* you list.",
+   "Then sell with *no nasty letter*."
+  ],
+  "caption": "Living in a house first does not make it your main home for tax forever.\n\nThe bright-line main home exclusion looks at how the property was used over the time you owned it. Move out, rent it for longer than you lived there, sell inside two years, and you may not be covered.\n\nPast two years the bright-line test is usually behind you, though other rules can still apply.\n\nSend this to someone who kept their old place.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Main home exclusion, predominant use over the bright-line period",
+    "https://www.ird.govt.nz/property/buying-and-selling/bright-line"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r79",
+  "slug": "rental-return-13",
+  "kind": "13",
+  "art": "69-the-seventh-of-july",
+  "audience": "Property",
+  "beats": [
+   "A rental tax return, *like you're 13*.",
+   "Write down *all the rent*.",
+   "Take away the costs *of having a tenant*.",
+   "What is left is the *profit*.",
+   "You pay tax on *that*. Not on the rent.",
+   "That is it. *The rest is just keeping receipts.*"
+  ],
+  "caption": "Underneath the forms, a rental return is one sum. Rent, less the costs of renting it out, equals profit. The profit gets taxed.\n\nWhat trips people up is what counts as a cost. Interest, rates, insurance, repairs and property management generally do. Paying off the loan and improving the house generally do not.\n\nIf your folder is tidy, the hard part is done.\n\nSend this to someone doing their first one.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Rental schedule; deductible and non-deductible categories",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3"
+   ],
+   [
+    "Rental schedule; deductible and non-deductible categories",
+    "https://www.ird.govt.nz/topics/intermediaries/extension-of-time-arrangements"
+   ],
+   [
+    "Rental schedule; deductible and non-deductible categories",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/pay-tax-on-your-rental-income"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r76",
+  "slug": "lawyers-bill",
+  "kind": "short",
+  "art": "28-legal-fees-on-purchase",
+  "audience": "Property",
+  "beats": [
+   "The lawyer's bill for *buying* the rental. *Can you claim it?*",
+   "*Yes*, if all your legal fees for the year are *$10,000 or less*."
+  ],
+  "caption": "Most of the costs of buying a rental cannot be claimed. The legal bill is an exception.\n\nIf your total legal fees for the year are $10,000 or less, you can generally deduct them. The total includes every legal bill in the year, not only this one. Go over and the special rule is gone.\n\nIt is one of the easiest things to miss in the year you buy.\n\nSend this to someone who just settled.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Legal fees deductible if total $10,000 or less",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir264/ir264.pdf"
+   ],
+   [
+    "Legal fees deductible if total $10,000 or less",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r82",
+  "slug": "depreciation-comes-back",
+  "kind": "pain",
+  "art": "13-depreciation-recovery",
+  "audience": "Property",
+  "beats": [
+   "You sold the rental. *Lovely.*",
+   "Now some of your old *deductions want to come back*.",
+   "The oven and carpet sold for more than their *value on the books*?",
+   "The difference can be *taxed as income*.",
+   "Ask for the number *before* you sell.",
+   "Then it is a line in the budget. *Not a shock.*"
+  ],
+  "caption": "Each year you claim depreciation, the value on the books drops. If you sell for more than that value, some of what you claimed can come back as income in the year of the sale.\n\nThat is not a reason to skip depreciation. It is a reason to know the figure before you spend the money from the sale.\n\nAsk your accountant for it when you call the agent.\n\nSend this to someone about to list.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Depreciation recovery income when chattels sell above book value",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-expenses/depreciation/managing-depreciation"
+   ],
+   [
+    "Depreciation recovery income when chattels sell above book value",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir200---ir299/ir260/ir260.pdf"
+   ],
+   [
+    "Depreciation recovery income when chattels sell above book value",
+    "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir300---ir399/ir361/ir361.pdf"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r81",
+  "slug": "two-rentals-13",
+  "kind": "13",
+  "art": "62-portfolio-or-property-by-property",
+  "audience": "Property",
+  "beats": [
+   "Two rentals. One wins. One loses. *Like you're 13.*",
+   "Two piggy banks. *You can count them together.*",
+   "A bad year in one *helps* the other.",
+   "Or you can keep them *apart*. Some people do.",
+   "It is a *choice*. Did you make it?",
+   "Look at your last return. *It will tell you.*"
+  ],
+  "caption": "If you own more than one rental, you can usually pool them, so one property's extra costs come off another's profit. That is the portfolio basis, and it is where you start unless you choose otherwise.\n\nThe other option is property by property. It can suit someone planning a taxable sale, but it stops one rental helping another.\n\nMost people do not know which one they are on.\n\nSend this to someone with two or more.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "Portfolio basis default; individual property basis elective",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-property-deductions"
+   ],
+   [
+    "Portfolio basis default; individual property basis elective",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-property-deductions/choosing-a-basis-to-work-out-residential-rental-property-deductions/residential-property-deductions-on-a-portfolio-basis"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r77",
+  "slug": "still-on-eighty",
+  "kind": "short",
+  "art": "58-mortgage-break-fees",
+  "audience": "Property",
+  "beats": [
+   "Is your rental return still claiming *80%* of the interest?",
+   "It went back to *100%* on 1 April 2025. *Check last year's.*"
+  ],
+  "caption": "For a few years you could only claim part of the interest on a rental loan. From 1 April 2025 it is back to 100%, for all residential rentals.\n\nOld templates and old habits still use the old percentage. Look at your last return and see what was claimed.\n\nThe loan still has to be for the rental, and the part that pays the loan down never counts.\n\nSend this to someone who does their own.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#nzproperty #aucklandproperty #nzlandlord #rentalproperty #nztax",
+  "verify": [
+   [
+    "100% interest deductibility from 1 April 2025",
+    "https://www.ird.govt.nz/property/renting-out-residential-property/residential-property-interest-rules"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ },
+ {
+  "id": "r88",
+  "slug": "company-28",
+  "kind": "pain",
+  "art": "110-28-is-not-the-end-of-it",
+  "audience": "Broker",
+  "beats": [
+   "You set up a company for the *28% rate*.",
+   "Then you had to *live*.",
+   "Take the money out and *it becomes your income*.",
+   "You may pay *the difference*. Up to 39%.",
+   "So start with what you *spend*. Not the tax rate.",
+   "The right set-up should make life *easier*."
+  ],
+  "caption": "A company pays 28%. That is lower than 33% or 39%, so it sounds like a saving.\n\nThe profit belongs to the company, though. To spend it, you take it out as salary or a dividend, and then your own rate applies, with credit for the tax the company paid.\n\nIf you leave money in to grow, it can help. If you spend it all, it may just be more paperwork.\n\nSend this to a broker whose mate told them to get a company.\n\nGeneral information about New Zealand tax rules, not advice for your situation.\n\n#mortgagebrokernz #mortgageadvisernz #selfemployednz #nztax #nzproperty",
+  "verify": [
+   [
+    "Company 28%; individual 33%/39%; imputation credits",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/tax-rates-for-businesses"
+   ],
+   [
+    "Company 28%; individual 33%/39%; imputation credits",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/imputation-for-companies"
+   ],
+   [
+    "Company 28%; individual 33%/39%; imputation credits",
+    "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals"
+   ]
+  ],
+  "photo": null,
+  "posted_at": null,
+  "media_id": null
+ }
+]

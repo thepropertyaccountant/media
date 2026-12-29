@@ -36,8 +36,8 @@ been paid down, often do not know a bill is sitting in myIR.
   "the tax bill" or "end-of-year tax".
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The tax on last<br>year's rent is<br>due 7 February.`
-   sub: `For the year that ended 31 March 2026. Later, if a tax agent has you on an extension.`
+1. **dark, hook** — h-md: `The rent was spent<br>months ago. The tax<br>on it is due 7 February.`
+   sub: `Check the figure in myIR today, while there is still time to plan.`
 2. **light** — kicker `Why so late`. h-md: `Rent has no PAYE.<br>The tax is settled<br>after the return.` tag: `end-of-year tax`
 3. **dark, rows** — kicker `The year to 31 March 2026`
    `Return due` / `7 July 2026` · `Tax due` / `7 Feb 2027` · `Tax due, with an agent` / `7 Apr 2027`
@@ -49,7 +49,7 @@ been paid down, often do not know a bill is sitting in myIR.
 7. **deep, sign-off** — CTA: `Rental profit last year? The bill is due 7 February.`
 
 ## Caption
-Hook: `If your rental made a profit in the year to 31 March 2026, the tax on it is due on 7 February.`
+Hook: `The rent was spent months ago. The tax on it is due 7 February. Check the figure in myIR today, while there is still time to plan.`
 
 Then: nothing is deducted from rent as it comes in, so the tax is settled after
 the return is filed. For most people that bill falls due on 7 February the
@@ -62,3 +62,6 @@ through the year. The amount has been sitting in myIR since the return was
 filed. This week is a good time to read it.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Walk into February with it already covered. Send this to a landlord who has gone quiet.`
+Hashtags: five at most.

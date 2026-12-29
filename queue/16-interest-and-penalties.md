@@ -33,8 +33,8 @@ Every rate in this post moves. Verify all of them on the day.
   If slide 6 names them, confirm them on IRD's provisional tax due dates page.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Underpay, and<br>Inland Revenue<br>charges you four<br>times what it<br>pays you.`
-   sub: `Both numbers are published. Most people have seen neither.`
+1. **dark, hook** — h-md: `Paying tax late<br>costs you far<br>more than paying<br>early earns you.`
+   sub: `Both numbers are published. Once you know them, the fix is simple.`
 2. **light, rows** — kicker `Use of money interest`
    `They charge you` / red `8.97%` · `They pay you` / `2.25%`
    sub: `Daily, and it does not compound.`
@@ -49,7 +49,7 @@ Every rate in this post moves. Verify all of them on the day.
 8. **deep, sign-off** — CTA: `Provisional tax looking short? Knowing the cost beforehand beats finding out.`
 
 ## Caption
-Hook: `Inland Revenue charges you about four times the interest rate it pays you. Worth knowing which side of that you are on.`
+Hook: `Paying tax late costs you far more than paying early earns you. Both numbers are published. Once you know them, the fix is simple.`
 
 Then: two separate things happen when you pay late. Use of money interest runs
 daily on what you owe, at a rate set in legislation and updated as market rates
@@ -64,3 +64,6 @@ from the due date regardless. Quote only the rates verified at build time, and
 say the date they took effect.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Stop paying for time you did not need to buy. Save this for the next due date.`
+Hashtags: five at most.

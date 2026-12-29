@@ -27,8 +27,8 @@ without one.
 - Slide 7 is practical advice, not a stated rule.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Ninety days of<br>logbook buys<br>three years of<br>claims.`
-   sub: `Without one, the claim is capped at a quarter.`
+1. **dark, hook** — h-md: `You drive for work all<br>week and can only<br>claim a quarter of it.`
+   sub: `Ninety days of logbook can cover the next three years.`
 2. **light** — kicker `The test period`. h-md: `At least 90<br>consecutive days.` tag: `one stretch, not samples`
 3. **dark, rows** — kicker `What goes in it`
    `Start date, odometer` / `day 1` · `Each business trip` / `date, km, why` · `End date, odometer` / `day 90`
@@ -41,7 +41,7 @@ without one.
 8. **deep, sign-off** — CTA: `No logbook? Ninety days now covers the next three years.`
 
 ## Caption
-Hook: `Ninety days of logbook supports three years of vehicle claims. Not keeping one caps the claim at a quarter.`
+Hook: `You drive for work all week and can only claim a quarter of it. Ninety days of logbook can cover the next three years.`
 
 Then: the logbook is a test period, not a lifetime habit. Keep it for at least
 90 consecutive days: the odometer at the start, then the date, distance and
@@ -54,3 +54,6 @@ and open homes all week, the real figure is usually far higher than a quarter.
 Ninety days of notes is what it costs to claim it.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Three months of notes, three years of proper claims. Save this and start on Monday.`
+Hashtags: five at most.

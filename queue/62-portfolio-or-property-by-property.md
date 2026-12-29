@@ -33,8 +33,8 @@ without knowing there was one.
 - Slide 5 is an illustration. Label it and check the arithmetic: 7,000 − 5,000 = 2,000.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Two rentals. One<br>makes a loss. Can<br>it offset the<br>other?`
-   sub: `Usually yes. It depends on a choice you may not know you made.`
+1. **dark, hook** — h-md: `One rental makes<br>money, one loses it.<br>You could be taxed<br>as if neither knew.`
+   sub: `Usually one can offset the other. It depends on a choice you may have made.`
 2. **light** — kicker `The default`. h-lg: `Portfolio basis.` tag: `rentals pooled`
    sub: `One property's excess deductions can be used against another's income.`
 3. **dark** — kicker `The alternative`. h-md: `Individual property<br>basis.`
@@ -47,7 +47,7 @@ without knowing there was one.
 7. **deep, sign-off** — CTA: `More than one rental? Check which basis your return has been using.`
 
 ## Caption
-Hook: `If you own two rentals and one runs at a loss, whether that loss reduces the tax on the other depends on a choice most owners never knowingly made.`
+Hook: `One rental makes money, one loses it. You could be taxed as if neither knew. Usually one can offset the other. It depends on a choice you may have made.`
 
 Then: ring-fencing keeps rental losses away from your salary. Inside the fence
 there are two ways to do the sums. On the portfolio basis, which is the
@@ -60,3 +60,6 @@ already settled, and the useful thing is to know which way. It matters most
 when you are buying another property or thinking about selling one.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Let the bad year help the good one. Save this if you own two or more.`
+Hashtags: five at most.

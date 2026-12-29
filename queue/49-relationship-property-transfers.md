@@ -29,8 +29,8 @@ because the original purchase date comes across with the title.
   verdict is right for the dates: February 2025 to September 2026 is 19 months.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Separating? The<br>property transfer<br>is not a<br>bright-line sale.`
-   sub: `But the clock that was running keeps running.`
+1. **dark, hook** — h-md: `Separating is hard<br>enough without<br>a surprise tax<br>bill on the house.`
+   sub: `Moving it between you is generally not a taxable sale. Selling later might be.`
 2. **light** — kicker `The transfer`. h-md: `A relationship<br>property transfer<br>triggers no tax.` tag: `rollover relief`
 3. **dark** — kicker `What you take on`. h-md: `The original<br>purchase date<br>comes with it.`
    sub: `The bright-line period runs from when the property was first owned in the relationship.`
@@ -44,7 +44,7 @@ because the original purchase date comes across with the title.
 7. **deep, sign-off** — CTA: `Property changing hands in a separation? Check the dates before selling.`
 
 ## Caption
-Hook: `When property passes between partners under a relationship property agreement, the transfer itself is not taxed under the bright-line test.`
+Hook: `Separating is hard enough without a surprise tax bill on the house. Moving it between you is generally not a taxable sale. Selling later might be.`
 
 Then: that is rollover relief, and it means a separation does not create a tax
 bill just because a title changes hands. What it does not do is reset anything.
@@ -57,3 +57,6 @@ worth checking the original purchase date before a property is listed, not
 after an agreement is signed.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `One less thing to fight about. Send this quietly to someone who needs it.`
+Hashtags: five at most.

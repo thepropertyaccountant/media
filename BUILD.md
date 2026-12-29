@@ -34,7 +34,8 @@ change the CSS. The design rules:
 - Six to eight slides. Fewer than six feels thin; more than eight loses people.
 - Alternate `class="slide"` (light) and `class="slide dark"` (ink) for rhythm.
   Never run three of the same background in a row.
-- Slide 1 is the hook: one claim, large, plus a one-line twist underneath.
+- Slide 1 is the hook: the reader's problem, large, plus one line underneath
+  that turns towards the fix. The rule itself starts on slide 2.
 - The middle slides carry one idea each. If a slide needs two sentences of
   explanation, it is two slides.
 - Use the `.rows` ledger block for anything with figures or dates. Put the
@@ -54,6 +55,11 @@ each one, a **Verify before building** list naming every figure it asserts and
 the Inland Revenue page to confirm it on. Take the top item whose status in
 `queue/README.md` is `queued`, verify its figures as section 7 below requires,
 then build from its draft. Mark it `posted` in `queue/README.md` when done.
+
+Drafts 70 to 127 also have their slides laid out in `built/<slug>.html`, with
+no cover applied. Copy the file out of the repo, correct anything the
+verification changes, then carry on from section 2c. Never render from
+`built/` without verifying first.
 
 Nothing in `queue/` is pre-verified. A drafted figure is a starting point and a
 pointer to its source, never a number to copy onto a slide unchecked.
@@ -135,7 +141,7 @@ execute_action(
 Caption limit is 2200 characters. Structure: a hook line that works alone,
 because Instagram truncates the rest; then the explanation in short paragraphs;
 then what to do about it; then the "general information, not advice" line; then
-eight to twelve hashtags mixing NZ property and Auckland accounting terms.
+five hashtags at most. Open on the reader's problem and close on what they want.
 
 ## 7. Log it
 

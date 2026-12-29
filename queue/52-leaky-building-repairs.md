@@ -32,8 +32,8 @@ or skip the post.**
 - Slides 5 and 6 are practical observation and advice, not stated rules.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Leaky building<br>repairs can be<br>deductible. The<br>upgrade is not.`
-   sub: `Inland Revenue has published an example of each.`
+1. **dark, hook** — h-md: `Leaky home. Huge<br>bill. No idea how<br>much you can claim.`
+   sub: `Putting it right can be a repair. Making it better is not.`
 2. **light** — kicker `Like for like`. h-md: `Damaged cladding<br>and framing<br>replaced with the<br>same.` tag: `a repair, in IRD's example`
 3. **dark** — kicker `The upgrade`. h-md: `Re-clad in a<br>superior system<br>and it is capital.`
    sub: `Even though the water damage is what started it.`
@@ -45,7 +45,7 @@ or skip the post.**
 7. **deep, sign-off** — CTA: `Remediation ahead on a rental? Get the scope itemised first.`
 
 ## Caption
-Hook: `Repairing a leaky rental can be deductible. Upgrading it while you are there is not, and most remediation does both.`
+Hook: `Leaky home. Huge bill. No idea how much you can claim. Putting it right can be a repair. Making it better is not.`
 
 Then: Inland Revenue's statement on repairs includes two leaky-building
 examples. In one, the damage is repaired like for like and the cost is a
@@ -59,3 +59,6 @@ scope of works before the contract is signed than from a single invoice
 afterwards.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Know the split before you sign the quote. Send this to an owner facing one.`
+Hashtags: five at most.

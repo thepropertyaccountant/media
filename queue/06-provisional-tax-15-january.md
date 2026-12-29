@@ -24,8 +24,8 @@ holidays, on money spent in December. Publish it before Christmas, not after.
   yet filed) — same page. Do not state these from memory.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The second<br>instalment lands<br>on 15 January.`
-   sub: `Two weeks after the most expensive month of your year.`
+1. **dark, hook** — h-md: `January already<br>emptied the account.<br>Then the tax is<br>due on the 15th.`
+   sub: `Work out the instalment now and it stops being a surprise.`
 2. **light** — kicker `Who pays it`. h-lg: `Residual income tax<br>over $5,000 last<br>year.` tag red: `three instalments`
 3. **dark, rows** — the three dates for a 31 March balance date, with 15 January marked.
 4. **light** — kicker `Why it hurts`. h-lg: `It is calculated on<br>last year. It is paid<br>out of this year.`
@@ -35,7 +35,7 @@ holidays, on money spent in December. Publish it before Christmas, not after.
 7. **deep, sign-off** — CTA: `Provisional tax due 15 January. Better to know in December.`
 
 ## Caption
-Hook: `Your next provisional tax instalment is due 15 January, two weeks after the most expensive month of your year.`
+Hook: `January already emptied the account. Then the tax is due on the 15th. Work out the instalment now and it stops being a surprise.`
 
 Then: who it applies to, the three instalment dates, and the structural problem
 — the instalment is sized on last year's result and paid out of this year's
@@ -44,3 +44,6 @@ than last, there are options, but they have to be put in place before the date,
 not explained after it. Confirm every date and threshold at build time.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Know the figure before the holidays are paid for. Save this for the first week of January.`
+Hashtags: five at most.

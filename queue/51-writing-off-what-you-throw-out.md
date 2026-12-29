@@ -35,8 +35,8 @@ The old asset's remaining value quietly stays on the schedule forever.
   6,000 − 4,300 = 1,700.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Throwing out the<br>old carpet can<br>be a deduction.`
-   sub: `Whatever is left of its book value comes off when it goes.`
+1. **dark, hook** — h-md: `You ripped out the old<br>carpet and threw a<br>deduction in the skip.`
+   sub: `If it still had value on the books, that value may come off.`
 2. **light** — kicker `The rule`. h-md: `Gone for less than<br>book value? The<br>difference comes<br>off.` tag: `loss on disposal`
 3. **dark, rows** — kicker `An example, not your numbers`
    `Carpet, cost` / `$6,000` · `Depreciation claimed` / `$4,300` ·
@@ -49,7 +49,7 @@ The old asset's remaining value quietly stays on the schedule forever.
 7. **deep, sign-off** — CTA: `Replacing chattels? The old ones may still hold a deduction.`
 
 ## Caption
-Hook: `When you throw out the rental's old carpet, whatever is left of its book value can come off as a deduction.`
+Hook: `You ripped out the old carpet and threw a deduction in the skip. If it still had value on the books, that value may come off.`
 
 Then: a chattel on your depreciation schedule has a book value that drops each
 year. If you dispose of it for less than that figure, including for nothing,
@@ -63,3 +63,6 @@ arrives, and the old one sits on the schedule for years. A note of what went
 in the skip, and when, fixes it.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Get paid back a little for what you pull out. Save this for your next renovation.`
+Hashtags: five at most.

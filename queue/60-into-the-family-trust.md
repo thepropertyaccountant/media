@@ -50,8 +50,8 @@ the guide in full; this draft was written from extracts.**
   happens to the clock if you do.
 
 ## Slides (7)
-1. **dark, hook** — h-md: `Moving the rental<br>into your trust no<br>longer restarts<br>the clock.`
-   sub: `For transfers from 1 July 2024, if the conditions are met.`
+1. **dark, hook** — h-md: `Scared to move<br>the rental into<br>your trust because<br>of the tax clock?`
+   sub: `Since July 2024 it may not restart, if you meet the conditions.`
 2. **light** — kicker `The worry`. h-md: `A transfer to a<br>trust is a change<br>of owner.` tag red: `normally a new start date`
 3. **dark** — kicker `From 1 July 2024`. h-md: `Rollover relief<br>carries your dates<br>and cost across.`
    sub: `The trust is treated as buying when you bought, for what you paid.`
@@ -63,7 +63,7 @@ the guide in full; this draft was written from extracts.**
 7. **deep, sign-off** — CTA: `Moving a property into a trust? Check the deed against the conditions.`
 
 ## Caption
-Hook: `Transferring your rental into your family trust no longer has to restart the bright-line clock.`
+Hook: `Scared to move the rental into your trust because of the tax clock? Since July 2024 it may not restart, if you meet the conditions.`
 
 Then: a transfer to a trust is a change of owner, and a change of owner is
 normally what starts a new bright-line period. For transfers from 1 July 2024,
@@ -77,3 +77,6 @@ names as beneficiaries, and older deeds are often drawn very widely. Read the
 deed against the conditions before the transfer, not after.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Protect the property without paying for it twice. Save this before you see the lawyer.`
+Hashtags: five at most.

@@ -33,8 +33,8 @@ deduct finally matter.
   words.
 
 ## Slides (7)
-1. **dark, hook** — h-md: `Bright-line tax is<br>on the profit.<br>Know what comes<br>off the price.`
-   sub: `It is more than what you paid for the place.`
+1. **dark, hook** — h-md: `You are about to pay<br>tax on a profit you<br>did not really make.`
+   sub: `More comes off the sale price than what you paid for the place.`
 2. **light** — kicker `The starting point`. h-md: `Sale price, less<br>what the property<br>cost you.` tag: `net profit`
 3. **dark, rows** — kicker `What the cost includes`
    `Purchase price` / `yes` · `Legal fees, buying` / `yes` ·
@@ -46,7 +46,7 @@ deduct finally matter.
 7. **deep, sign-off** — CTA: `Selling inside two years? Gather every purchase and renovation invoice.`
 
 ## Caption
-Hook: `If the bright-line test catches your sale, the tax is on the profit, and the profit is smaller than sale price minus purchase price.`
+Hook: `You are about to pay tax on a profit you did not really make. More comes off the sale price than what you paid for the place.`
 
 Then: the cost of the property for this purpose is more than what you paid. It
 includes the costs of buying, such as legal, valuation and survey fees. It
@@ -60,3 +60,6 @@ for capital work before the return is prepared, because each one of them
 reduces the taxable figure.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Pay tax on the real gain and nothing more. Save this before you sell.`
+Hashtags: five at most.

@@ -32,8 +32,8 @@ the one thing that has to be done on the day is the one thing nobody does.
 - Slide 7 is practical advice, not a stated requirement.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Moving out and<br>renting the<br>house? Value<br>the chattels.`
-   sub: `Their value on that day is what you depreciate from.`
+1. **dark, hook** — h-md: `You moved out,<br>rented the house<br>and lost a deduction<br>the same week.`
+   sub: `Value the chattels as they stand on that day and you can keep it.`
 2. **light** — kicker `The rule`. h-md: `Market value on<br>the day it became<br>a rental.` tag: `not what you paid`
 3. **dark** — kicker `Why not cost`. h-md: `The carpet was<br>private for years.<br>Only what is left<br>is a rental asset.`
    sub: `A ten-year-old oven goes on the schedule at what a ten-year-old oven is worth.`
@@ -48,7 +48,7 @@ the one thing that has to be done on the day is the one thing nobody does.
 8. **deep, sign-off** — CTA: `Turning your home into a rental? Value the chattels on day one.`
 
 ## Caption
-Hook: `If you are moving out and renting your house, the chattels need valuing the week you leave.`
+Hook: `You moved out, rented the house and lost a deduction the same week. Value the chattels as they stand on that day and you can keep it.`
 
 Then: when a home becomes a rental, the carpets, curtains, appliances and heat
 pump become rental assets, and they can be depreciated. The figure you
@@ -61,3 +61,6 @@ the chattels are treated as sold at market value, which can bring back some of
 the depreciation claimed. The building itself is not depreciable either way.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Set it up once and claim it for years. Save this before you hand over the keys.`
+Hashtags: five at most.

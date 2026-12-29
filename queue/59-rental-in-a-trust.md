@@ -48,8 +48,8 @@ changed.
 - Ring-fencing of rental losses applies to trusts too. Not needed on a slide.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Rental in a trust?<br>$10,001 of profit<br>is taxed at 39%.`
-   sub: `All of it. Not just the dollar over the line.`
+1. **dark, hook** — h-md: `Your trust earned<br>$10,001. All of it<br>is taxed at 39%.`
+   sub: `Not just the last dollar. Decide who gets the income before year end.`
 2. **light** — kicker `Since 1 April 2024`. h-md: `Income a trust<br>keeps is taxed<br>at 39%.` tag red: `up from 33%`
 3. **dark, rows** — kicker `Income kept in the trust`
    `$10,000 or less` / `33%` · `More than $10,000` / red `39%`
@@ -61,7 +61,7 @@ changed.
 7. **deep, sign-off** — CTA: `Rental owned by a trust? Check where it sits against $10,000.`
 
 ## Caption
-Hook: `If your rental is owned by a family trust and makes more than $10,000 a year, the profit the trust keeps is taxed at 39%.`
+Hook: `Your trust earned $10,001. All of it is taxed at 39%. Not just the last dollar. Decide who gets the income before year end.`
 
 Then: since 1 April 2024, income that most family trusts retain is taxed at
 39%, up from 33%. There is one concession. A trust earning $10,000 or less in
@@ -74,3 +74,6 @@ recorded in time, not reconstructed afterwards. The useful step is to know the
 rental's result before 31 March.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Keep more of the rent in the family. Save this for March.`
+Hashtags: five at most.

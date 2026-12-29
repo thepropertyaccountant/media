@@ -35,8 +35,8 @@ rarely have.
 - Slide 7 is practical advice, not a stated requirement.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Sponsoring the<br>school fair is<br>advertising, if<br>you do it right.`
-   sub: `Done wrong it is a donation, or nothing.`
+1. **dark, hook** — h-md: `You sponsored<br>the school fair<br>and got nothing<br>back at tax time.`
+   sub: `Advertising is deductible. A donation is different. The paperwork decides.`
 2. **light** — kicker `Sponsorship`. h-md: `Deductible when<br>it is there to<br>promote your<br>business.` tag: `advertising`
 3. **dark** — kicker `What that looks like`. h-md: `Your name on the<br>banner, the<br>programme, the<br>team shirts.`
    sub: `Inland Revenue's example is a $3,000 club sponsorship with the logo displayed. Fully deductible.`
@@ -49,7 +49,7 @@ rarely have.
 8. **deep, sign-off** — CTA: `Sponsoring the local club? Put what you get for it in writing.`
 
 ## Caption
-Hook: `Sponsoring the school fair or the local club is a deductible advertising cost, provided it is actually set up as advertising.`
+Hook: `You sponsored the school fair and got nothing back at tax time. Advertising is deductible. A donation is different. The paperwork decides.`
 
 Then: sponsorship is deductible where it is intended to advertise or promote
 your business: your name on the banner, in the programme, on the team's shirts.
@@ -63,3 +63,6 @@ you something is not a donation, so it cannot be both. A short written
 agreement that says what you get for the money settles which one it is.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Support the school and get it claimed right. Save this before you say yes.`
+Hashtags: five at most.

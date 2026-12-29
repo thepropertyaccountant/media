@@ -33,8 +33,8 @@ extension) that most owners have heard of and few understand.
 - Slide 6 is practical advice, not a stated rule.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The rental return<br>for the year to<br>31 March is due<br>7 July.`
-   sub: `Unless you have a tax agent, in which case the date moves a long way.`
+1. **dark, hook** — h-md: `The rental return<br>is due 7 July and<br>the receipts are<br>in a shoebox.`
+   sub: `An agent can move the date. A folder can move the stress.`
 2. **light** — kicker `Why a return at all`. h-md: `Rent is not taxed<br>as it arrives, so<br>it needs a return.` tag: `IR3`
 3. **dark, rows** — kicker `The dates`
    `Income year ends` / `31 March` · `Return due` / `7 July` · `With a tax agent` / `up to 31 March`
@@ -45,7 +45,7 @@ extension) that most owners have heard of and few understand.
 7. **deep, sign-off** — CTA: `Rental return not started? 7 July is closer than it looks.`
 
 ## Caption
-Hook: `If you own a rental and do your own tax, the return for the year to 31 March is due on 7 July.`
+Hook: `The rental return is due 7 July and the receipts are in a shoebox. An agent can move the date. A folder can move the stress.`
 
 Then: rent is not taxed as it comes in, so it has to go in a return, with a
 rental schedule showing the total rents and each cost on its own line. The due
@@ -57,3 +57,6 @@ year, the property manager's annual statement, and the insurance renewal. Ask
 for those first, this week, and the rest is an afternoon.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Be done before winter. Save this and start with the bank statements.`
+Hashtags: five at most.

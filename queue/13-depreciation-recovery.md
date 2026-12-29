@@ -38,8 +38,8 @@ mechanism carefully — getting it half-right would be worse than not posting.
   tax figure — label them as an example.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The depreciation<br>was not a gift.<br>It was a loan.`
-   sub: `Sell the chattels for more than their written-down value and some of it comes back.`
+1. **dark, hook** — h-md: `You sold the rental.<br>Now the depreciation<br>wants its money back.`
+   sub: `Know the number before you sell and it is only a line in the budget.`
 2. **light** — kicker `How it builds up`. h-lg: `Each year the<br>book value drops.<br>The carpet does<br>not.` tag: `deduction now`
 3. **dark** — kicker `Then you sell`. h-lg: `Sold above book<br>value, and the<br>difference is<br>income.`
    sub: `Taxable in the year of the sale, not spread back over the years you claimed it.`
@@ -54,7 +54,7 @@ mechanism carefully — getting it half-right would be worse than not posting.
 7. **deep, sign-off** — CTA: `Selling a rental? The chattels schedule has a bill in it as well as a deduction.`
 
 ## Caption
-Hook: `The depreciation you claimed on the rental's chattels was never a gift. Selling can bring some of it back.`
+Hook: `You sold the rental. Now the depreciation wants its money back. Know the number before you sell and it is only a line in the budget.`
 
 Then: every year you depreciate the carpet, the appliances and the heat pump,
 their book value drops while the things themselves keep some real worth. Sell
@@ -68,3 +68,6 @@ usually worth considerably more than the recovery at the end. It just means the
 number is worth knowing before you agree a price, not after.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Sell knowing what you keep. Save this for the day you list.`
+Hashtags: five at most.

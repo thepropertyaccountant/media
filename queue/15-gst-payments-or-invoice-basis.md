@@ -26,8 +26,8 @@
   consequences", which is a good line if a slide needs it.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `You can owe GST<br>on an invoice the<br>client has not<br>paid yet.`
-   sub: `Which basis you picked at registration decides that.`
+1. **dark, hook** — h-md: `You paid GST<br>on money that<br>has not landed<br>in your account.`
+   sub: `The basis you picked at registration decides that. You may be able to change it.`
 2. **light** — kicker `Invoice basis`. h-lg: `GST counts when<br>you send the<br>invoice.` tag red: `paid or not`
 3. **dark** — kicker `Payments basis`. h-lg: `GST counts when<br>the money lands.`
    sub: `Your return follows your bank account rather than your invoice book.`
@@ -41,7 +41,7 @@
 7. **deep, sign-off** — CTA: `Invoicing on 30-day terms? Check which GST basis you are actually on.`
 
 ## Caption
-Hook: `You can owe GST on an invoice your client has not paid you for yet. It depends on a box someone ticked when you registered.`
+Hook: `You paid GST on money that has not landed in your account. The basis you picked at registration decides that. You may be able to change it.`
 
 Then: on the invoice basis, a sale goes into your GST return when you issue the
 invoice, whether or not the money has arrived. On the payments basis it goes in
@@ -53,3 +53,6 @@ register — so plenty of people are on a basis they never really chose. Worth
 knowing which one you are on before the next return rather than after it.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `GST that follows your cash, not your invoices. Save this before your next return.`
+Hashtags: five at most.

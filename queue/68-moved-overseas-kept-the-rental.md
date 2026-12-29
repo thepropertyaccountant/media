@@ -32,8 +32,8 @@ system. The rental stays behind, and so does the return.
 - **DO NOT** mention residential land withholding tax. It concerns sales.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Moved overseas?<br>The Auckland<br>rental still files<br>here.`
-   sub: `Leaving New Zealand does not take the rent with you.`
+1. **dark, hook** — h-md: `You moved to Sydney.<br>Inland Revenue<br>still wants to hear<br>about the rent.`
+   sub: `File here on the Auckland place and it stays simple.`
 2. **light** — kicker `The rule`. h-md: `Rent from New<br>Zealand property<br>is taxed in New<br>Zealand.` tag red: `resident or not`
 3. **dark** — kicker `The return`. h-md: `Non-resident for<br>the full year? It is<br>an IR3NR.`
    sub: `Left part-way through the year, and it is still the ordinary IR3 for that year.`
@@ -46,7 +46,7 @@ system. The rental stays behind, and so does the return.
 7. **deep, sign-off** — CTA: `Heading overseas and keeping the rental? Set up the return first.`
 
 ## Caption
-Hook: `If you move overseas and keep your New Zealand rental, the rent is still taxed in New Zealand.`
+Hook: `You moved to Sydney. Inland Revenue still wants to hear about the rent. File here on the Auckland place and it stays simple.`
 
 Then: that is true even once you have stopped being a New Zealand tax resident.
 The income comes from New Zealand property, so New Zealand taxes it. If you
@@ -60,3 +60,6 @@ years late. A New Zealand bank account for the rent and someone here who holds
 the paperwork fixes most of it.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `A rental back home without letters following you. Send this to a friend who has left.`
+Hashtags: five at most.

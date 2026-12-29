@@ -35,8 +35,8 @@ paid, or declare the payout as income and claim nothing. Both are wrong.
 - Slide 5 is an illustration. Label it and check: 8,400 − 7,650 = 750.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The insurer paid<br>for the repair.<br>You cannot<br>claim it too.`
-   sub: `The payout is not income, and the repair it covered is not a deduction.`
+1. **dark, hook** — h-md: `The insurer paid<br>for the repair. Claim<br>it as well and you<br>have a problem.`
+   sub: `Leave both the payout and the repair out, and it cancels.`
 2. **light** — kicker `The rule`. h-md: `Payout in, repair<br>out. Neither goes<br>in the return.` tag: `they cancel`
 3. **dark** — kicker `The part you paid`. h-md: `Any repair cost<br>above the payout<br>is deductible.`
    sub: `Usually that is your policy excess.`
@@ -48,7 +48,7 @@ paid, or declare the payout as income and claim nothing. Both are wrong.
 7. **deep, sign-off** — CTA: `Insurance claim on the rental this year? Only your share is deductible.`
 
 ## Caption
-Hook: `If the insurer paid for a repair to your rental, you cannot also claim the repair.`
+Hook: `The insurer paid for the repair. Claim it as well and you have a problem. Leave both the payout and the repair out, and it cancels.`
 
 Then: Inland Revenue's guide deals with it neatly. An insurance payout to
 repair a damaged asset is not included as income, and the repair cost the
@@ -62,3 +62,6 @@ no payout existed, or declaring the payout and claiming nothing. Keep the
 insurer's settlement letter with the repair invoice.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `A clean return after a messy year. Send this to anyone with a claim in.`
+Hashtags: five at most.

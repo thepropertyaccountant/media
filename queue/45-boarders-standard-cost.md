@@ -42,8 +42,8 @@ households, and a hard limit on how many boarders it covers.
   wording is found on the day.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `A boarder paying<br>$245 a week or<br>less is not<br>taxable income.`
-   sub: `For the 2025–26 income year. Inland Revenue sets the figure.`
+1. **dark, hook** — h-md: `You took in a boarder<br>and now you are<br>worried about tax.`
+   sub: `At $245 a week or less, there may be nothing to declare.`
 2. **light** — kicker `The standard-cost method`. h-md: `A weekly cost per<br>boarder, set for<br>you.` tag: `no receipts needed`
 3. **dark** — kicker `Charge up to it`. h-md: `No tax, no return,<br>no record of what<br>you spent.`
    sub: `For that income. The rest of your return carries on as usual.`
@@ -56,7 +56,7 @@ households, and a hard limit on how many boarders it covers.
 7. **deep, sign-off** — CTA: `Home-stay student arriving? Check the weekly figure for the year.`
 
 ## Caption
-Hook: `If a boarder or home-stay student pays you $245 a week or less, that money is not taxable income.`
+Hook: `You took in a boarder and now you are worried about tax. At $245 a week or less, there may be nothing to declare.`
 
 Then: Inland Revenue sets a standard weekly cost for having a boarder or
 home-stay student in your own home. For the 2025-26 income year it is $245 per
@@ -69,3 +69,6 @@ time, and it cannot produce a loss to claim elsewhere. The figure changes every
 year, so check which year you are looking at.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Extra income without the extra paperwork. Send this to someone with a spare room.`
+Hashtags: five at most.

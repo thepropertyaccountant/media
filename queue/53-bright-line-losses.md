@@ -28,8 +28,8 @@ the loss in the return surprises people.
   label it as an example and keep it simple.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Sold inside two<br>years at a loss?<br>The loss is<br>locked away.`
-   sub: `It cannot touch your salary, your rent or your business income.`
+1. **dark, hook** — h-md: `You sold at a<br>loss inside two<br>years, and you<br>cannot even use it.`
+   sub: `It is locked away, not gone. Know what it can be used against.`
 2. **light** — kicker `A gain`. h-md: `Goes in your return<br>with everything<br>else.` tag red: `taxed`
 3. **dark** — kicker `A loss`. h-md: `Can only be used<br>against other<br>taxable land sales.`
    sub: `Bright-line or otherwise.`
@@ -42,7 +42,7 @@ the loss in the return surprises people.
 7. **deep, sign-off** — CTA: `Selling at a loss inside two years? Know where that loss can go.`
 
 ## Caption
-Hook: `Sell a property inside the bright-line period at a loss and the loss does not come off your other income.`
+Hook: `You sold at a loss inside two years, and you cannot even use it. It is locked away, not gone. Know what it can be used against.`
 
 Then: a bright-line gain is taxable. A bright-line loss is not the mirror image
 of that. It cannot be offset against salary, wages, rental income or business
@@ -55,3 +55,6 @@ workings: purchase, sale and costs. They are what you will need if a taxable
 sale ever comes along to use it against.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Keep the loss alive until it is worth something. Save this with your sale papers.`
+Hashtags: five at most.

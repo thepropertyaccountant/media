@@ -817,7 +817,7 @@ COVER_CSS = """
 .cover .idx{font-family:"IBM Plex Mono",monospace;font-size:24px;
   letter-spacing:.14em;flex:0 0 auto}
 .cover .disp{font-family:"Instrument Serif",serif;font-weight:400;
-  line-height:.92;letter-spacing:-.005em;margin-top:22px}
+  line-height:.92;letter-spacing:-.005em;margin-top:22px;text-wrap:balance}
 .cover .rule{height:1px;margin-top:auto}
 .cover .stats{display:grid;gap:30px;padding-top:28px}
 .cover .stats.n1{grid-template-columns:1fr}

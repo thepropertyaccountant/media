@@ -28,11 +28,42 @@ sentence, or skip the post and take the next one — do not publish it unverifie
 
 ## Cadence
 
-Changed 13 November 2026 at Felix's request: **one post every day from
-14 November to 13 December 2026, then back to one every three days** (days 1,
-4, 7, 10, 13, 16, 19, 22, 25, 28 and 31 of the month, 6:36pm Auckland). The
-task prompt carries the same dates, and a run that fires on an off day after
-13 December stops without posting.
+Changed 30 December 2026 after an engagement review: **carousels on Tuesday,
+Wednesday and Thursday at lunchtime**, and a reel every day from 3 January 2027.
+One task does both. It starts at 12:47pm and 6:47pm Auckland and works out which
+job that slot has:
+
+| | 12:47pm | 6:47pm |
+|---|---|---|
+| Sun, Mon | nothing | reel |
+| Tue, Wed, Thu | carousel | reel |
+| Fri, Sat | reel | nothing |
+
+On the ten dates in `campaign/plan.json` the offer post or reel takes the 6:47pm
+slot instead of the daily reel. See `campaign/README.md`.
+
+Reels have their own queue and rules in `reels/README.md`. The old
+every-third-day pattern is finished.
+
+## What the engagement review found, 30 December 2026
+
+18 carousels from 30 November to 28 December. Average reach 57 accounts. 27
+interactions in total: no shares at all, one save, two comments. Reach fell from
+19% of followers to about 8% while followers went from about 411 to 687, so the
+new followers are not seeing or not interested in the posts. Hardly anyone who
+does not follow the account sees a carousel. Every post went out at 6:48pm, so
+this account's own data says nothing yet about the best time.
+
+What changed because of it:
+
+- **Hooks open on the reader's problem, not on the rule.** Every unposted draft
+  has a new slide 1: the pain, then in the sub the turn towards the fix. The rule
+  itself starts on slide 2. Keep to that shape for anything new.
+- **Captions end on what the reader wants**, plus one reason to save it or send
+  it to a named kind of person. Shares are the thing to earn.
+- **Five hashtags at most**, not eight to twelve.
+- A problem in the hook must be one the post then solves, and must be true as
+  worded. Do not sharpen a hook until it says more than the source does.
 
 ## Which post a run takes
 
@@ -46,10 +77,10 @@ Read down this list and take the first one that applies.
    it waits.
 
 Then one check on the mix, before building: look at the last two rows of
-`POSTED.md`. If both were agent-side, take the first eligible **Property** row
-instead. If the last four were all property, take the first eligible **Agent**
-row instead. The bank is ordered to keep the feed at two property posts to one
-agent post without this check; the check is there for when rows get skipped.
+`POSTED.md`. If both were agent-side or broker-side, take the first eligible
+**Property** row instead. If the last four were all property, take the first
+eligible **Agent** or **Broker** row instead. The bank is ordered to keep
+property in the lead without this check; the check is there for when rows get skipped.
 
 If a post's figures cannot be confirmed on the day, skip it, leave its status
 alone, say so in the report, and take the next eligible row. Mark a row
@@ -84,20 +115,102 @@ agents from the start and need no re-angling.
 
 ## The bank
 
-54 drafted posts with no fixed slot: 37 property, 17 agent-side.
-Fifty of them were added on 13 November 2026 (files 19, 20, 22 and 23 to 69).
-The first rows are dated — each waits for its window, then goes out at the
-first slot inside it. The rest are in the order they should run, two property
-to one agent, with neighbouring topics kept apart.
+84 drafted posts still to run, plus the two dated holds below: 86 in all.
+Forty-seven were added on 30 December 2026 (files 70 to 119; 85, 92 and
+104 were withdrawn at his request): 28 for rental owners
+and 19 for mortgage brokers. Eight more (120 to 127), the "explained like
+you're 13" series, were added the same day after an engagement review. Rows with a window come first and wait for it.
+The rest are in the order they should run, with related topics kept at least
+five slots apart. Posted rows are kept at the bottom of the table.
 
-At one post a day the first 22 open rows carry the feed from 22 November to
-13 December. At one every three days the rest last into April 2027.
+At three carousels a week this lasts until about mid July 2027.
 
 | File | Window | Topic | Audience | Status |
 | --- | --- | --- | --- | --- |
-| 47 | 1–14 Jan (or last week of Apr) | GST is due on the 28th. Except twice a year. | Agent | bank |
-| 48 | 15 Jan – 6 Feb | The tax on last year's rent is due 7 February | Property | bank |
-| 69 | 1 Jun – 6 Jul | The rental return for the year to 31 March is due 7 July | Property | bank |
+| 47 | 1–14 Jan (or last week of Apr) | You know GST is due on the 28th. Twice a year that is wrong. | Agent | bank |
+| 48 | 15 Jan – 6 Feb | The rent was spent months ago. The tax on it is due 7 February. | Property | bank |
+| 107 | 1 Feb – 28 Mar | Great first year. Then the whole tax bill lands at once. | Broker | bank |
+| 83 | 1 Feb – 25 Mar | Miss one form in March and you wait a whole year. | Property | bank |
+| 106 | 1 May – 25 Jun | You went out on your own and your KiwiSaver stopped. | Broker | bank |
+| 69 | 1 Jun – 6 Jul | The rental return is due 7 July and the receipts are in a shoebox. | Property | bank |
+| 127 | open | Cash and profit, explained like you're 13 | Property | bank |
+| 100 | open | Mortgage brokers: have you been charging GST you did not need to? | Broker | bank |
+| 77 | open | You never claimed depreciation. You may be taxed as if you did. | Property | bank |
+| 45 | open | You took in a boarder and now you are worried about tax. | Property | bank |
+| 44 | open | You drive for work all week and can only claim a quarter of it. | Agent | bank |
+| 89 | open | You added your partner to the title. Part of the clock may have restarted. | Property | bank |
+| 120 | open | The bright-line test, explained like you're 13 | Property | bank |
+| 115 | open | One loan for the rental and the kitchen. Your client pays for that every year. | Broker | bank |
+| 73 | open | You paid a letting fee. It may never have made it onto your return. | Property | bank |
+| 86 | open | You married a builder. Your rental may now have a ten-year tax clock. | Property | bank |
+| 102 | open | You thought all your broker income was GST free. Referral fees are not. | Broker | bank |
+| 49 | open | Separating is hard enough without a surprise tax bill on the house. | Property | bank |
+| 50 | open | You moved out, rented the house and lost a deduction the same week. | Property | bank |
+| 126 | open | Repair or improvement, explained like you're 13 | Property | bank |
+| 114 | open | You paid yourself $60,000. You are being taxed on $110,000. | Broker | bank |
+| 99 | open | You pay tax through your wages. Your rental just changed that. | Property | bank |
+| 51 | open | You ripped out the old carpet and threw a deduction in the skip. | Property | bank |
+| 16 | open | Paying tax late costs you far more than paying early earns you. | Agent (re-angle) | bank |
+| 76 | open | You own it together. Only one of you is declaring the rent. | Property | bank |
+| 124 | open | "Deductible", explained like you're 13 | Property | bank |
+| 117 | open | Your investor clients leave money behind on settlement day. | Broker | bank |
+| 52 | open | Leaky home. Huge bill. No idea how much you can claim. | Property | bank |
+| 87 | open | You have done up three houses. Is the next one taxed? | Property | bank |
+| 101 | open | Your commission statement has one total. GST needs two. | Broker | bank |
+| 53 | open | You sold at a loss inside two years, and you cannot even use it. | Property | bank |
+| 121 | open | Ring-fencing, explained like you're 13 | Property | bank |
+| 54 | open | You pay your partner for the admin. The deduction can be refused. | Agent | bank |
+| 84 | open | You put in double glazing and expected a tax deduction. | Property | bank |
+| 75 | open | You claimed twelve months of rates on a nine-month rental. | Property | bank |
+| 111 | open | You have been paying for life on the company card. You may owe it all back. | Broker | bank |
+| 55 | open | You are about to pay tax on a profit you did not really make. | Property | bank |
+| 72 | open | You live overseas, you sold up, and part of the money never arrived. | Property | bank |
+| 57 | open | No sick leave, a premium every month, and you may not be claiming it. | Agent | bank |
+| 123 | open | Depreciation, explained like you're 13 | Property | bank |
+| 56 | open | GST registered for work? Do not let it touch your rental. | Property | bank |
+| 108 | open | Your phone runs your business and you claim nothing for it. | Broker | bank |
+| 90 | open | You declared the sale. You still missed a form. | Property | bank |
+| 70 | open | Your rental made a profit. Your student loan noticed. | Property | bank |
+| 82 | open | You set up a company to use your rental loss. It does not work. | Property | bank |
+| 118 | open | Your client's deposit may include money they owe in tax. | Broker | bank |
+| 13 | open | You sold the rental. Now the depreciation wants its money back. | Property | bank |
+| 125 | open | Tax brackets, explained like you're 13 | Property | bank |
+| 110 | open | You set up a company for the 28% rate. Then you had to live on the money. | Broker | bank |
+| 58 | open | Breaking the fixed rate cost thousands. At least claim it. | Property | bank |
+| 94 | open | You rent out the sleepout and never told anyone. | Property | bank |
+| 20 | open | Your agency took its fees before you saw a cent. Did you ever claim them? | Agent | bank |
+| 81 | open | You sold the rental and binned the receipts. That was a mistake. | Property | bank |
+| 59 | open | Your trust earned $10,001. All of it is taxed at 39%. | Property | bank |
+| 103 | open | Your insurance commission arrived and the tax is still owing. | Broker | bank |
+| 97 | open | You had to sell. The tax bill came anyway. | Property | bank |
+| 122 | open | Provisional tax, explained like you're 13 | Property | bank |
+| 61 | open | Most agents guess at what they can claim. The list already exists. | Agent | bank |
+| 60 | open | Scared to move the rental into your trust because of the tax clock? | Property | bank |
+| 78 | open | You pay mortgage insurance on the rental and have never claimed it. | Property | bank |
+| 119 | open | The offer went in on Sunday night. In the wrong name. | Broker | bank |
+| 95 | open | You know rentals. That is what will catch you out in commercial. | Property | bank |
+| 62 | open | One rental makes money, one loses it. You could be taxed as if neither knew. | Property | bank |
+| 105 | open | You quit your salary. Nobody warned you about the ACC invoice. | Broker | bank |
+| 74 | open | Your tenant stopped paying. Then you paid a lawyer. | Property | bank |
+| 88 | open | You lived in every house you sold. The third can still be taxed. | Property | bank |
+| 112 | open | You bought a new laptop and claimed a fraction of what you could. | Broker | bank |
+| 63 | open | You own a flat in Brisbane and thought Australia had it covered. | Property | bank |
+| 93 | open | You found a mistake in last year's return and your stomach dropped. | Property | bank |
+| 64 | open | You sponsored the school fair and got nothing back at tax time. | Agent | bank |
+| 65 | open | You drove to the rental all year and have nothing to show for it. | Property | bank |
+| 91 | open | You paid the kids from the trust to save tax. It was taxed at 39%. | Property | bank |
+| 96 | open | Told your new rental gets a 20% write-off? It does not. | Property | bank |
+| 116 | open | Your client wants interest-only for the tax. It will not save them money. | Broker | bank |
+| 98 | open | You cut off the back section and thought the money was yours. | Property | bank |
+| 66 | open | The insurer paid for the repair. Claim it as well and you have a problem. | Property | bank |
+| 109 | open | You spent thousands getting started. It is not all deductible. | Broker | bank |
+| 80 | open | Two valuations, two bills. You can only claim one of them. | Property | bank |
+| 79 | open | You paid for advice before you bought. That part does not come off your tax. | Property | bank |
+| 15 | open | You paid GST on money that has not landed in your account. | Agent (re-angle) | bank |
+| 67 | open | You subdivided and think the two years started again. | Property | bank |
+| 71 | open | The rental finally made money. Then Working for Families wanted some back. | Property | bank |
+| 113 | open | Work went quiet, but the tax is still based on your best year. | Broker | bank |
+| 68 | open | You moved to Sydney. Inland Revenue still wants to hear about the rent. | Property | bank |
 | 23 | open | A room on Airbnb: the first $65 a night is not income | Property | posted |
 | 24 | open | Your rental can lose cash and still owe tax | Property | posted |
 | 14 | open | Entertainment is half. Your own lunch is nothing. | Agent (re-angle) | posted |
@@ -121,39 +234,32 @@ At one post a day the first 22 open rows carry the feed from 22 November to
 | 41 | open | The drive to the office is not a business trip | Agent | posted |
 | 42 | open | Renting to family at mates' rates caps your deductions | Property | posted |
 | 43 | open | Flatmate in your own home? The rent is income. | Property | posted |
-| 44 | open | Ninety days of logbook buys three years of claims | Agent | bank |
-| 45 | open | A boarder paying $245 a week or less is not taxable income | Property | bank |
 | 46 | open | The bond is not income. Until you keep some of it. | Property | posted |
 | 19 | open | The marketing you pay for is deductible. If it stays paid by you. | Agent | posted |
-| 49 | open | Separating? The property transfer is not a bright-line sale. | Property | bank |
-| 50 | open | Moving out and renting the house? Value the chattels that week. | Property | bank |
-| 51 | open | Throwing out the old carpet can be a deduction | Property | bank |
-| 52 | open | Leaky building repairs can be deductible. The upgrade is not. | Property | bank |
-| 16 | open | What underpaying actually costs | Agent (re-angle) | bank |
-| 53 | open | Sold inside two years at a loss? The loss is locked away. | Property | bank |
-| 55 | open | Bright-line tax is on the profit. Know what comes off the price. | Property | bank |
-| 54 | open | Paying your partner for the admin needs sign-off first | Agent | bank |
-| 56 | open | GST registered? Your rental is still outside it. | Property | bank |
-| 13 | open | The depreciation you claimed comes back when you sell | Property | bank |
-| 57 | open | Income protection premiums may be deductible. Life cover is not. | Agent | bank |
-| 58 | open | Breaking a fixed rate on the rental loan? The fee is deductible. | Property | bank |
-| 59 | open | Rental in a trust? $10,001 of profit is taxed at 39%. | Property | bank |
-| 20 | open | Fees came off your commission before you saw it. Were they claimed? | Agent | bank |
-| 60 | open | Moving the rental into your trust no longer restarts the clock | Property | bank |
-| 62 | open | Two rentals, one at a loss. Can it offset the other? | Property | bank |
-| 61 | open | Inland Revenue wrote a fact sheet for real estate. Read the list. | Agent | bank |
-| 63 | open | The flat in Brisbane goes in your New Zealand return | Property | bank |
-| 65 | open | The drive to your rental is deductible. With a record. | Property | bank |
-| 64 | open | Sponsoring the school fair is advertising, if you do it right | Agent | bank |
-| 66 | open | The insurer paid for the repair. You cannot claim it too. | Property | bank |
-| 67 | open | Subdividing does not restart your bright-line clock | Property | bank |
-| 15 | open | Paying GST on money you have not been paid | Agent (re-angle) | bank |
-| 68 | open | Moved overseas? The Auckland rental still files here. | Property | bank |
 
 Each draft's header says when it lands best and which other posts to keep it
 away from. Where a draft says to leave some weeks between it and another post,
 check `POSTED.md` and skip it for now if the other one went out in the last
 fortnight.
+
+### What is different about the 30 December drafts (70 to 127)
+
+- **The caption is finished copy, not a sketch.** Use it as written. Change it
+  only where a figure or rule has moved since it was drafted.
+- **The slides are already laid out** in `built/<slug>.html`. Copy that file,
+  verify every line in the draft's list, correct the copy where needed, then
+  apply the cover and render as BUILD.md says. Nothing in `built/` has been
+  verified on the day, and it has no cover on it yet, on purpose.
+- Headline breaks were measured in the brand fonts and every slide was
+  rendered and checked for overflow. Look at the render anyway.
+- **IS 26/14 (20 November 2026) is the source for posts 100, 101 and 102.** It
+  finalised a draft and uses a mortgage broker as a worked example: upfront,
+  trail and refix commission from lenders is exempt from GST. It says nothing
+  about GST already returned, registration, or GST on costs. Do not fill those
+  gaps.
+- **85, 92 and 104 were withdrawn by Felix before they went live** because their
+  sources were old or could not be read. Do not redraft those topics.
+- 115 to 119 speak to brokers about their investor clients.
 
 ### What is different about the 13 November drafts
 
@@ -194,18 +300,34 @@ mark it `posted` in this table.
 
 ### Keeping the mix right
 
-Confirmed by Felix on 9 November 2026: property leads, at roughly two posts in
-three. Counting everything not yet posted — the run order, the bank and the
-two dated holds — the library now stands at 43 property and 20 agent-side,
-which is the ratio. The earlier property shortfall is closed.
+Felix's direction: property leads. On 30 December 2026 he asked for a batch of
+30 rental and 20 mortgage broker posts, leaning further towards rental owners.
+Counting everything not yet posted, including the two dated holds, the library
+stands at 57 property and 29 on the other side (17 broker rows are open and two
+wait for a window; the rest are the remaining agent posts).
 
-When the bank next needs topping up, keep to the same proportion, and draft
-for agents directly: IR830 and IR830A (below) are written for that audience
-and are the place to start.
+When the bank next needs topping up, draft for rental owners and mortgage
+brokers.
 
-## The non-property audience is real estate agents, not tradies
+## The mortgage broker audience
 
-Changed 9 November 2026. Everything on the non-property side is now written for
+Added 30 December 2026 at Felix's request. Self-employed brokers and advisers,
+paid commission by lenders, usually through an aggregator. Some posts are about
+their own tax. Others (115 to 119) are about their property investor clients:
+what to set up, ask or forward so the client's tax is right. Those are written
+to be shared.
+
+Brokers are **not** real estate agents for tax. IR830 does not cover them, and
+Inland Revenue's schedular payment pages do not mention mortgage brokers. Do
+not carry an agent rule across without a source of its own. The two gaps still
+open: whether mortgage commission is a schedular payment, and how a broker's
+licence, registration and training costs are treated. Neither is to be stated.
+
+Commission clawback stays off the list. Felix removed it on 19 November 2026.
+
+## The agent audience is real estate agents, not tradies
+
+Changed 9 November 2026. Every **Agent** row is written for
 a self-employed real estate salesperson paid lumpy commission by an agency —
 not for builders, plumbers or electricians. The task prompt carries this too.
 

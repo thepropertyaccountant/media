@@ -34,8 +34,8 @@ and the rental expenses page say nothing about break fees. Read the rulings.**
   lender. Not checked.
 
 ## Slides (7)
-1. **dark, hook** — h-md: `Breaking a fixed<br>rate on the rental<br>loan? The fee is<br>deductible.`
-   sub: `Inland Revenue treats it as interest.`
+1. **dark, hook** — h-md: `Breaking the fixed<br>rate cost thousands.<br>At least claim it.`
+   sub: `On a rental loan, Inland Revenue treats the fee as interest.`
 2. **light** — kicker `The ruling`. h-md: `A break fee on a<br>rental loan counts<br>as interest.` tag: `deductible`
 3. **dark** — kicker `It covers two cases`. h-md: `Leaving the fixed<br>rate early. And<br>leaving because<br>you sold.`
    sub: `Both are in binding public rulings that are still in force.`
@@ -47,7 +47,7 @@ and the rental expenses page say nothing about break fees. Read the rulings.**
 7. **deep, sign-off** — CTA: `Refixed early or sold the rental? The break fee belongs in the return.`
 
 ## Caption
-Hook: `If you paid a break fee to get out of a fixed rate on your rental loan, that fee is deductible.`
+Hook: `Breaking the fixed rate cost thousands. At least claim it. On a rental loan, Inland Revenue treats the fee as interest.`
 
 Then: Inland Revenue's public rulings treat a break fee paid by a landlord as
 interest, and interest on a residential rental loan is deductible. The rulings
@@ -60,3 +60,6 @@ the year, and the interest total is the only number most people pass on. If you
 broke a fixed term this year, find the bank's letter and add it to the list.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Get part of that fee back. Send this to a landlord who has just refinanced.`
+Hashtags: five at most.

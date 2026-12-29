@@ -33,8 +33,8 @@ audience can claim. Most of them have never seen it.
   the wages row, the caption should not suggest paying family.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Inland Revenue<br>wrote a fact sheet<br>for real estate.<br>Read the list.`
-   sub: `It names what you can claim, in your industry's own terms.`
+1. **dark, hook** — h-md: `Most agents guess at<br>what they can claim.<br>The list already exists.`
+   sub: `Inland Revenue wrote it for your industry, in plain terms.`
 2. **light** — kicker `Three tests first`. h-md: `You paid it, it<br>relates to your<br>income, and you<br>can prove it.` tag: `all three`
 3. **dark, rows** — kicker `Named in the fact sheet`
    `Advertising, marketing` / `claim` · `REA licence renewal` / `claim` ·
@@ -49,7 +49,7 @@ audience can claim. Most of them have never seen it.
 8. **deep, sign-off** — CTA: `In real estate? Check your claims against Inland Revenue's own list.`
 
 ## Caption
-Hook: `Inland Revenue has published a fact sheet on business expenses written specifically for the real estate industry.`
+Hook: `Most agents guess at what they can claim. The list already exists. Inland Revenue wrote it for your industry, in plain terms.`
 
 Then: it starts with three tests. You must have spent the money yourself and
 not been reimbursed, the cost must be directly related to earning your income,
@@ -62,3 +62,6 @@ surprising, but a list from the regulator is a better checklist than memory.
 Put last year's return beside it and go line by line.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Claim with a source behind you. Send this to the office group chat.`
+Hashtags: five at most.

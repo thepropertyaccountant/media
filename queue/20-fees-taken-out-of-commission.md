@@ -40,8 +40,8 @@ way. If the run cannot keep every slide inside what is sourced below, skip it.**
 - **DO NOT STATE** the GST treatment of the fees.
 
 ## Slides (7)
-1. **dark, hook** — h-md: `Fees came off your<br>commission before<br>you saw it. Were<br>they ever claimed?`
-   sub: `Or claimed twice. Both happen, for the same reason.`
+1. **dark, hook** — h-md: `Your agency took<br>its fees before you<br>saw a cent. Did you<br>ever claim them?`
+   sub: `Ten minutes with your commission statements will tell you.`
 2. **light** — kicker `The fees`. h-md: `Desk, admin,<br>franchise and<br>technology<br>charges.` tag: `costs of earning it`
 3. **dark** — kicker `The problem`. h-md: `They never pass<br>through your bank<br>account.`
    sub: `So a return built from the bank feed has no record they existed.`
@@ -53,7 +53,7 @@ way. If the run cannot keep every slide inside what is sourced below, skip it.**
 7. **deep, sign-off** — CTA: `Fees deducted at source? Find out which income figure you are filing.`
 
 ## Caption
-Hook: `If your agency takes its fees out of your commission before paying you, those fees have either never been claimed or have been claimed twice.`
+Hook: `Your agency took its fees before you saw a cent. Did you ever claim them? Ten minutes with your commission statements will tell you.`
 
 Then: desk fees, administration charges and the like are costs of earning your
 commission. Because they are deducted before the money reaches you, they never
@@ -66,3 +66,6 @@ is on your commission statements, set against the income figure Inland Revenue
 holds for you. It is worth ten minutes with both in front of you.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Claim them once, and only once. Send this to someone in your office.`
+Hashtags: five at most.

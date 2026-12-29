@@ -30,8 +30,8 @@ spending.
 - No rates are needed. Do not add the GST rate or a worked figure.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `GST is due on the<br>28th. Except<br>twice a year.`
-   sub: `And one of the two lands in the middle of January.`
+1. **dark, hook** — h-md: `You know GST is due<br>on the 28th. Twice a<br>year that is wrong.`
+   sub: `Learn the two exceptions once and never pay for it again.`
 2. **light** — kicker `The ordinary rule`. h-md: `The 28th of the<br>month after the<br>period ends.` tag: `most returns`
 3. **dark, rows** — kicker `The two exceptions`
    `Period to 30 November` / `15 January` · `Period to 31 March` / `7 May`
@@ -43,7 +43,7 @@ spending.
 7. **deep, sign-off** — CTA: `GST for the November period? It is due 15 January, not the 28th.`
 
 ## Caption
-Hook: `GST is due on the 28th of the month after your period ends. Except twice a year, and one of those is 15 January.`
+Hook: `You know GST is due on the 28th. Twice a year that is wrong. Learn the two exceptions once and never pay for it again.`
 
 Then: the return for the period ending 30 November is due on 15 January, and
 the return for the period ending 31 March is due on 7 May. Every other period
@@ -55,3 +55,6 @@ works: move the GST out of your main account as each commission lands, because
 that money was never yours.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `No late notices this year. Save this one, it comes back every January.`
+Hashtags: five at most.

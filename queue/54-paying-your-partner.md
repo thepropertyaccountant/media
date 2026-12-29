@@ -36,8 +36,8 @@ sole trader knows exists.
   salespeople)" as claimable. Useful background, not a substitute for QB 19/01.
 
 ## Slides (8)
-1. **dark, hook** — h-lg: `Paying your<br>partner for the<br>admin needs<br>sign-off first.`
-   sub: `Without Inland Revenue's approval, the deduction is denied.`
+1. **dark, hook** — h-md: `You pay your partner<br>for the admin.<br>The deduction<br>can be refused.`
+   sub: `Get Inland Revenue's sign-off first and it can stand.`
 2. **light** — kicker `The rule for sole traders`. h-md: `Payments to a<br>spouse or partner<br>need prior<br>approval.` tag red: `no approval, no deduction`
 3. **dark** — kicker `The sting`. h-md: `Denied to you.<br>Still income to<br>them.`
    sub: `Your partner returns the payment as income whether or not you get the deduction.`
@@ -50,7 +50,7 @@ sole trader knows exists.
 8. **deep, sign-off** — CTA: `Partner doing your admin? Get the approval before you claim the wage.`
 
 ## Caption
-Hook: `If your partner does your admin and you pay them for it, you need Inland Revenue's approval before you can claim the deduction.`
+Hook: `You pay your partner for the admin. The deduction can be refused. Get Inland Revenue's sign-off first and it can stand.`
 
 Then: this applies to sole traders, which is how most salespeople operate. A
 payment to your spouse or partner for work in your business is only deductible
@@ -64,3 +64,6 @@ stop income being split to lower the tax. Paying a wage also brings employer
 obligations of its own.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Pay the person who does the work, properly. Send this to your partner.`
+Hashtags: five at most.

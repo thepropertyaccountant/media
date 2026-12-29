@@ -29,8 +29,8 @@ classification of the spend both still matter.
   property you have just bought.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `Healthy Homes work<br>is not automatically<br>deductible.`
-   sub: `Some of it is a repair. Some of it is a new asset.`
+1. **dark, hook** — h-md: `You spent thousands<br>on Healthy Homes.<br>Some of it may not<br>come off your tax.`
+   sub: `Some of it is a repair. Some is a new asset. Sort it before 31 March.`
 2. **light** — kicker `The repair side`. Fixing or maintaining what is there. tag: `deductible`
 3. **dark** — kicker `The capital side`. Replacing substantially the whole asset,
    or installing something that was never there.
@@ -43,7 +43,7 @@ classification of the spend both still matter.
 7. **deep, sign-off** — CTA: `Healthy Homes work planned? The classification is worth getting right first.`
 
 ## Caption
-Hook: `Healthy Homes compliance work is not automatically a deduction.`
+Hook: `You spent thousands on Healthy Homes. Some of it may not come off your tax. Some of it is a repair. Some is a new asset. Sort it before 31 March.`
 
 Then: the ordinary repairs-and-maintenance line still applies. Work that fixes
 or maintains something already there is generally deductible. Work that renews
@@ -56,3 +56,6 @@ the timing point: a deductible repair falls in the year you incur it, which is
 what makes 31 March worth planning around.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Get every repair dollar claimed this year. Send this to another landlord doing the same work.`
+Hashtags: five at most.

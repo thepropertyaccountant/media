@@ -33,8 +33,8 @@ a flat in the UK who file there and assume that is the end of it.
 - The city in the hook is an example. Any overseas property is covered.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The flat in<br>Brisbane goes in<br>your New Zealand<br>return.`
-   sub: `New Zealand taxes its residents on rent from anywhere.`
+1. **dark, hook** — h-md: `You own a flat<br>in Brisbane and<br>thought Australia<br>had it covered.`
+   sub: `New Zealand wants to know about it too. There may be credit for tax paid there.`
 2. **light** — kicker `The rule`. h-md: `Tax resident here?<br>Overseas rent is<br>taxable here.` tag red: `worldwide income`
 3. **dark** — kicker `And it is worked out our way`. h-md: `New Zealand rules<br>decide the<br>deductions.`
    sub: `Not the other country's. What their return allowed is not the test.`
@@ -46,7 +46,7 @@ a flat in the UK who file there and assume that is the end of it.
 7. **deep, sign-off** — CTA: `Own a rental overseas? It belongs in your New Zealand return.`
 
 ## Caption
-Hook: `If you are a New Zealand tax resident with a rental property overseas, the rent goes in your New Zealand return.`
+Hook: `You own a flat in Brisbane and thought Australia had it covered. New Zealand wants to know about it too. There may be credit for tax paid there.`
 
 Then: New Zealand taxes its residents on income from anywhere, and that
 includes rent from a property in another country. Filing a return over there
@@ -60,3 +60,6 @@ New Zealand residents may be treated differently. If the overseas property has
 never appeared in your New Zealand return, that is worth raising.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Own property anywhere and sleep at night. Send this to someone with one across the ditch.`
+Hashtags: five at most.

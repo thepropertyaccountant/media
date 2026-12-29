@@ -35,8 +35,8 @@ and almost none log it. Small money, but real, and it comes with a rate.
   14 × 38 = 532; 532 × 1.20 = 638.40, shown as $638.
 
 ## Slides (7)
-1. **dark, hook** — h-lg: `The drive to your<br>rental is<br>deductible. With<br>a record.`
-   sub: `Inspections and repairs count. A logbook is what makes them countable.`
+1. **dark, hook** — h-md: `You drove to the rental<br>all year and have<br>nothing to show for it.`
+   sub: `Date, distance, reason. That is all it takes to claim.`
 2. **light** — kicker `What counts`. h-md: `Travelling to<br>inspect the<br>property or to do<br>repairs.` tag: `deductible`
 3. **dark** — kicker `How to claim it`. h-md: `Inland Revenue's<br>kilometre rates.`
    sub: `A set rate per kilometre, instead of adding up fuel and servicing.`
@@ -49,7 +49,7 @@ and almost none log it. Small money, but real, and it comes with a rate.
 7. **deep, sign-off** — CTA: `Visiting the rental this summer? Write down the date and the kilometres.`
 
 ## Caption
-Hook: `Every trip you make to inspect or repair your rental is deductible. Very few landlords can show how many there were.`
+Hook: `You drove to the rental all year and have nothing to show for it. Date, distance, reason. That is all it takes to claim.`
 
 Then: travel to inspect the property or to do repairs is a deductible rental
 expense, and the simple way to claim it is Inland Revenue's kilometre rates: a
@@ -62,3 +62,6 @@ usually fully deductible on the same reasoning. The whole thing costs a note in
 your phone each time you go.
 
 General-information line, then hashtags.
+
+Close, before the general-information line: `Hundreds of dollars for a note in your phone. Save this and log the next trip.`
+Hashtags: five at most.
