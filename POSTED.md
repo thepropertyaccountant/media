@@ -42,3 +42,4 @@ topic within six months.
 | 2026-12-22 | Flatmate in your own home: the rent is income, and the deduction is apportioned by floor area (their room in full, shared areas halved) then by income-earning days | queue/43-flatmates-in-your-own-home.md |
 | 2026-12-25 | Tenancy bond: money lodged with MBIE is not income, bond released to you for rent arrears is, and rent paid in advance is taxable the year you receive it | queue/46-the-tenants-bond.md |
 | 2026-12-28 | Marketing you fund yourself: advertising and marketing are claimable, but only the share you spent yourself and were not reimbursed for | queue/19-marketing-you-fund-yourself.md |
+| 2026-12-30 | Cash and profit, explained like you're 13: paying off the loan is not a cost, so a rental can be short on cash and still have taxable profit | queue/127-like-youre-13-equity-and-profit.md |
