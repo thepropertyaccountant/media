@@ -64,21 +64,59 @@
   .cta-list{margin-top:64px;font-size:40px;line-height:1.5;color:var(--paper);max-width:24ch}
   .legal{margin-top:auto;font-size:26px;line-height:1.45;color:var(--soft-dark);max-width:34ch;
          border-top:2px solid var(--rule-dark);padding-top:30px}
+
+/* ---- cover slide (covers/cover.py) — appended, never edit the rules above */
+.slide.cover{padding:0;display:block;background:#000;overflow:hidden}
+.cover .art{position:absolute;left:0;top:0;display:block}
+.cover .brand{position:absolute;left:72px;top:56px;
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:28px;
+  letter-spacing:-.03em}
+.cover .band{position:absolute;left:0;right:0;bottom:0;height:450px;
+  padding:54px 72px 56px;display:flex;flex-direction:column}
+.cover .brow{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}
+.cover .kick{font-family:"IBM Plex Mono",monospace;font-size:25px;
+  letter-spacing:.2em;text-transform:uppercase}
+.cover .idx{font-family:"IBM Plex Mono",monospace;font-size:24px;
+  letter-spacing:.14em;flex:0 0 auto}
+.cover .disp{font-family:"Instrument Serif",serif;font-weight:400;
+  line-height:.92;letter-spacing:-.005em;margin-top:22px;text-wrap:balance}
+.cover .rule{height:1px;margin-top:auto}
+.cover .stats{display:grid;gap:30px;padding-top:28px}
+.cover .stats.n1{grid-template-columns:1fr}
+.cover .stats.n2{grid-template-columns:repeat(2,1fr)}
+.cover .stats.n3{grid-template-columns:repeat(3,1fr)}
+.cover .stat .v{font-family:"Instrument Serif",serif;font-size:46px;line-height:1;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cover .stat .l{font-family:"IBM Plex Mono",monospace;font-size:20px;
+  letter-spacing:.15em;text-transform:uppercase;margin-top:14px;line-height:1.3}
 </style>
 </head>
 <body>
 
 <!-- 1 -->
-<div class="slide dark" id="s1">
-  <div class="top"><span class="mark">The Property Accountant</span><span class="page mono">1/7</span></div>
-  <div class="body">
-    <h1 class="h-md">Mortgage brokers:<br>have you been<br>charging GST you<br>did not need to?</h1>
-    <p class="sub">Inland Revenue now says lender commission is exempt. Check yours.</p>
+<div class="slide cover" id="s1">
+  <svg class="art" width="1080" height="900" viewBox="0 0 1080 900"><defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ccd9d4"/><stop offset="1" stop-color="#b7beaf"/></linearGradient></defs><rect x="0.0" y="0.0" width="1080.0" height="900.0" fill="url(#wash)"/><polygon points="1080.0,0.0 1080.0,900.0 0.0,0.0" fill="#B2C5BE" opacity="0.75"/><polygon points="0.0,650.0 1080.0,620.0 1080.0,900.0 0.0,900.0" fill="#92998a"/><polygon points="0.0,730.0 1080.0,730.0 1080.0,900.0 0.0,900.0" fill="#44554b"/><g transform="rotate(-3.7 595 394)"><polygon points="468.8,211.0 504.8,196.0 540.8,211.0 576.8,196.0 612.8,211.0 648.8,196.0 684.8,211.0 720.8,196.0 720.8,592.0 720.8,592.0 684.8,609.0 648.8,592.0 612.8,609.0 576.8,592.0 540.8,609.0 504.8,592.0 468.8,609.0" fill="#9fa598"/><polygon points="635.2,204.0 720.8,204.0 720.8,600.0 635.2,600.0" fill="#838a7c"/><rect x="498.8" y="254.0" width="178.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="292.0" width="136.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="330.0" width="94.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="368.0" width="178.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="406.0" width="136.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="444.0" width="94.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="482.0" width="178.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="520.0" width="136.0" height="13.0" fill="#6b786b" rx="6"/><rect x="498.8" y="568.0" width="192.0" height="20.0" fill="#DFA252" rx="9"/><path d="M468.8,600.0 q126.0,54.0 252.0,4.0 l0,30.0 q-126.0,34.0 -252.0,-6.0 z" fill="#586258"/></g><circle cx="326.8" cy="697.8" r="8.5" fill="#15241f"/><path d="M317.4,709.1 h18.8 v22.6 h-18.8 z" fill="#15241f"/><rect x="318.4" y="731.6" width="6.6" height="20.7" fill="#15241f"/><rect x="328.7" y="731.6" width="6.6" height="20.7" fill="#15241f"/></svg>
+  <div class="brand" style="color:#F4F7F3">The Property Accountant</div>
+  <div class="band" style="background:#0a110e;color:#F4F7F3">
+    <div class="brow">
+      <span class="kick" style="color:#DFA252">MORTGAGE BROKERS</span>
+      <span class="idx mono" style="color:#888d8a">1/7</span>
+    </div>
+    <div class="disp" style="font-size:58px">Mortgage brokers: have you been charging GST you did not need to?</div>
+    <div class="rule" style="background:#505653"></div>
+    <div class="stats n1"></div>
   </div>
-  <div class="swipe mono">swipe</div>
-</div>
+  <template class="was-hook">&lt;div class="slide dark" id="s1"&gt;
+  &lt;div class="top"&gt;&lt;span class="mark"&gt;The Property Accountant&lt;/span&gt;&lt;span class="page mono"&gt;1/7&lt;/span&gt;&lt;/div&gt;
+  &lt;div class="body"&gt;
+    &lt;h1 class="h-md"&gt;Mortgage brokers:&lt;br&gt;have you been&lt;br&gt;charging GST you&lt;br&gt;did not need to?&lt;/h1&gt;
+    &lt;p class="sub"&gt;Inland Revenue has now set out when it is exempt. Check where yours sits.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="swipe mono"&gt;swipe&lt;/div&gt;
+&lt;/div&gt;
 
-<!-- 2 -->
+&lt;!-- 2 --&gt;</template>
+</div>
 <div class="slide" id="s2">
   <div class="top"><span class="kicker mono">The statement</span><span class="page mono">2/7</span></div>
   <div class="body">
