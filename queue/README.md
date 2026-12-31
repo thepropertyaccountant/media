@@ -134,7 +134,7 @@ At three carousels a week this lasts until about mid July 2027.
 | 106 | 1 May – 25 Jun | You went out on your own and your KiwiSaver stopped. | Broker | bank |
 | 69 | 1 Jun – 6 Jul | The rental return is due 7 July and the receipts are in a shoebox. | Property | bank |
 | 127 | open | Cash and profit, explained like you're 13 | Property | posted |
-| 100 | open | Mortgage brokers: have you been charging GST you did not need to? | Broker | bank |
+| 100 | open | Mortgage brokers: have you been charging GST you did not need to? | Broker | posted |
 | 77 | open | You never claimed depreciation. You may be taxed as if you did. | Property | bank |
 | 45 | open | You took in a boarder and now you are worried about tax. | Property | bank |
 | 44 | open | You drive for work all week and can only claim a quarter of it. | Agent | bank |
